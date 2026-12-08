@@ -15,6 +15,7 @@
     .dz-mark:focus-visible, .dz-send:focus-visible { outline: 1px solid var(--ink); outline-offset: 2px; }
     .dz-field { outline: 0; transition: border-color 120ms ease-out; }
     .dz-field:focus { border-bottom-color: var(--ink); }
+    @media (pointer: coarse) { .dz-field { font-size: 16px; } }
     .dz-send { color: var(--ink); padding: 0 calc(var(--u) / 2); border: 1px solid var(--ink); }
     .dz-send[disabled] { opacity: 0.4; cursor: default; }
     .dz-row { display: flex; align-items: center; gap: calc(var(--u) / 2); min-height: calc(2 * var(--u)); }
