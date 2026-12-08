@@ -8,7 +8,7 @@ The essay's pages, one file per language.
 | Dansk | `50-reasons-not-to-use-wordpress.da.html` |
 | Deutsch | `50-reasons-not-to-use-wordpress.de.html` |
 
-`discussion/discussion.js` holds the words of the comment section in the same three languages.
+`discussion/discussion.js` holds the words of the comment section, which shows on the English page only, and of the contact form in all three languages.
 
 ## Help translate
 
