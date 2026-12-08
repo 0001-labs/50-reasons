@@ -389,6 +389,8 @@
     .standfirst { font-size: calc(22px * var(--ds-sf, 1)) !important; line-height: calc(1.5 * var(--u)) !important; }
     .byline .me, .cr-by .me { font-family: "Inter Arrows", var(--sans) !important; font-weight: 700 !important; font-size: 1em; letter-spacing: 0.02em !important; font-stretch: 100% !important; }
     .byline, .cr-by p { font-weight: 700 !important; }
+    .byline .by { text-transform: lowercase; font-weight: 400 !important; letter-spacing: 0.02em; }
+    .cr-by .cr-logo { font-family: "Inter Arrows", "GT America", var(--sans) !important; font-weight: 500 !important; letter-spacing: -0.01em !important; text-transform: none !important; }
     .standfirst { font-family: "Inter Arrows", var(--sans) !important; font-weight: 400 !important; letter-spacing: 0 !important; }
     h1, h2, .title, .t-name, .t-text, .side-cure, .pull, .cr-title, .standfirst, .body .lead { text-wrap: balance; }
     p, blockquote, li, dd, figcaption { text-wrap: pretty; }
@@ -538,7 +540,7 @@
         </header>
         <div class="spread">
           <div class="main" data-ds-prose>
-            <p class="byline">Af <strong class="me">Joachim Aaløkke Sørensen</strong></p>
+            <p class="byline"><span class="by">Af</span> <strong class="me">Joachim Aaløkke Sørensen</strong></p>
             <p class="standfirst">Virksomheder er lig med kode. WordPress og lignende PHP-platforme er dødvægt for virksomheder, der står i et skisma mellem at skulle vælge den rigtige techstack i en tid med forandring. Her er 50 grunde og argumenter, hvorfor WordPress ikke bør være en del af diskussionen.</p>
             <div class="text">
               <p class="dropcap"><span class="dc">D</span>et har været et brutalt efterår i WordPress-land. Hvis man tænker lidt længere over det, har det vel været brutalt i et længere stykke tid. Jeg kom ret sent i gang med at servicere WordPress. Det har jeg gjort i cirka et år nu, og den her artikel er kulminationen på det.</p>
@@ -1229,8 +1231,9 @@
     <section class="page" id="sources" aria-label="Credits">
       <article class="sheet sources-page">
         <header class="credits">
+          <div class="cr-by"><p><strong class="me">Joachim Aaløkke Sørensen</strong></p></div>
           <p class="cr-title" aria-hidden="true">50 grunde til <span class="not">ikke</span> at bruge WordPress</p>
-          <div class="cr-by"><p><strong class="me">Joachim Aaløkke Sørensen</strong></p><a class="cr-logo" href="https://0001.dev">
+          <div class="cr-by"><a class="cr-logo" href="https://0001.dev">
 <span>0001</span></a></div>
         </header>
         <h2 class="src-h">Kilder</h2>

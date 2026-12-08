@@ -389,6 +389,8 @@
     .standfirst { font-size: calc(22px * var(--ds-sf, 1)) !important; line-height: calc(1.5 * var(--u)) !important; }
     .byline .me, .cr-by .me { font-family: "Inter Arrows", var(--sans) !important; font-weight: 700 !important; font-size: 1em; letter-spacing: 0.02em !important; font-stretch: 100% !important; }
     .byline, .cr-by p { font-weight: 700 !important; }
+    .byline .by { text-transform: lowercase; font-weight: 400 !important; letter-spacing: 0.02em; }
+    .cr-by .cr-logo { font-family: "Inter Arrows", "GT America", var(--sans) !important; font-weight: 500 !important; letter-spacing: -0.01em !important; text-transform: none !important; }
     .standfirst { font-family: "Inter Arrows", var(--sans) !important; font-weight: 400 !important; letter-spacing: 0 !important; }
     h1, h2, .title, .t-name, .t-text, .side-cure, .pull, .cr-title, .standfirst, .body .lead { text-wrap: balance; }
     p, blockquote, li, dd, figcaption { text-wrap: pretty; }
@@ -538,7 +540,7 @@
         </header>
         <div class="spread">
           <div class="main" data-ds-prose>
-            <p class="byline">Von <strong class="me">Joachim Aaløkke Sørensen</strong></p>
+            <p class="byline"><span class="by">Von</span> <strong class="me">Joachim Aaløkke Sørensen</strong></p>
             <p class="standfirst">WordPress und PHP-Plattformen wie Drupal sind für Unternehmen ein Auslaufmodell. In einem Jahr fiel WordPress von 43,2 % auf 38,2 % aller Websites, Drupal liegt nur noch bei 0,6 %. Hier lesen Sie, warum, welche Lösung es für jedes Problem gibt und welche Zahlen dahinterstehen.</p>
             <div class="text">
               <p class="dropcap"><span class="dc">E</span>ine WordPress-Website ist ein leichtes Ziel, und sie ist langsam. Langsam beim Laden, langsam und riskant bei jeder Änderung. Beides kostet ein Unternehmen Geld, und beides wird schlimmer, je größer die Website wird. Das ist das ganze Argument: Sicherheit und Tempo.</p>
@@ -1227,8 +1229,9 @@
     <section class="page" id="sources" aria-label="Credits">
       <article class="sheet sources-page">
         <header class="credits">
+          <div class="cr-by"><p><strong class="me">Joachim Aaløkke Sørensen</strong></p></div>
           <p class="cr-title" aria-hidden="true">50 Gründe, <span class="not">nicht</span> WordPress zu nutzen</p>
-          <div class="cr-by"><p><strong class="me">Joachim Aaløkke Sørensen</strong></p><a class="cr-logo" href="https://0001.dev">
+          <div class="cr-by"><a class="cr-logo" href="https://0001.dev">
 <span>0001</span></a></div>
         </header>
         <h2 class="src-h">Quellen</h2>
