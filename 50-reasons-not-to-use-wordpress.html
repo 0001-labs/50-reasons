@@ -449,8 +449,9 @@
     .strip .tags .tag + .tag { border-left: 0; }
     .strip .tags .tag-1 { background: var(--ink); color: var(--paper); }
     #start .sheet { padding-top: calc(2 * var(--u)); }
-    .front-head { background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c) 18%, transparent), transparent 65%); padding: var(--u) var(--u) calc(2 * var(--u)); }
-    .front-head h1 { margin: var(--u) 0 0; }
+    .front-head { background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c) 18%, transparent), transparent 65%); padding: var(--u) var(--u) calc(3 * var(--u)); border-bottom: 1px solid var(--ink); }
+    .front-head + .spread { border-top: 0; }
+    .front-head h1 { margin: calc(3 * var(--u)) 0 0; }
     html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
     ds-accordion::part(summary) { touch-action: manipulation; }
     @media (max-width: 700px), (pointer: coarse) and (max-width: 960px) {
