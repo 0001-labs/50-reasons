@@ -192,7 +192,7 @@
     .strip .brand + span { margin-left: calc(-1 * var(--u) + calc(6px * var(--ds-sf, 1))); }
     .nextfab { position: fixed; right: var(--u); bottom: var(--u); z-index: 3; font-family: "Inter Arrows", var(--serif); font-size: calc(19px * var(--ds-sf, 1)); line-height: calc(2 * var(--u)); padding: 0 var(--u); background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c, var(--red)) 30%, transparent), color-mix(in srgb, var(--c, var(--red)) 6%, transparent) 80%), var(--paper); color: var(--ink); text-decoration: none; }
     .nextfab:hover { background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c, var(--red)) 45%, transparent), color-mix(in srgb, var(--c, var(--red)) 12%, transparent) 80%), var(--paper); }
-    .nextfab .tn { color: var(--red); margin-right: 0.35em; font-variant-numeric: tabular-nums; }
+    .nextfab .tn { color: color-mix(in srgb, var(--c, var(--red)) 70%, var(--ink)); margin-right: 0.35em; font-variant-numeric: tabular-nums; }
     .nextfab { transition: opacity 160ms ease-out, translate 160ms ease-out, visibility 0s; }
     .nextfab:not(.up) { opacity: 0; translate: 0 var(--u); visibility: hidden; transition: opacity 160ms ease-out, translate 160ms ease-out, visibility 0s 160ms; }
     @media (prefers-reduced-motion: reduce) { .nextfab, .nextfab:not(.up) { transition: none; } }
