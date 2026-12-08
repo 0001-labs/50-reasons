@@ -524,15 +524,16 @@
         <div class="spread">
           <div class="main" data-ds-prose>
             <p class="byline">Af <strong class="me">Joachim Aaløkke Sørensen</strong></p>
-            <p class="standfirst">WordPress og PHP-platforme som Drupal er legacy for virksomheder. På et år er WordPress faldet fra 43,2 % til 38,2 % af alle websites, og Drupal er nede på 0,6 %. Her er hvorfor, kuren mod hvert problem og tallene bag.</p>
+            <p class="standfirst">Virksomheder er lig med kode. WordPress og lignende PHP-platforme er dødvægt for virksomheder, der står i et skisma mellem at skulle vælge den rigtige techstack i en tid med forandring. Her er 50 grunde og argumenter, hvorfor WordPress ikke bør være en del af diskussionen.</p>
             <div class="text">
-              <p class="dropcap"><span class="dc">E</span>t WordPress-site er et let mål, og det er langsomt. Langsomt at indlæse, og langsomt og risikabelt at ændre. Begge dele koster en virksomhed penge, og begge dele bliver værre, når sitet vokser. Det er hele sagen: sikkerhed og hastighed.</p>
-              <p>Jeg bygger websites og software til virksomheder, og jeg arbejder stadig med WordPress. Det har bragt millioner af mennesker online, og det har tjent mange af mine kunder godt. Jeg skriver ikke det her for at tæske løs på det. Men det er en blogmotor med plugins, bygget til nettets forrige æra.</p>
-              <p>Siden er til dig, der driver en virksomhed med et website. Den viser, hvad der holder dig tilbage på WordPress, og hvordan vejen frem ser ud. Du behøver ikke være teknisk for at læse den, og den er generel information, ikke rådgivning om dit eget site.</p>
-              <p>Her er halvtreds problemer i fem områder med ti i hver: sikkerhed, PHP, datamodellen, adskillelse af ansvar og plugins. Hvert område slutter med én kur. Hvert tal linker til sin kilde. Den sidste side, Fremtidssikret, handler om, hvad AI ændrer herefter.</p>
+              <p class="dropcap"><span class="dc">D</span>et har været et brutalt efterår i WordPress-land. Hvis man tænker lidt længere over det, har det vel været brutalt i et længere stykke tid. Jeg kom ret sent i gang med at servicere WordPress. Det har jeg gjort i cirka et år nu, og den her artikel er kulminationen på det.</p>
+              <p>Jeg mener at virksomheder bør klædes på til en tid, hvor kode er lig med vand. Det flyder ud af vandhanen og er tæt på at være nærmest gratis.</p>
+              <p>Det gælder for folk med gode intentioner. Lige så on the dark side. Lad os starte en diskussion om, hvordan vi skaber en mere sikret infrastruktur for alle typer af virksomheder.</p>
+              <p>Du behøver ikke at være specielt teknisk klædt på for at løbe igennem de her 50 punkter. Det er egentlig bare 50 punkter, du kan have med dig i baglommen til når du skal diskutere og argumentere for, hvorfor I måske har ramt en mur i forhold til WordPress.</p>
+              <p>Folk, der er romantikere og stadig vil diskutere tabs vs. spaces bør nok stoppe med at læse videre her.</p>
             </div>
             <div class="front-chart">
-              <p class="label">WordPress de seneste 12 måneder</p>
+              <p class="label">Andel af WordPress-sites de seneste 12 måneder</p>
               <figure class="chart zoom">
             <svg viewBox="0 0 520 260" preserveAspectRatio="xMinYMin meet" role="img" aria-label="Andel af alle websites, der kører WordPress, månedligt fra december 2025 til december 2026. Den faldt fra 43,2 % til 38,2 %. Aksen starter ved 36 %. Drupal ligger på 0,6 %, under denne skala.">
               <line x1="44" x2="400" y1="200" y2="200" class="g"/><text x="36" y="204" text-anchor="end" class="ax">36 %</text><line x1="44" x2="400" y1="180" y2="180" class="g"/><line x1="44" x2="400" y1="160" y2="160" class="g"/><text x="36" y="164" text-anchor="end" class="ax">38 %</text><line x1="44" x2="400" y1="140" y2="140" class="g"/><line x1="44" x2="400" y1="120" y2="120" class="g"/><text x="36" y="124" text-anchor="end" class="ax">40 %</text><line x1="44" x2="400" y1="100" y2="100" class="g"/><line x1="44" x2="400" y1="80" y2="80" class="g"/><text x="36" y="84" text-anchor="end" class="ax">42 %</text><line x1="44" x2="400" y1="60" y2="60" class="g"/><line x1="44" x2="400" y1="40" y2="40" class="g"/><text x="36" y="44" text-anchor="end" class="ax">44 %</text><line x1="44" x2="400" y1="20" y2="20" class="g"/><defs><linearGradient id="axis-fade" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="224"><stop offset="0" style="stop-color: var(--rule)"/><stop offset="1" style="stop-color: var(--rule); stop-opacity: 0"/></linearGradient></defs><line x1="44" x2="44" y1="20" y2="200" class="axl"/><line x1="44" x2="44" y1="200" y2="224" style="stroke: url(#axis-fade)"/><text x="44.0" y="240" text-anchor="start" class="ax">dec. 2025</text><text x="130.1" y="240" text-anchor="middle" class="ax">mar. 2026</text><text x="218.2" y="240" text-anchor="middle" class="ax">jun. 2026</text><text x="306.2" y="240" text-anchor="middle" class="ax">sep. 2026</text><text x="400.0" y="240" text-anchor="end" class="ax">dec. 2026</text>
@@ -571,25 +572,25 @@
         <div class="spread">
           <div class="main reasons">
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">1</span><span class="title">Alle filer ligger åbent<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>11.334 nye sårbarheder i 2025, 42 % flere</span></span></span>
+            <span slot="summary" class="point"><span class="num">1</span><span class="title">Alle filer ét sted<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>11.334 nye sårbarheder i 2025 – 42 % flere end året før</span></span></span>
             <div slot="details" class="body">
-              <p class="lead">Alle filer ligger på serveren, så ét lækket login eller ét sårbart plugin giver en angriber hele sitet.</p>
-              <p>WordPress kører PHP-filer direkte fra webserveren, og de filer kan som regel skrive til serverens disk. Ét udnyttet plugin kan lægge en bagdør, der overlever opdateringer og stille og roligt sender spam eller malware ud.</p>
-              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Patchstack talte 11.334 nye sårbarheder i WordPress-økosystemet i 2025, 42 % flere end i 2024. De mest udnyttede blev angrebet i stor skala inden for en median på 5 timer. <span class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></span></p>
+              <p class="lead">Alt ligger på én server. Bliver den hacket, mister du dit site, og der er ingen vej tilbage.</p>
+              <p>En server er bare en computer uden skærm. WordPress-programmet afvikler PHP-filer fra serveren. Ét råddent plugin kan derfor åbne en bagdør, som du måske aldrig opdager.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Patchstack talte 11.334 nye sårbarheder i WordPress-økosystemet i 2025, 42 % flere end i 2024. De mest udnyttede blev angrebet i stor skala inden for 5 timer (median). <span class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></span></p>
               <div class="mini"><figure class="bars">
               <figcaption class="label">Nye sårbarheder om året</figcaption>
               <div class="br" title="2024: 7,966"><span class="bl">2024</span><span class="bt"><span class="bf" style="--w:70.3%"></span></span><span class="bv">7,966</span></div>
               <div class="br hl" title="2025: 11,334"><span class="bl">2025</span><span class="bt"><span class="bf" style="--w:100.0%"></span></span><span class="bv">11,334</span></div>
               <p class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></p>
             </figure></div>
-              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Server statiske filer fra et CDN eller en edge-platform uden PHP på den offentlige server, og læg CMS'et bag et login på en anden host.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Et CDN-setup eller isolerede runtimes på edge – og læg eventuelt dit CMS bag et login på et andet domæne.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">2</span><span class="title">Forladte plugins<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>46 % uden rettelse ved offentliggørelse</span></span></span>
+            <span slot="summary" class="point"><span class="num">2</span><span class="title">Plugins der ikke bliver vedligeholdt<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>46 % uden rettelse ved offentliggørelse</span></span></span>
             <div slot="details" class="body">
-              <p class="lead">Plugins bliver forladt af soloudviklere, der brænder ud eller forsvinder, og sikkerhedshullerne bliver stående.</p>
-              <p>Mange populære plugins vedligeholdes af én person som et sideprojekt. Når personen stopper, kører plugin'et videre på tusindvis af sites med kendte, ulappede huller, og ejerne finder det ofte aldrig ud af.</p>
+              <p class="lead">Plugins er ofte sideprojekter, bygget af en enkelt udvikler.</p>
+              <p>Når vedkommende holder op med at vedligeholde koden, kører pluginet videre – mange gange på tusindvis af sites og har kendte, ulappede huller. Ejerne af siden og andre udviklere opdager det sjældent.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> 46 % af de sårbarheder, der blev fundet i 2025, havde ingen rettelse fra udvikleren, da de blev offentliggjort. <span class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></span></p>
               <div class="mini"><figure class="bars">
               <figcaption class="label">Sårbarheder, da de blev offentliggjort, 2025</figcaption>
@@ -597,22 +598,22 @@
               <div class="br hl" title="Ikke rettet: 46 %"><span class="bl">Ikke rettet</span><span class="bt"><span class="bf" style="--w:46.0%"></span></span><span class="bv">46%</span></div>
               <p class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></p>
             </figure></div>
-              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Vælg færre, velfinansierede afhængigheder, skriv de små ting selv, og lad en bot som Dependabot gøre opmærksom på forældede eller sårbare.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Vælg færre løsninger med få dependencies, og få professionelle udviklere til at bygge software, som du selv ejer.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">3</span><span class="title">Billigt delt hosting</span></span>
+            <span slot="summary" class="point"><span class="num">3</span><span class="title">Delt hosting</span></span>
             <div slot="details" class="body">
-              <p class="lead">De fleste installationer ligger på billigt delt hosting med larmende naboer og ingen reel isolering mellem sites.</p>
-              <p>WordPress' lave adgangsbarriere skubber det over på delte servere, hvor hundredvis af sites deler CPU, hukommelse og nogle gange filrettigheder. En andens trafikspids eller hackede site kan gøre dit langsomt eller åbne en dør ind til det.</p>
-              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Host på en isoleret platform som Cloudflare, Vercel eller en container pr. site, hvor hvert site får sin egen sandkasse.</p>
+              <p class="lead">De fleste WordPress-sites ligger side om side med andre installationer uden reel isolering imellem sig. Bliver et site, som måske slet ikke er dit, hacket, kan dit ryge med i svinget.</p>
+              <p>WordPress' lave adgangsbarriere skubber det over på delte servere, hvor hundredvis af sites deler CPU, hukommelse og nogle gange filrettigheder. "En andens øgede trafik kan gøre dit site langsomt – eller i værste fald åbne en bagdør ind til det."</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Host dit site på en isoleret platform som Cloudflare eller Vercel, hvor hvert site kører i sin egen sandbox.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">4</span><span class="title">Admin er lig med server<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>Mest udnyttede fejl: brudt adgangskontrol</span></span></span>
+            <span slot="summary" class="point"><span class="num">4</span><span class="title">Admin har direkte adgang til serveren<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>Svaghed: dårlig kontrol med hvem der har adgang til hvad.</span></span></span>
             <div slot="details" class="body">
-              <p class="lead">Den, der kommer ind i admin, er én plugin-upload fra hele dit filsystem.</p>
-              <p>Som standard kan en admin-konto uploade og køre vilkårlig PHP via plugin- og temainstallationer og den indbyggede fileditor. Et phishet password er ikke bare en overmalet side, det er kode, der kører på din server.</p>
+              <p class="lead">Kommer nogen ind i admin, kan de nemt installere et plugin, der kan læse alle dine filer.</p>
+              <p>En administrator kan i udgangspunktet både uploade og køre sin egen PHP-kode gennem plugin-systemet, temaerne og den indbyggede fileditor. Et stjålet kodeord ender derfor ikke bare med at kunne tage forsiden. Det kan ende med injiceret kode, der kører på din server, som potentielt kan opsnappe data.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Brudt adgangskontrol var den mest udnyttede type sårbarhed i WordPress i 2025. <span class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></span></p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Hold kode ude af admin: redaktører redigerer indhold, og kode kommer kun ind via Git og en deploy-pipeline.</p>
             </div>
@@ -620,26 +621,26 @@
           <ds-accordion icon="plus">
             <span slot="summary" class="point"><span class="num">5</span><span class="title">Gammel kryptografi<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>Bcrypt først fra april 2025</span></span></span>
             <div slot="details" class="body">
-              <p class="lead">WordPress har ingen plan for post-kvante-kryptografi, og dens kryptografi er et kludetæppe af gamle valg.</p>
+              <p class="lead">WordPress har dags dato ingen plan for post-kvante-kryptografi, og dens kryptografi er et kludetæppe af gamle valg.</p>
               <p>Core flyttede først password-hashing fra den gamle MD5-baserede løsning til bcrypt i 6.8, og opdateringssignaturerne bygger på klassisk Ed25519 uden en plan for post-kvante. Når NSA nu presser på for en hurtigere overgang til post-kvante-standarder, er en platform, der bruger ti år på at udfase svag kryptografi, en risiko.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Bcrypt kom først med WordPress 6.8 den 15. april 2025. <span class="src"><a href="https://wordpress.org/news/2025/04/cecil/">WordPress 6.8-udgivelsen</a></span></p>
-              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Brug en platform, hvor TLS og kryptografi kommer fra hostens vedligeholdte biblioteker, så nye standarder som post-kvante-nøgleudveksling kommer af sig selv.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Brug en platform, hvor TLS og kryptografi kommer fra hostens vedligeholdte biblioteker, så nye standarder som post-kvante-nøgleudveksling bliver tilføjet automatisk. Det har været en del af Cloudflare siden 2022.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">6</span><span class="title">Mål for brute force<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>55 milliarder password-angreb i 2024</span></span></span>
+            <span slot="summary" class="point"><span class="num">6</span><span class="title">WP er yndet mål for brute force-attacks<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>55 milliarder password-angreb i 2024</span></span></span>
             <div slot="details" class="body">
-              <p class="lead">Loginsider er et konstant mål for brute force.</p>
-              <p>/wp-login.php og xmlrpc.php ligger samme sted på hver installation, så bots hamrer løs på dem hele dagen. Du skal bruge ekstra plugins eller firewallregler bare for at dæmpe støjen.</p>
+              <p class="lead">WP-logins er et konstant mål for brute force-attack.</p>
+              <p>/wp-login.php og xmlrpc.php ligger samme sted på hver installation, så bots hamrer løs på dem hele dagen. Du skal bruge ekstra plugins eller firewallregler for at dæmpe støjen.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Wordfence blokerede over 55 milliarder password-angreb på WordPress-sites i 2024. <span class="src"><a href="https://www.wordfence.com/blog/2025/04/2024-annual-wordpress-security-report-by-wordfence/">Wordfence 2024 Annual WordPress Security Report</a></span></p>
-              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Hav ingen offentlig loginside: log redaktører ind med SSO eller passkeys på en separat admin-host.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Fjern den offentlige loginside: log redaktører ind med SSO eller passkeys på en separat admin-host.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
             <span slot="summary" class="point"><span class="num">7</span><span class="title">XML-RPC står tændt</span></span>
             <div slot="details" class="body">
               <p class="lead">XML-RPC er stadig slået til som standard.</p>
-              <p>Det er et gammelt remote-API, som de fleste sites aldrig bruger, og det lader angribere prøve mange passwords i én request. At slå det fra er endnu en ting, enhver ejer skal vide, at de skal gøre.</p>
+              <p>XML-RPC er et gammelt remote-API, som de fleste sites aldrig bruger, og det lader angribere prøve flere passwords af gangen i én request. At slå XML-RPC fra er endnu en ting, enhver ejer skal vide, at de skal gøre inden siden er sikker.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Eksponér kun de endpoints, du selv har bygget, og slå alt andet fra som standard.</p>
             </div>
           </ds-accordion>
@@ -647,7 +648,7 @@
             <span slot="summary" class="point"><span class="num">8</span><span class="title">Lækkede brugernavne</span></span>
             <div slot="details" class="body">
               <p class="lead">Brugernavne lækker som standard.</p>
-              <p>Forfatterarkiver og REST-endpointet for brugere kan afsløre loginnavne for alle. Det giver angribere halvdelen af hvert login gratis.</p>
+              <p>Forfatterarkiver og REST-endpoints for brugere kan potentielt afsløre loginnavne for alle. Det giver angribere halvdelen af hvert login gratis. Godt til phishing.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Vis aldrig kontonavne offentligt, og log ind med e-mail, SSO eller passkeys i stedet for brugernavne.</p>
             </div>
           </ds-accordion>
@@ -655,17 +656,17 @@
             <span slot="summary" class="point"><span class="num">9</span><span class="title">Sikkerhed via plugins<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>Halvdelen udnyttet inden for 24 timer</span></span></span>
             <div slot="details" class="body">
               <p class="lead">Sikkerheden afhænger af, at man stabler flere plugins.</p>
-              <p>Firewalls, loginbegrænsere og malwarescannere er tredjeparts-add-ons, der hægter sig dybt ind i den platform, de skal beskytte. Hvert sikkerhedsplugin, du tilføjer, giver også mere angrebsflade.</p>
+              <p>Firewalls, loginbegrænsere og malwarescannere er i mange tilfælde tredjeparts-add-ons, der hægter sig dybt ind i den platform, de skal beskytte. Hvert sikkerhedsplugin, du skal patche med, tilføjer flere angrebsflader.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Omkring halvdelen af de alvorlige sårbarheder i WordPress bliver udnyttet inden for 24 timer, hurtigere end de fleste ejere opdaterer. <span class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></span></p>
-              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Gør angrebsfladen mindre i stedet for at tilføje forsvarere: ingen serverkode, hvor du ikke har brug for den, og en firewall på host-niveau.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Gør angrebsfladen mindre i stedet for at tilføje forsvarere: ingen serverkode, hvor du ikke har brug for den, og firewall på host-niveau.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">10</span><span class="title">Alles mål<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>38,2 % af alle websites</span></span></span>
+            <span slot="summary" class="point"><span class="num">10</span><span class="title">WP er hackernes yndlingsmål<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>38,2 % af alle websites</span></span></span>
             <div slot="details" class="body">
               <p class="lead">Den store markedsandel gør det til standardmålet.</p>
-              <p>Fordi WordPress kører så stor en del af nettet, kan én plugin-sårbarhed scannes for og misbruges i enorm skala. Angribere retter deres automatiske værktøjer mod WordPress først.</p>
-              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> WordPress kører 38,2 % af alle websites, så én plugin-sårbarhed rammer millioner af dem. <span class="src"><a href="https://w3techs.com/technologies/details/cm-wordpress">W3Techs WordPress</a></span></p>
+              <p>Fordi WordPress kører så stor en del af nettet, kan én plugin-sårbarhed scannes for og misbruges i en enorm skala. Angribere retter deres automatiske værktøjer mod WordPress først.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> WordPress kører 38,2 % af alle websites, og det er ikke en positiv andel. Så én plugin-sårbarhed rammer millioner af dem. <span class="src"><a href="https://w3techs.com/technologies/details/cm-wordpress">W3Techs WordPress</a></span></p>
               <div class="mini"><figure class="bars">
               <figcaption class="label">Andel af alle websites, dec. 2026</figcaption>
               <div class="br hl" title="WordPress: 38,2 %"><span class="bl">WordPress</span><span class="bt"><span class="bf" style="--w:100.0%"></span></span><span class="bv">38.2%</span></div>
@@ -674,7 +675,7 @@
               <div class="br" title="Drupal: 0,6 %"><span class="bl">Drupal</span><span class="bt"><span class="bf" style="--w:1.6%"></span></span><span class="bv">0.6%</span></div>
               <p class="src"><a href="https://w3techs.com/technologies/history_overview/content_management/all">W3Techs, månedlig CMS-brug</a></p>
             </figure></div>
-              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Brug en mindre, mindre ensartet stack uden serverkode at scanne efter, så du ryger af listen over masseangreb.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Brug en mindre, mindre ensartet stack uden serverkode, så du ikke er på listen ift. masseangreb.</p>
             </div>
           </ds-accordion>
           </div>
@@ -710,16 +711,16 @@
           <ds-accordion icon="plus">
             <span slot="summary" class="point"><span class="num">11</span><span class="title">Kan ikke skaleres</span></span>
             <div slot="details" class="body">
-              <p class="lead">Det monolitiske PHP-og-MySQL-design skalerer ikke, så vækst betyder, at man skal helt væk fra det.</p>
-              <p>Hver sidevisning starter hele applikationen og spørger én database, så skalering betyder flere cachelag og større servere. Så snart du har brug for rigtige API'er, baggrundsjobs eller edge-levering, ender du alligevel med at bygge om på en anden stack.</p>
+              <p class="lead">PHP + MySQL-setuppet skalerer ikke, så hvis din virksomhed vækster, skal I alligevel flytte væk fra WP.</p>
+              <p>Hver sidevisning starter hele applikationen og spørger én database, så skalering betyder flere lag af caching og større servere. Så snart du har brug for rigtige API'er, baggrundsjobs eller edge-levering, ender du alligevel med at bygge uden om WP.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Start på en stack med API'er, køer og edge-levering indbygget, så vækst betyder mere kapacitet, ikke en omskrivning.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">12</span><span class="title">Fremtidens udviklere<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>PHP: 26,2 % → 18,9 % af udviklerne</span></span></span>
+            <span slot="summary" class="point"><span class="num">12</span><span class="title">Mangel på udviklere<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>PHP: 26,2 % → 18,9 % af udviklerne</span></span></span>
             <div slot="details" class="body">
               <p class="lead">Stack Overflows årlige udviklerundersøgelse viser, at PHP ikke længere er et sprog, de fleste udviklere vælger.</p>
-              <p>PHP er gledet ned ad undersøgelsens lister over de sprog, udviklere bruger og gerne vil bruge. Det gør rekrutteringsgrundlaget mindre og skubber de bedste værktøjer og biblioteker over i andre økosystemer.</p>
+              <p>PHP er røget ned af ranglisten over de sprog, udviklere bruger og underviser i og gerne selv vil bruge. Det kan gøre det at rekruttere i fremtiden.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Brugen af PHP faldt fra 26,2 % af udviklerne i 2020 til 18,9 % i 2025. TypeScript ligger på 43,6 %. <span class="src"><a href="https://survey.stackoverflow.co/2020">Stack Overflow Developer Survey 2020</a>, <a href="https://survey.stackoverflow.co/2025/technology/">Stack Overflow Developer Survey 2025</a></span></p>
               <div class="mini"><figure class="bars">
               <figcaption class="label">Udviklere, der bruger PHP</figcaption>
@@ -727,24 +728,25 @@
               <div class="br hl" title="2025: 18.9%"><span class="bl">2025</span><span class="bt"><span class="bf" style="--w:72.1%"></span></span><span class="bv">18.9%</span></div>
               <p class="src"><a href="https://survey.stackoverflow.co/2020">Stack Overflow Developer Survey 2020</a>, <a href="https://survey.stackoverflow.co/2025/technology/">Stack Overflow Developer Survey 2025</a></p>
             </figure></div>
-              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Byg i et sprog med et voksende økosystem og rekrutteringsgrundlag, fx TypeScript.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Byg jeres tech et sprog med et voksende økosystem og rekrutteringsgrundlag, fx TypeScript.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
             <span slot="summary" class="point"><span class="num">13</span><span class="title">Langsomme sider</span></span>
             <div slot="details" class="body">
-              <p class="lead">Hver side bygges fra bunden, hver gang nogen beder om den, og langsomme sider koster kunder.</p>
-              <p>En langsom side koster salg og placering i søgemaskinerne. På WordPress betaler du for at skjule langsomheden med caching og større servere, og de sider, der tjener pengene, som kurven og kunder, der er logget ind, tager stadig den langsomme vej.</p>
-              <p class="tech"><span class="label">Tekniske detaljer</span> PHP er langsomt ved siden af moderne stacks som Go, Rust og Node.js. WordPress bygger hver side forfra ved hver request, så det læner sig op ad page caching for at være hurtigt. Kompilerede services i Go eller Rust eller edge-renderede sites leverer dynamiske sider hurtigere med langt mindre infrastruktur.</p>
+              <p class="lead">Hver side bygges fra bunden, hver gang nogen beder om den, og langsomme sider koster kunder. Det er et faktum.</p>
+              <p>En langsom side koster salg og placering i søgemaskinerne. På WordPress betaler du for at skjule langsomheden med caching og større servere, og de sider, der tjener pengene, som kurven og kunder, der er logget ind, skal selvfølgelig altid loades uden caching.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> PHP er langsomt sammenlignet med Go, Rust og Node.js. WordPress bygger hver side igen og igen ved hver request, så det læner sig op ad page caching for at være hurtigt. Kompilerede services i Go eller Rust eller edge-renderede sites leverer dynamiske sider hurtigere med langt mindre infrastruktur.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Render statisk eller på edge, og kør de dynamiske dele i hurtige runtimes tæt på den besøgende.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
             <span slot="summary" class="point"><span class="num">14</span><span class="title">Fejl, som dine kunder finder<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>TypeScript 43,6 % mod PHP 18,9 %</span></span></span>
             <div slot="details" class="body">
-              <p class="lead">Fejl i koden bliver fundet af dine kunder, ikke af udvikleren.</p>
-              <p>Intet tjekker koden, før den går live, så en fejl viser sig som en ødelagt side eller betaling på dit website. Hver ændring tager længere tid, fordi udvikleren må teste i hånden, hvad et moderne værktøj tjekker på sekunder.</p>
-              <p class="tech"><span class="label">Tekniske detaljer</span> WordPress' PHP er stort set utypet, uden noget i nærheden af det sikkerhedsnet, TypeScript giver dig. Core og de fleste plugins sender løse arrays og blandede værdier rundt, så fejl dukker op i runtime i produktion i stedet for i din editor. Refactoring er risikabelt, fordi intet fortæller dig, hvad du lige har ødelagt.</p>
+              <p class="lead">Fejl i koden bliver oftest fundet af dine kunder, ikke af udvikleren.</p>
+              <p>Umiddelbart er der ingen automatisk tjekker koden, før den er live, så en fejl kan vise sig ved at lægge hele siden ned..</p>
+              <p>Hver ændring tager lang tid at teste, fordi den skal lægges på serveren.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> WordPress' PHP er stort set utypet, uden noget i nærheden af det sikkerhedsnet, TypeScript giver dig. Core og de fleste plugins sender løse arrays og blandede værdier rundt, så fejl dukker op i runtime i produktionen i stedet for i din editor. Refactoring er risikabelt, fordi intet logger til dig, hvad du lige har ødelagt.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> 43,6 % af udviklerne bruger nu TypeScript, mere end dobbelt så mange som de 18,9 %, der bruger PHP. <span class="src"><a href="https://survey.stackoverflow.co/2025/technology/">Stack Overflow Developer Survey 2025</a></span></p>
               <div class="mini"><figure class="bars">
               <figcaption class="label">Udviklere, der bruger hvert sprog, 2025</figcaption>
@@ -752,15 +754,15 @@
               <div class="br hl" title="PHP: 18,9 %"><span class="bl">PHP</span><span class="bt"><span class="bf" style="--w:43.3%"></span></span><span class="bv">18.9%</span></div>
               <p class="src"><a href="https://survey.stackoverflow.co/2025/technology/">Stack Overflow Developer Survey 2025</a></p>
             </figure></div>
-              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Skriv i TypeScript med strikse typer, så fejl viser sig i editoren, og refactoring er sikkert.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Skriv i TypeScript med static types, så fejl viser sig i editoren, og refactoring er sikkert.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">15</span><span class="title">Én ændring vælter en anden</span></span>
+            <span slot="summary" class="point"><span class="num">15</span><span class="title">Én ændring overskriver noget andet</span></span>
             <div slot="details" class="body">
               <p class="lead">En ændring ét sted på sitet kan ødelægge noget et helt andet sted.</p>
               <p>Delene i et WordPress-site deler de samme løse data, så en lille opgave får bivirkninger, ingen havde planlagt. Du betaler for opgaven og bagefter for at finde ud af, hvad den ødelagde.</p>
-              <p class="tech"><span class="label">Tekniske detaljer</span> Global state er overalt. $post, $wpdb, $wp_query og andre globale variabler bliver læst og ændret overalt i core og plugins. Det gør koden svær at teste og nem at ødelægge ved et uheld.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> Wordpress har et global state der findes overalt. $post, $wpdb, $wp_query og andre globale variabler bliver læst og ændret overalt i core og plugins. Det gør koden svær at teste og nem at ødelægge ved et uheld.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Send data ind som argumenter, og hold state lokalt, så hver del kan testes for sig.</p>
             </div>
           </ds-accordion>
@@ -769,7 +771,7 @@
             <div slot="details" class="body">
               <p class="lead">Hver opdatering testes ved at klikke rundt på dit rigtige website.</p>
               <p>De fleste temaer og plugins har ingen automatiske tjek. Så en opdatering bliver enten sprunget over, og hullerne står åbne, eller prøvet på det rigtige site, hvor dine kunder finder fejlene først.</p>
-              <p class="tech"><span class="label">Tekniske detaljer</span> Test er en eftertanke. De fleste temaer og plugins kommer uden automatiske tests, og det er besværligt at sætte WordPress' egen testsuite op. Hver opdatering bliver tjekket ved at klikke rundt i produktion.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> Tests er noget, man måske foretager sig. De fleste temaer og plugins kommer uden automatiske tests, og det er besværligt at sætte WordPress' egen testsoftware op. Hver opdatering bliver tjekket ved at klikke rundt i produktionen.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Gør tests til en del af projektet fra dag ét, og kør dem ved hvert commit i CI.</p>
             </div>
           </ds-accordion>
@@ -778,7 +780,7 @@
             <div slot="details" class="body">
               <p class="lead">Før en udvikler kan ændre én linje, går der timer med at sætte en kopi af dit site op.</p>
               <p>Den tid betaler du for ved hver opgave og hver ny udvikler. Små rettelser bliver dyre, så de venter, og sitet sakker bagud.</p>
-              <p class="tech"><span class="label">Tekniske detaljer</span> Lokal udvikling er besværlig. Du skal have PHP, MySQL, en webserver og en kopi af produktionsdatabasen, før du kan ændre en linje. Moderne stacks starter med én kommando og laver selv deres testdata.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> Lokal WP-udvikling er besværlig, nærmest umulig, og ikke normalt som WP-udvikler. Du skal have PHP, MySQL, en webserver og en kopi af produktionsdatabasen, før du kan ændre noget. Moderne stacks starter med én kommando og opretter selv testdata.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Vælg en stack, der starter lokalt med én kommando og selv laver sine testdata.</p>
             </div>
           </ds-accordion>
@@ -786,7 +788,7 @@
             <span slot="summary" class="point"><span class="num">18</span><span class="title">Plugins vælter hinanden</span></span>
             <div slot="details" class="body">
               <p class="lead">To plugins kan have hver sin kopi af den samme byggeklods med, og så går sitet ned.</p>
-              <p>Intet holder styr på, hvilke dele dit site er bygget af, og i hvilken version. Resultatet er en hvid skærm efter en opdatering og en regning for at finde ud af, hvilket plugin der gjorde det.</p>
+              <p>Intet holder styr på, hvilke dele dit site er bygget af, og version dit site har. Resultatet er en hvid skærm efter opdatering og en regning for at finde ud af, hvilket plugin der gjorde det.</p>
               <p class="tech"><span class="label">Tekniske detaljer</span> Håndtering af afhængigheder er ikke indbygget. Core og de fleste plugins bruger ikke Composer, og plugins pakker deres egne kopier af biblioteker med. To plugins, der indlæser forskellige versioner af samme bibliotek, er en klassisk kilde til fatale fejl.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Brug en package manager med en lockfile, så hvert bibliotek findes i præcis én version.</p>
             </div>
@@ -795,7 +797,7 @@
             <span slot="summary" class="point"><span class="num">19</span><span class="title">Bygget på tyve år gammel kode<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>29 % af PHP-sites på PHP uden support</span></span></span>
             <div slot="details" class="body">
               <p class="lead">Dit site kører på kode, der er skrevet, som man byggede websites for tyve år siden.</p>
-              <p>WordPress holder gammel kode i live, så intet går i stykker, og dermed bliver gamle svagheder også stående. Færre udviklere vil arbejde i den, så de gode er sværere at finde.</p>
+              <p>WordPress kører gammel kode i live, så intet går i stykker der allerede kører i dag, og derfor bliver gamle svagheder også stående. Færre udviklere vil arbejde i den, så de gode er sværere at finde.</p>
               <p class="tech"><span class="label">Tekniske detaljer</span> Bagudkompatibilitet slæber årtiers legacy med sig. WordPress undgår at ødelægge gammel kode, så forældede funktioner og gamle mønstre bliver hængende i årevis. Nye udviklere lærer af en kodebase, der viser, hvordan PHP blev skrevet i 00'erne.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> 29 % af PHP-websites kører stadig PHP 7 eller ældre, alle uden support. Drupal viser, hvor det ender: 27,7 % af Drupal-sites kører stadig Drupal 7, der har været uden support siden 5. januar 2025. <span class="src"><a href="https://w3techs.com/technologies/details/pl-php">W3Techs PHP</a>, <a href="https://w3techs.com/technologies/details/cm-drupal">W3Techs Drupal</a>, <a href="https://www.drupal.org/about/announcements/blog/drupal-7-has-reached-end-of-life-psa-2025-01-06">Drupal 7 end of life</a></span></p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Den 21. oktober 2026 rettede PHP to kritiske fejl, kendt som PHP2Shell, der lader en angriber køre kode på en server uden at logge ind. Fem dage senere var 93,6 % af de omkring to millioner servere, der kunne måles, stadig ikke opdateret. <span class="src"><a href="https://www.php.net/archive/2026.php">PHP</a>, <a href="https://www.ox.security/blog/php2shell-day-5-the-panic-hasnt-turned-into-patching/">Ox Security</a></span></p>
@@ -813,9 +815,9 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">20</span><span class="title">Cache som krykke<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>46 % består Core Web Vitals mod Drupals 63 %</span></span></span>
+            <span slot="summary" class="point"><span class="num">20</span><span class="title">Cache som eftertanke<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>46 % består Core Web Vitals mod Drupals 63 %</span></span></span>
             <div slot="details" class="body">
-              <p class="lead">Caching er et hack lagt ovenpå.</p>
+              <p class="lead">Caching er et patch lagt ovenpå WP.</p>
               <p>Hastigheden kommer fra page cache-plugins, object caches og CDN'er, der er lappet rundt om en langsom kerne. Indloggede brugere, kurve og personlige sider falder direkte igennem til den langsomme vej.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Kun 46 % af WordPress-sites bestod Core Web Vitals i november 2025; Drupal bestod med 63 %. <span class="src"><a href="https://www.searchenginejournal.com/wordpress-versus-everyone-the-top-cms-for-core-web-vitals/555746/">HTTP Archive Core Web Vitals-rapport</a></span></p>
               <div class="mini"><figure class="bars">
@@ -894,9 +896,9 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">23</span><span class="title">Flytning kan ødelægge sitet</span></span>
+            <span slot="summary" class="point"><span class="num">23</span><span class="title">Nærmest umuligt at flytte</span></span>
             <div slot="details" class="body">
-              <p class="lead">At flytte dit site til en ny adresse kan stille og roligt ødelægge dets indstillinger.</p>
+              <p class="lead">At flytte dit site til en ny adresse kan potentielt ødelægge dets indstillinger.</p>
               <p>WordPress gemmer indstillinger i et format, der går i stykker, når de ændres med almindelige værktøjer. En flytning til et nyt domæne eller en ny host kræver særlig omhu, og når det går galt, opdager du det senere, lidt ad gangen.</p>
               <p class="tech"><span class="label">Tekniske detaljer</span> Serialiseret PHP ligger direkte i databasen. Indstillinger og meta gemmes ofte som serialiserede PHP-strenge, så en almindelig søg-og-erstat på et domæne kan ødelægge dem. At flytte et site til en ny URL kræver særlige værktøjer bare for ikke at ødelægge det.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Gem strukturerede data som JSON eller rigtige kolonner, aldrig som serialiserede sprogobjekter.</p>
