@@ -11,11 +11,10 @@
   const css = `
     .dz-mark, .dz-send { all: unset; box-sizing: border-box; cursor: pointer; font-family: "Inter Arrows", var(--comp); text-transform: uppercase; letter-spacing: 0.06em; font-size: calc(13px * var(--ds-sf, 1)); line-height: var(--u); color: var(--muted); white-space: nowrap; }
     .dz-mark { border-bottom: 1px dashed currentColor; }
-    .dz-mark:hover, .dz-send:hover { color: var(--ink); }
+    @media (hover: hover) and (pointer: fine) { .dz-mark:hover, .dz-send:hover { color: var(--ink); } }
     .dz-mark:focus-visible, .dz-send:focus-visible { outline: 1px solid var(--ink); outline-offset: 2px; }
     .dz-field { outline: 0; transition: border-color 120ms ease-out; }
     .dz-field:focus { border-bottom-color: var(--ink); }
-    @media (pointer: coarse) { .dz-field { font-size: 16px; } }
     .dz-send { color: var(--ink); padding: 0 calc(var(--u) / 2); border: 1px solid var(--ink); }
     .dz-send[disabled] { opacity: 0.4; cursor: default; }
     .dz-row { display: flex; align-items: center; gap: calc(var(--u) / 2); min-height: calc(2 * var(--u)); }
@@ -54,6 +53,18 @@
     .dz-contact .dz-field { flex: none; width: 100%; }
     .dz-contact .dz-send { align-self: flex-start; }
     .dz-end { max-width: calc(20 * var(--u)); margin-top: var(--u); }
+    @media (max-width: 700px), (pointer: coarse) and (max-width: 960px) {
+      .dz-who { flex-wrap: wrap; }
+      .dz-who .dz-field.dz-short { flex: 1 1 calc(8 * var(--u)); }
+      .dz-comments li { column-gap: calc(var(--u) / 2); }
+    }
+    @media (pointer: coarse) {
+      .dz-field { height: calc(2 * var(--u)); padding-top: var(--u); font-size: max(16px, calc(15px * var(--ds-sf, 1))); }
+      .dz-talk .dz-row { align-items: flex-end; }
+      .dz-send, .dz-mark, button.dz-avatar { position: relative; -webkit-user-select: none; user-select: none; }
+      .dz-send::after, .dz-mark::after, button.dz-avatar::after { content: ""; position: absolute; inset: calc(var(--u) / -2); }
+      .dz-send:active, .dz-mark:active, button.dz-avatar:active { opacity: 0.55; }
+    }
   `;
 
   const make = (tag, props = {}, ...children) => {
@@ -80,7 +91,7 @@
     return words.failed;
   };
 
-  const field = (name, placeholder, props = {}) => make("input", { className: "dz-field", name, placeholder, required: true, autocomplete: "off", ...props });
+  const field = (name, placeholder, props = {}) => make("input", { className: "dz-field", name, placeholder, required: true, autocomplete: "off", enterKeyHint: "send", ...props });
   const sender = () => make("button", { className: "dz-send", type: "submit", textContent: words.send });
 
   const submitting = (form, path, read, done) => form.addEventListener("submit", async event => {
@@ -131,7 +142,7 @@
   };
 
   const contactForm = () => {
-    const site = field("site", words.site, { maxLength: 200 }), email = field("email", words.email, { type: "email", maxLength: 200, autocomplete: "email" });
+    const site = field("site", words.site, { maxLength: 200, inputMode: "url", autocapitalize: "none", spellcheck: false }), email = field("email", words.email, { type: "email", maxLength: 200, autocomplete: "email" });
     const form = make("form", { className: "dz-contact" }, make("p", { className: "dz-ask", textContent: words.ask }), make("div", { className: "dz-row" }, site, email, sender()), make("output", { className: "dz-said" }));
     submitting(form, "/api/contact", () => ({ site: site.value.trim(), email: email.value.trim() }), () => form.querySelector(".dz-row").remove());
     return form;
