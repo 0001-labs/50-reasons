@@ -52,7 +52,7 @@
     .dz-contact .dz-row { flex-direction: column; align-items: stretch; margin-top: calc(var(--u) / 2); }
     .dz-contact .dz-field { flex: none; width: 100%; }
     .dz-contact .dz-send { align-self: flex-start; }
-    .dz-end { max-width: calc(20 * var(--u)); margin-top: var(--u); }
+    .dz-end { border-top: 1px solid var(--rule); padding-top: var(--u); }
     @media (max-width: 700px), (pointer: coarse) and (max-width: 960px) {
       .dz-who { flex-wrap: wrap; }
       .dz-who .dz-field.dz-short { flex: 1 1 calc(8 * var(--u)); }
@@ -182,7 +182,7 @@
       threads.push({ list, answer });
       (area.querySelector(".sheet") ?? area).append(make("section", { className: "dz-band", ariaLabel: words.discussion }, make("p", { className: "label", textContent: words.discussion }), list, form, make("p", { className: "dz-note", textContent: words.note })));
     }
-    (document.querySelector("#sources .credits") ?? document.querySelector("#sources .sources-page"))?.append(make("div", { className: "dz-end" }, contactForm()));
+    document.querySelector("#future-proof .side")?.append(make("div", { className: "dz-end" }, contactForm()));
     paint();
     if (threads.length) load();
   };
