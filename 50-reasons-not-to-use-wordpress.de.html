@@ -351,7 +351,7 @@
     .reasons ds-accordion::part(summary) { margin-inline: 0; padding-inline: 0; }
     .reasons ds-accordion { border-bottom: 0 !important; box-shadow: inset 0 calc(-1px / var(--dpr, 1)) 0 var(--rule); }
     .reasons ds-accordion::part(row) { min-height: calc(4 * var(--u)) !important; height: auto; align-items: center; }
-    .reasons .point { padding: 0 !important; }
+    .reasons .point { padding: 0 var(--u) 0 0 !important; }
     .gridprobe { position: absolute; width: var(--u); height: 0; visibility: hidden; pointer-events: none; }
     .num, .tn, .bv, .stats dt, .cmp td, .kicker, .stat, .t-num { font-variant-numeric: tabular-nums lining-nums; }
     .bars { gap: 0 !important; }
@@ -657,7 +657,7 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">15</span><span class="title">Eine Änderung zerstört eine andere</span></span>
+            <span slot="summary" class="point"><span class="num">15</span><span class="title">Änderungen stören einander</span></span>
             <div slot="details" class="body">
               <p class="lead">Eine Änderung an einer Stelle der Website kann an ganz anderer Stelle etwas zerstören.</p>
               <p>Die Teile einer WordPress-Website teilen sich dieselben losen Daten, also hat ein kleiner Auftrag Nebenwirkungen, die niemand geplant hat. Sie zahlen für den Auftrag und danach dafür, herauszufinden, was er zerstört hat.</p>
@@ -666,7 +666,7 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">16</span><span class="title">Updates werden an Ihren Kunden getestet</span></span>
+            <span slot="summary" class="point"><span class="num">16</span><span class="title">Kunden testen die Updates</span></span>
             <div slot="details" class="body">
               <p class="lead">Jedes Update wird getestet, indem jemand auf Ihrer echten Website herumklickt.</p>
               <p>Die meisten Themes und Plugins bringen keine automatischen Prüfungen mit. Ein Update wird also entweder ausgelassen, und die Lücken bleiben offen, oder auf der echten Website ausprobiert, wo Ihre Kunden die Fehler zuerst finden.</p>
@@ -684,7 +684,7 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">18</span><span class="title">Plugins, die sich gegenseitig abschießen</span></span>
+            <span slot="summary" class="point"><span class="num">18</span><span class="title">Plugins stören einander</span></span>
             <div slot="details" class="body">
               <p class="lead">Zwei Plugins können je eine eigene Kopie desselben Bausteins mitbringen, und die Website stürzt ab.</p>
               <p>Nichts hält fest, aus welchen Teilen Ihre Website besteht und in welcher Version. Das Ergebnis ist ein weißer Bildschirm nach einem Update und eine Rechnung dafür, herauszufinden, welches Plugin es war.</p>
@@ -795,7 +795,7 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">23</span><span class="title">Ein Umzug kann die Website beschädigen</span></span>
+            <span slot="summary" class="point"><span class="num">23</span><span class="title">Ein Umzug kann schaden</span></span>
             <div slot="details" class="body">
               <p class="lead">Der Umzug Ihrer Website auf eine neue Adresse kann ihre Einstellungen unbemerkt beschädigen.</p>
               <p>WordPress speichert Einstellungen in einem Format, das kaputtgeht, wenn man sie mit normalen Werkzeugen ändert. Ein Umzug auf eine neue Domain oder einen neuen Host braucht besondere Sorgfalt, und wenn er schiefgeht, merken Sie es später, Stück für Stück.</p>
@@ -804,7 +804,7 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">24</span><span class="title">Kein sicherer Ort für Änderungen</span></span>
+            <span slot="summary" class="point"><span class="num">24</span><span class="title">Kein sicherer Ort zum Testen</span></span>
             <div slot="details" class="body">
               <p class="lead">Die Adresse Ihrer Website steht tausendfach in ihren Inhalten.</p>
               <p>Das macht eine Testkopie der Website schwer zu pflegen, also werden Änderungen auf der echten Website ausprobiert. Eine neue Domain heißt, die ganze Datenbank umzuschreiben, mit dem Risiko toter Links und Bilder.</p>
@@ -813,7 +813,7 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">25</span><span class="title">Einstellungen, die niemand nachverfolgen kann</span></span>
+            <span slot="summary" class="point"><span class="num">25</span><span class="title">Einstellungen ohne Spur</span></span>
             <div slot="details" class="body">
               <p class="lead">Niemand kann sehen, wer eine Einstellung geändert hat, oder sie zurücksetzen.</p>
               <p>Wie Ihre Website eingerichtet ist, liegt in derselben Datenbank wie Ihre Beiträge, ohne Verlauf. Eine Änderung, die auf einer Kopie getestet wurde, muss auf der echten Website von Hand noch einmal durchgeklickt werden, und ein falscher Klick lässt sich nicht rückgängig machen.</p>
@@ -822,7 +822,7 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">26</span><span class="title">Schwer mit irgendetwas zu verbinden</span></span>
+            <span slot="summary" class="point"><span class="num">26</span><span class="title">Schwer zu verbinden</span></span>
             <div slot="details" class="body">
               <p class="lead">Ihre Website mit einer App, einem Buchungssystem oder Ihrer Buchhaltung zu verbinden, ist schwerer, als es sein sollte.</p>
               <p>WordPress hat erst spät gelernt, mit anderen Systemen zu sprechen, und Sicherheits-Plugins schalten das oft ab. Jede Verbindung wird zu einem Sonderauftrag, den Sie bezahlen, und sie kann beim nächsten Update brechen.</p>
@@ -953,7 +953,7 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">37</span><span class="title">Fehler zu finden dauert Stunden</span></span>
+            <span slot="summary" class="point"><span class="num">37</span><span class="title">Fehlersuche dauert Stunden</span></span>
             <div slot="details" class="body">
               <p class="lead">Wenn etwas schiefgeht, kann die Suche nach der Ursache Stunden dauern.</p>
               <p>Jedes Plugin kann von überall ändern, was jeder andere Teil der Website tut. Ein Entwickler muss also Code von Dutzenden Autoren lesen, um einen Fehler zu finden, und Sie zahlen für die Suche vor der Korrektur.</p>
@@ -962,7 +962,7 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">38</span><span class="title">Änderungen gehen direkt auf die echte Website</span></span>
+            <span slot="summary" class="point"><span class="num">38</span><span class="title">Änderungen gehen direkt live</span></span>
             <div slot="details" class="body">
               <p class="lead">Änderungen werden direkt auf Ihrer echten Website gemacht, ohne Weg zurück.</p>
               <p>Es gibt keinen festen, sicheren Weg, eine Änderung auf einer WordPress-Website zu veröffentlichen. Ein Fehler ist sofort live, vor Ihren Kunden, und rückgängig machen heißt, ein Backup einzuspielen, falls es eines gibt.</p>
@@ -980,7 +980,7 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">40</span><span class="title">Geplante Aufgaben, die nicht laufen</span></span>
+            <span slot="summary" class="point"><span class="num">40</span><span class="title">Geplante Aufgaben laufen nicht</span></span>
             <div slot="details" class="body">
               <p class="lead">Geplante Aufgaben laufen nur, wenn jemand Ihre Website besucht.</p>
               <p>Ein Newsletter, ein Backup oder ein Lagerabgleich kann an einem ruhigen Tag zu spät oder gar nicht laufen. Sie merken es, wenn ein Kunde fragt, wo seine E-Mail bleibt.</p>

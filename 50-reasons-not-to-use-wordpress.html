@@ -351,7 +351,7 @@
     .reasons ds-accordion::part(summary) { margin-inline: 0; padding-inline: 0; }
     .reasons ds-accordion { border-bottom: 0 !important; box-shadow: inset 0 calc(-1px / var(--dpr, 1)) 0 var(--rule); }
     .reasons ds-accordion::part(row) { min-height: calc(4 * var(--u)) !important; height: auto; align-items: center; }
-    .reasons .point { padding: 0 !important; }
+    .reasons .point { padding: 0 var(--u) 0 0 !important; }
     .gridprobe { position: absolute; width: var(--u); height: 0; visibility: hidden; pointer-events: none; }
     .num, .tn, .bv, .stats dt, .cmp td, .kicker, .stat, .t-num { font-variant-numeric: tabular-nums lining-nums; }
     .bars { gap: 0 !important; }
@@ -666,7 +666,7 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">16</span><span class="title">Updates tested on your customers</span></span>
+            <span slot="summary" class="point"><span class="num">16</span><span class="title">Customers test the updates</span></span>
             <div slot="details" class="body">
               <p class="lead">Every update is tested by clicking around on your live site.</p>
               <p>Most themes and plugins come with no automatic checks. So an update is either skipped, which leaves holes open, or tried on the live site, where your customers find the faults first.</p>
@@ -684,7 +684,7 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">18</span><span class="title">Plugins that crash each other</span></span>
+            <span slot="summary" class="point"><span class="num">18</span><span class="title">Plugins crash each other</span></span>
             <div slot="details" class="body">
               <p class="lead">Two plugins can each bring their own copy of the same building block, and the site crashes.</p>
               <p>Nothing keeps track of which parts your site is built from, or in which version. The result is a white screen after an update, and a bill for working out which plugin did it.</p>
@@ -795,7 +795,7 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">23</span><span class="title">A move can corrupt the site</span></span>
+            <span slot="summary" class="point"><span class="num">23</span><span class="title">Moving can break the site</span></span>
             <div slot="details" class="body">
               <p class="lead">Moving your site to a new address can quietly corrupt its settings.</p>
               <p>WordPress stores settings in a format that breaks when they are changed with normal tools. A move to a new domain or host needs special care, and when it goes wrong you find out later, piece by piece.</p>
@@ -804,7 +804,7 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">24</span><span class="title">No safe place to try changes</span></span>
+            <span slot="summary" class="point"><span class="num">24</span><span class="title">No safe place to test</span></span>
             <div slot="details" class="body">
               <p class="lead">Your site's address is written into its content thousands of times.</p>
               <p>That makes a test copy of the site hard to keep, so changes get tried on the live site. A new domain means rewriting the whole database, with the risk of dead links and images.</p>
@@ -822,7 +822,7 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">26</span><span class="title">Hard to connect to anything</span></span>
+            <span slot="summary" class="point"><span class="num">26</span><span class="title">Hard to connect</span></span>
             <div slot="details" class="body">
               <p class="lead">Connecting your site to an app, a booking system or your accounts is harder than it should be.</p>
               <p>WordPress learned late to talk to other systems, and security plugins often switch that off. Each connection becomes a custom job you pay for, and it can break at the next update.</p>
@@ -962,7 +962,7 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">38</span><span class="title">Changes go straight to the live site</span></span>
+            <span slot="summary" class="point"><span class="num">38</span><span class="title">Changes go straight live</span></span>
             <div slot="details" class="body">
               <p class="lead">Changes are made directly on your live site, with no way back.</p>
               <p>There is no standard, safe way to publish a change to a WordPress site. A mistake is live at once, in front of customers, and undoing it means restoring a backup, if there is one.</p>
@@ -980,7 +980,7 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">40</span><span class="title">Scheduled jobs that don't run</span></span>
+            <span slot="summary" class="point"><span class="num">40</span><span class="title">Scheduled jobs don't run</span></span>
             <div slot="details" class="body">
               <p class="lead">Scheduled jobs only run when someone visits your site.</p>
               <p>A newsletter, a backup or a stock update can run late or not at all on a quiet day. You find out when a customer asks where their email is.</p>
