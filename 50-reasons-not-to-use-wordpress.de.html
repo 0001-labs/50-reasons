@@ -1238,6 +1238,7 @@
     addEventListener("resize", alignBar); document.fonts?.ready.then(alignBar); alignBar();
     const title = document.querySelector("h1"); const fitTitle = () => { title.style.removeProperty("font-size"); let size = parseFloat(getComputedStyle(title).fontSize); while (size > 24 && title.getBoundingClientRect().height > 2.35 * size) title.style.setProperty("font-size", (size -= 2) + "px", "important"); }; addEventListener("resize", fitTitle); document.fonts?.ready.then(fitTitle); fitTitle();
     document.addEventListener("click", e => { const acc = e.target.closest?.("ds-accordion"); if (acc) setTimeout(() => acc.toggleAttribute("data-open", !!acc.shadowRoot?.querySelector("details")?.open), 60); });
+    const plusSheet = new CSSStyleSheet(); plusSheet.replaceSync(".chevron { --ds-icon-size: 24px; }"); customElements.whenDefined("ds-accordion").then(() => document.querySelectorAll("ds-accordion").forEach(acc => Promise.resolve(acc.updateComplete).then(() => acc.shadowRoot?.adoptedStyleSheets.push(plusSheet))));
     const navLinks = [...tabsEl.querySelectorAll("a[data-for]")];
     navLinks.forEach(a => { const p = document.getElementById(a.dataset.for); if (p) a.style.setProperty("--c", getComputedStyle(p).getPropertyValue("--c")); });
     const sizeTabs = () => { const i = Math.max(0, current()); navLinks.forEach((a, j) => a.style.setProperty("--d", Math.min(4, Math.abs(j - i)))); };
