@@ -3,9 +3,9 @@
   const api = (script?.dataset.api ?? "").replace(/\/$/, "");
   const lang = ["da", "de"].find(code => (document.documentElement.lang || "").startsWith(code)) ?? "en";
   const words = {
-    en: { send: "Send", checking: "Checking…", published: "Published.", held: "Received. It shows once it is checked.", rejected: "Not published", discussion: "Comment this article", add: "Add to the discussion", anonymous: "Anonymous", fresh: "New avatar", mail: "Email for replies, never shown", none: "No comments yet.", note: "Discussion is moderated.", reply: "Reply", replyTo: "Reply to {name}", ask: "Send me your site address. I answer what the move takes.", site: "yoursite.com", email: "Your email", received: "Thank you. I will answer by email.", failed: "That did not go through. Try again.", tooMany: "Too many in a short time. Try again in an hour." },
-    da: { send: "Send", checking: "Tjekker…", published: "Offentliggjort.", held: "Modtaget. Den vises, når den er tjekket.", rejected: "Ikke offentliggjort", discussion: "Kommentér denne artikel", add: "Vær med i diskussionen", anonymous: "Anonym", fresh: "Ny avatar", mail: "E-mail til svar, vises aldrig", none: "Ingen kommentarer endnu.", note: "Diskussionen modereres.", reply: "Svar", replyTo: "Svar til {name}", ask: "Send mig adressen på dit website. Jeg svarer, hvad flytningen kræver.", site: "ditwebsite.dk", email: "Din e-mail", received: "Tak. Jeg svarer på e-mail.", failed: "Det gik ikke igennem. Prøv igen.", tooMany: "For mange på kort tid. Prøv igen om en time." },
-    de: { send: "Senden", checking: "Wird geprüft…", published: "Veröffentlicht.", held: "Erhalten. Erscheint nach der Prüfung.", rejected: "Nicht veröffentlicht", discussion: "Kommentieren Sie diesen Artikel", add: "Zur Diskussion beitragen", anonymous: "Anonym", fresh: "Neuer Avatar", mail: "E-Mail für Antworten, wird nie gezeigt", none: "Noch keine Kommentare.", note: "Die Diskussion wird moderiert.", reply: "Antworten", replyTo: "Antwort an {name}", ask: "Schicken Sie mir die Adresse Ihrer Website. Ich antworte, was der Umzug braucht.", site: "ihrewebsite.de", email: "Ihre E-Mail", received: "Danke. Ich antworte per E-Mail.", failed: "Das hat nicht geklappt. Bitte erneut versuchen.", tooMany: "Zu viele in kurzer Zeit. Bitte in einer Stunde erneut versuchen." },
+    en: { send: "Send", checking: "Checking…", published: "Published.", held: "Received. It shows once it is checked.", rejected: "Your comment was not approved", discussion: "Comment this article", add: "Add to the discussion", anonymous: "Anonymous", fresh: "New avatar", mail: "Email for replies, never shown", none: "No comments yet.", reply: "Reply", replyTo: "Reply to {name}", ask: "Send me your site address. I answer what the move takes.", site: "yoursite.com", email: "Your email", received: "Thank you. I will answer by email.", failed: "That did not go through. Try again.", tooMany: "Too many in a short time. Try again in an hour." },
+    da: { send: "Send", checking: "Tjekker…", published: "Offentliggjort.", held: "Modtaget. Den vises, når den er tjekket.", rejected: "Din kommentar blev ikke godkendt", discussion: "Kommentér denne artikel", add: "Vær med i diskussionen", anonymous: "Anonym", fresh: "Ny avatar", mail: "E-mail til svar, vises aldrig", none: "Ingen kommentarer endnu.", reply: "Svar", replyTo: "Svar til {name}", ask: "Send mig adressen på dit website. Jeg svarer, hvad flytningen kræver.", site: "ditwebsite.dk", email: "Din e-mail", received: "Tak. Jeg svarer på e-mail.", failed: "Det gik ikke igennem. Prøv igen.", tooMany: "For mange på kort tid. Prøv igen om en time." },
+    de: { send: "Senden", checking: "Wird geprüft…", published: "Veröffentlicht.", held: "Erhalten. Erscheint nach der Prüfung.", rejected: "Ihr Kommentar wurde nicht freigegeben", discussion: "Kommentieren Sie diesen Artikel", add: "Zur Diskussion beitragen", anonymous: "Anonym", fresh: "Neuer Avatar", mail: "E-Mail für Antworten, wird nie gezeigt", none: "Noch keine Kommentare.", reply: "Antworten", replyTo: "Antwort an {name}", ask: "Schicken Sie mir die Adresse Ihrer Website. Ich antworte, was der Umzug braucht.", site: "ihrewebsite.de", email: "Ihre E-Mail", received: "Danke. Ich antworte per E-Mail.", failed: "Das hat nicht geklappt. Bitte erneut versuchen.", tooMany: "Zu viele in kurzer Zeit. Bitte in einer Stunde erneut versuchen." },
   }[lang];
 
   const css = `
@@ -24,6 +24,10 @@
     .dz-talk[data-writing] .dz-who { display: flex; }
     .dz-said { flex: 1 0 100%; font-family: "Inter Arrows", var(--sans); font-size: calc(13px * var(--ds-sf, 1)); line-height: var(--u); color: var(--muted); }
     .dz-said:empty { display: none; }
+    .dz-said[data-state="checking"]::before { content: ""; display: inline-block; box-sizing: border-box; width: calc(var(--u) / 2); height: calc(var(--u) / 2); margin-right: calc(var(--u) / 4); vertical-align: -0.1em; border: 1px solid currentColor; border-top-color: transparent; border-radius: 50%; animation: dz-turn 700ms linear infinite; }
+    .dz-said[data-state="rejected"] { color: var(--ink); }
+    @keyframes dz-turn { to { rotate: 1turn; } }
+    @media (prefers-reduced-motion: reduce) { .dz-said[data-state="checking"]::before { animation: none; border-top-color: currentColor; } }
     .dz-band { margin-top: calc(2 * var(--u)); padding: var(--u) 0 calc(3 * var(--u)); }
     .dz-band > * { max-width: calc(30 * var(--u)); }
     .dz-comments { list-style: none; margin: var(--u) 0 calc(2 * var(--u)); padding: 0; font-family: "Inter Arrows", var(--sans); font-size: calc(15px * var(--ds-sf, 1)); line-height: var(--u); }
@@ -46,7 +50,6 @@
     button.dz-avatar { cursor: pointer; width: var(--u); height: var(--u); }
     button.dz-avatar:focus-visible { outline: 1px solid var(--ink); outline-offset: 2px; }
     .dz-talk { display: grid; row-gap: calc(var(--u) / 2); }
-    .dz-note { font-family: "Inter Arrows", var(--sans); font-size: calc(13px * var(--ds-sf, 1)); line-height: var(--u); margin: var(--u) 0 0; }
     .dz-ask { font-family: "Inter Arrows", var(--sans); font-size: calc(15px * var(--ds-sf, 1)); line-height: var(--u); color: var(--ink); margin: 0; }
     .dz-contact { margin: 0; }
     .dz-contact .dz-row { flex-direction: column; align-items: stretch; margin-top: calc(var(--u) / 2); }
@@ -98,8 +101,10 @@
     event.preventDefault();
     const output = form.querySelector(".dz-said"), button = form.querySelector(".dz-send");
     button.disabled = true;
+    output.dataset.state = "checking";
     output.textContent = words.checking;
     const result = await call(path, read());
+    output.dataset.state = result.status ?? "failed";
     output.textContent = said(result);
     button.disabled = false;
     if (result.status) done?.(result);
@@ -180,7 +185,7 @@
         load();
       });
       threads.push({ list, answer });
-      (area.querySelector(".sheet") ?? area).append(make("section", { className: "dz-band", ariaLabel: words.discussion }, make("p", { className: "label", textContent: words.discussion }), list, form, make("p", { className: "dz-note", textContent: words.note })));
+      (area.querySelector(".sheet") ?? area).append(make("section", { className: "dz-band", ariaLabel: words.discussion }, make("p", { className: "label", textContent: words.discussion }), list, form));
     }
     document.querySelector("#future-proof .side")?.append(make("div", { className: "dz-end" }, contactForm()));
     paint();
