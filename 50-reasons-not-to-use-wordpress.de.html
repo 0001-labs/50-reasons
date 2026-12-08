@@ -501,6 +501,10 @@
       .br .bt { grid-area: 2 / 1 / 3 / 3; align-self: start; }
       .side-cure { font-size: calc(20px * var(--ds-sf, 1)); line-height: calc(25px * var(--ds-sf, 1)); }
       .nextfab { bottom: calc(var(--u) + env(safe-area-inset-bottom, 0px)); box-sizing: border-box; max-width: calc(100% - max(var(--u), env(safe-area-inset-left, 0px)) - max(var(--u), env(safe-area-inset-right, 0px))); padding: calc(var(--u) / 2) var(--u); font-size: calc(16px * var(--ds-sf, 1)); line-height: var(--u); }
+    .tabs { transition: translate 240ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+    .bars-away .tabs { translate: 0 -100%; }
+    .bars-away .nextfab.up { opacity: 0; translate: 0 calc(100% + 2 * var(--u)); visibility: hidden; transition: opacity 160ms ease-out, translate 240ms ease-out, visibility 0s 240ms; }
+    @media (prefers-reduced-motion: reduce) { .tabs { transition: none; } }
       .credits { margin: var(--u) 0 calc(3 * var(--u)) !important; }
       .cr-title { font-size: calc(2 * var(--u)) !important; line-height: calc(2 * var(--u)) !important; }
       .menu-pages a { display: grid; grid-template-columns: var(--u) minmax(0, 1fr); gap: 0 calc(var(--u) / 2); align-content: center; align-items: baseline; padding-block: calc(var(--u) / 4); }
@@ -1290,6 +1294,10 @@
     const setFab = () => { const i = current(); const n = pagesEl[i + 1]; fab.hidden = !n; if (n && fab.dataset.at !== n.id) { const tn = document.querySelector('.tabs a[data-for="' + n.id + '"] .tn'); fab.replaceChildren(...(tn ? [tn.cloneNode(true)] : []), n.getAttribute("aria-label") + " →"); fab.setAttribute("aria-label", fab.dataset.next + ": " + n.getAttribute("aria-label")); fab.setAttribute("href", "#" + n.id); fab.style.setProperty("--c", getComputedStyle(n).getPropertyValue("--c")); fab.dataset.at = n.id; } else if (n) {} else { fab.textContent = fab.dataset.back + " ←"; fab.setAttribute("href", "#" + pagesEl[0].id); } const p = pagesEl[i]; fab.classList.toggle("up", p.scrollHeight - p.scrollTop - p.clientHeight < 160); };
     book.addEventListener("scroll", () => requestAnimationFrame(setFab), { passive: true });
     pagesEl.forEach(p => p.addEventListener("scroll", () => requestAnimationFrame(setFab), { passive: true }));
+    const phoneBars = matchMedia("(max-width: 700px), (pointer: coarse) and (max-width: 960px)"), root = document.documentElement, lastY = new WeakMap(); let barsIdle;
+    const glide = p => { const y = p.scrollTop, d = y - (lastY.get(p) ?? y), end = p.scrollHeight - y - p.clientHeight; lastY.set(p, y); clearTimeout(barsIdle); if (!phoneBars.matches || y < 40 || end < 8 || d < -4) root.classList.remove("bars-away"); else if (d > 4) root.classList.add("bars-away"); if (end < 160) barsIdle = setTimeout(() => root.classList.remove("bars-away"), 500); };
+    pagesEl.forEach(p => p.addEventListener("scroll", () => glide(p), { passive: true }));
+    book.addEventListener("scroll", () => root.classList.remove("bars-away"), { passive: true });
     addEventListener("resize", setFab); addEventListener("click", () => setTimeout(setFab, 300));
     setFab();
     const langMenu = document.getElementById("lang-menu"); langMenu.addEventListener("click", e => { const a = e.target.closest("a[lang]"); if (a) a.href = a.getAttribute("href").split("#")[0] + location.hash; });
