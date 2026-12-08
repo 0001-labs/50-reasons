@@ -206,7 +206,7 @@
     .area .side { background: linear-gradient(in oklab 170deg, color-mix(in srgb, var(--c) 11%, transparent), transparent 60%); padding: var(--u); }
     .area:not(#security) .side:has(figure) { background: linear-gradient(in oklab 180deg, color-mix(in srgb, var(--red) 11%, transparent), color-mix(in srgb, var(--c) 14%, transparent)); }
     .area ds-accordion[open] { background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c) 9%, transparent), transparent 70%); }
-    #start { --c: var(--ds-palette-dark-red-variant); background: radial-gradient(110% 55% at 0% 0% in oklab, color-mix(in srgb, var(--c) 12%, transparent), transparent 60%), radial-gradient(70% 45% at 100% 100% in oklab, color-mix(in srgb, var(--ds-palette-winning) 8%, transparent), transparent 60%); }
+    #start { --c: var(--ds-palette-dark-red-variant); background: linear-gradient(in oklab 170deg, color-mix(in srgb, var(--ink) 9%, transparent), transparent 65%); }
     #start .side { background: linear-gradient(in oklab 170deg, color-mix(in srgb, var(--c) 9%, transparent), transparent 60%); padding: var(--u); }
     #sources { background: radial-gradient(90% 50% at 0% 0% in oklab, color-mix(in srgb, var(--ds-palette-winning) 8%, transparent), transparent 60%); }
     .body .mini { column-span: all; break-inside: avoid; margin: calc(var(--u) / 2) 0 var(--u); max-width: calc(24 * var(--u)); padding: calc(var(--u) / 2) var(--u); background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c, var(--red)) 10%, transparent), transparent 75%); border-left: 2px solid color-mix(in srgb, var(--c, var(--red)) 60%, transparent); }
@@ -524,15 +524,16 @@
         <div class="spread">
           <div class="main" data-ds-prose>
             <p class="byline">By <strong class="me">Joachim Aaløkke Sørensen</strong></p>
-            <p class="standfirst">WordPress and PHP platforms like Drupal are legacy for business. In a year WordPress fell from 43.2% to 38.2% of all websites; Drupal is down to 0.6%. Here is why, the cure for each problem, and the numbers behind it.</p>
+            <p class="standfirst">Businesses equal code. WordPress and similar PHP platforms are dead weight for businesses caught in the dilemma of choosing the right tech stack in a time of change. Here are 50 reasons and arguments for why WordPress should not be part of the discussion.</p>
             <div class="text">
-              <p class="dropcap"><span class="dc">A</span> WordPress site is an easy target, and it is slow. Slow to load, and slow and risky to change. Both cost a business money, and both get worse as the site grows. That is the whole case: security and speed.</p>
-              <p>I build websites and software for businesses, and I still work with WordPress. It put millions of people online, and it has served many of my clients well. I'm not writing this to dunk on it. But it is a blog engine with plugins, built for the last era of the web.</p>
-              <p>This is for people who run a business with a website. It shows what holds you back on WordPress and what the way forward looks like. You don't need to be technical to read it, and it is general information, not advice about your own site.</p>
-              <p>There are fifty problems here, in five areas of ten: security, architecture, PHP, plugins and the future. Each area ends in one cure. Every number links to its source.</p>
+              <p class="dropcap"><span class="dc">I</span>t has been a brutal autumn in WordPress land. Think about it a little longer, and it has probably been brutal for quite a while. I got into servicing WordPress fairly late. I have done it for about a year now, and this article is the culmination of that.</p>
+              <p>I believe businesses should be equipped for a time when code is like water. It flows out of the tap and is close to being almost free.</p>
+              <p>That goes for people with good intentions. Just as much on the dark side. Let's start a discussion about how we create a more secure infrastructure for every kind of business.</p>
+              <p>You don't need to be especially technical to run through these 50 points. They are really just 50 points you can keep in your back pocket for when you have to discuss and argue why you may have hit a wall with WordPress.</p>
+              <p>People who are romantics and still want to argue tabs vs. spaces should probably stop reading here.</p>
             </div>
             <div class="front-chart">
-              <p class="label">WordPress, the last 12 months</p>
+              <p class="label">Share of WordPress sites over the last 12 months</p>
               <figure class="chart zoom">
             <svg viewBox="0 0 520 260" preserveAspectRatio="xMinYMin meet" role="img" aria-label="Share of all websites running WordPress, monthly from December 2025 to December 2026. It fell from 43.2% to 38.2%. The axis starts at 36%. Drupal is at 0.6%, below this scale.">
               <line x1="44" x2="400" y1="200" y2="200" class="g"/><text x="36" y="204" text-anchor="end" class="ax">36%</text><line x1="44" x2="400" y1="180" y2="180" class="g"/><line x1="44" x2="400" y1="160" y2="160" class="g"/><text x="36" y="164" text-anchor="end" class="ax">38%</text><line x1="44" x2="400" y1="140" y2="140" class="g"/><line x1="44" x2="400" y1="120" y2="120" class="g"/><text x="36" y="124" text-anchor="end" class="ax">40%</text><line x1="44" x2="400" y1="100" y2="100" class="g"/><line x1="44" x2="400" y1="80" y2="80" class="g"/><text x="36" y="84" text-anchor="end" class="ax">42%</text><line x1="44" x2="400" y1="60" y2="60" class="g"/><line x1="44" x2="400" y1="40" y2="40" class="g"/><text x="36" y="44" text-anchor="end" class="ax">44%</text><line x1="44" x2="400" y1="20" y2="20" class="g"/><defs><linearGradient id="axis-fade" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="224"><stop offset="0" style="stop-color: var(--rule)"/><stop offset="1" style="stop-color: var(--rule); stop-opacity: 0"/></linearGradient></defs><line x1="44" x2="44" y1="20" y2="200" class="axl"/><line x1="44" x2="44" y1="200" y2="224" style="stroke: url(#axis-fade)"/><text x="44.0" y="240" text-anchor="start" class="ax">Dec 2025</text><text x="130.1" y="240" text-anchor="middle" class="ax">Mar 2026</text><text x="218.2" y="240" text-anchor="middle" class="ax">Jun 2026</text><text x="306.2" y="240" text-anchor="middle" class="ax">Sep 2026</text><text x="400.0" y="240" text-anchor="end" class="ax">Dec 2026</text>
@@ -571,25 +572,25 @@
         <div class="spread">
           <div class="main reasons">
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">1</span><span class="title">Every file is exposed<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>11,334 new vulnerabilities in 2025, up 42%</span></span></span>
+            <span slot="summary" class="point"><span class="num">1</span><span class="title">All files in one place<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>11,334 new vulnerabilities in 2025, 42% more than the year before</span></span></span>
             <div slot="details" class="body">
-              <p class="lead">Every file sits on the server, so one leaked credential or a single vulnerable plugin hands an attacker the whole site.</p>
-              <p>WordPress runs PHP files straight off the web server, and those files can usually write to the server's disk. One exploited plugin can drop a backdoor file that survives updates and quietly serves spam or malware.</p>
-              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Patchstack counted 11,334 new vulnerabilities in the WordPress ecosystem in 2025, 42% more than in 2024. Heavily exploited ones were attacked at scale within a median of 5 hours. <span class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></span></p>
+              <p class="lead">Everything sits on one server. If it gets hacked, you lose your site, and there is no way back.</p>
+              <p>A server is just a computer without a screen. The WordPress program runs PHP files from the server. One rotten plugin can therefore open a backdoor you may never discover.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Patchstack counted 11,334 new vulnerabilities in the WordPress ecosystem in 2025, 42% more than in 2024. The most exploited ones were attacked at scale within 5 hours (median). <span class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></span></p>
               <div class="mini"><figure class="bars">
               <figcaption class="label">New vulnerabilities a year</figcaption>
               <div class="br" title="2024: 7,966"><span class="bl">2024</span><span class="bt"><span class="bf" style="--w:70.3%"></span></span><span class="bv">7,966</span></div>
               <div class="br hl" title="2025: 11,334"><span class="bl">2025</span><span class="bt"><span class="bf" style="--w:100.0%"></span></span><span class="bv">11,334</span></div>
               <p class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></p>
             </figure></div>
-              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Serve static files from a CDN or edge platform, with no PHP on the public server and the CMS behind a login on another host.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> A CDN setup or isolated runtimes on the edge, and if needed put your CMS behind a login on another domain.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">2</span><span class="title">Abandoned plugins<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>46% unfixed at disclosure</span></span></span>
+            <span slot="summary" class="point"><span class="num">2</span><span class="title">Plugins that are not maintained<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>46% unfixed at disclosure</span></span></span>
             <div slot="details" class="body">
-              <p class="lead">Plugins get abandoned by solo developers who burn out or disappear, and the security holes stay open.</p>
-              <p>Many popular plugins are maintained by one person as a side project. When that person stops, the plugin keeps running on thousands of sites with known, unpatched holes, and the owners often never find out.</p>
+              <p class="lead">Plugins are often side projects, built by a single developer.</p>
+              <p>When that person stops maintaining the code, the plugin keeps running, often on thousands of sites, with known, unpatched holes. The site owners and other developers rarely find out.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> 46% of the vulnerabilities found in 2025 had no fix from the developer by the time they were made public. <span class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></span></p>
               <div class="mini"><figure class="bars">
               <figcaption class="label">Vulnerabilities at public disclosure, 2025</figcaption>
@@ -597,22 +598,22 @@
               <div class="br hl" title="Not fixed: 46%"><span class="bl">Not fixed</span><span class="bt"><span class="bf" style="--w:46.0%"></span></span><span class="bv">46%</span></div>
               <p class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></p>
             </figure></div>
-              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Pick fewer, well-funded dependencies, write the small things yourself, and let a bot like Dependabot flag stale or vulnerable ones.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Choose fewer solutions with few dependencies, and have professional developers build software that you own yourself.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">3</span><span class="title">Cheap shared hosting</span></span>
+            <span slot="summary" class="point"><span class="num">3</span><span class="title">Shared hosting</span></span>
             <div slot="details" class="body">
-              <p class="lead">Most installs live on cheap shared hosting, with noisy neighbours and no real isolation between sites.</p>
-              <p>WordPress's low barrier to entry pushes it onto shared servers where hundreds of sites share CPU, memory and sometimes file permissions. Someone else's traffic spike or hacked site can slow yours down or open a door into it.</p>
-              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Host on an isolated platform such as Cloudflare, Vercel or a container per site, where each site gets its own sandbox.</p>
+              <p class="lead">Most WordPress sites sit side by side with other installs, with no real isolation between them. If a site that may not even be yours gets hacked, yours can go down with it.</p>
+              <p>WordPress's low barrier to entry pushes it onto shared servers where hundreds of sites share CPU, memory and sometimes file permissions. “Someone else's extra traffic can make your site slow, or in the worst case open a backdoor into it.”</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Host your site on an isolated platform such as Cloudflare or Vercel, where each site runs in its own sandbox.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">4</span><span class="title">Admin equals server<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>#1 exploited flaw: broken access control</span></span></span>
+            <span slot="summary" class="point"><span class="num">4</span><span class="title">Admin has direct access to the server<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>Weakness: poor control over who has access to what.</span></span></span>
             <div slot="details" class="body">
-              <p class="lead">Anyone who gets into the admin is one plugin upload away from your entire filesystem.</p>
-              <p>By default an admin account can upload and run arbitrary PHP through plugin or theme installs and the built-in file editor. A phished password isn't just a defaced page, it's code running on your server.</p>
+              <p class="lead">If someone gets into the admin, they can easily install a plugin that can read all your files.</p>
+              <p>By default an administrator can both upload and run their own PHP code through the plugin system, the themes and the built-in file editor. So a stolen password does not just end with someone taking over the front page. It can end with injected code running on your server, which can potentially intercept data.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Broken access control was the most exploited kind of WordPress vulnerability in 2025. <span class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></span></p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Keep code out of the admin: content editors edit content, and code only arrives through Git and a deploy pipeline.</p>
             </div>
@@ -620,26 +621,26 @@
           <ds-accordion icon="plus">
             <span slot="summary" class="point"><span class="num">5</span><span class="title">Old crypto<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>Bcrypt only since April 2025</span></span></span>
             <div slot="details" class="body">
-              <p class="lead">WordPress has no post-quantum plan, and its crypto is a patchwork of legacy choices.</p>
+              <p class="lead">As of today WordPress has no plan for post-quantum cryptography, and its crypto is a patchwork of legacy choices.</p>
               <p>Core only moved password hashing off its old MD5-based scheme to bcrypt in 6.8, and its update signatures rely on classical Ed25519 with no post-quantum roadmap. With the NSA now urging a faster move to post-quantum standards, a platform that takes a decade to retire weak crypto is a liability.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Bcrypt only arrived with WordPress 6.8 on 15 April 2025. <span class="src"><a href="https://wordpress.org/news/2025/04/cecil/">WordPress 6.8 release</a></span></p>
-              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Use a platform whose TLS and crypto come from the host's maintained libraries, so new standards like post-quantum key exchange arrive without you.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Use a platform whose TLS and crypto come from the host's maintained libraries, so new standards like post-quantum key exchange are added automatically. It has been part of Cloudflare since 2022.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">6</span><span class="title">Brute-force target<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>55 billion password attacks in 2024</span></span></span>
+            <span slot="summary" class="point"><span class="num">6</span><span class="title">WP is a favourite target for brute-force attacks<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>55 billion password attacks in 2024</span></span></span>
             <div slot="details" class="body">
-              <p class="lead">Login pages are a constant brute-force target.</p>
-              <p>/wp-login.php and xmlrpc.php are in the same place on every install, so bots hammer them all day. You need extra plugins or firewall rules just to keep the noise down.</p>
+              <p class="lead">WP logins are a constant target for brute-force attacks.</p>
+              <p>/wp-login.php and xmlrpc.php are in the same place on every install, so bots hammer them all day. You need extra plugins or firewall rules to keep the noise down.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Wordfence blocked over 55 billion password attacks on WordPress sites in 2024. <span class="src"><a href="https://www.wordfence.com/blog/2025/04/2024-annual-wordpress-security-report-by-wordfence/">Wordfence 2024 Annual WordPress Security Report</a></span></p>
-              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Have no public login page: sign editors in with SSO or passkeys on a separate admin host.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Remove the public login page: sign editors in with SSO or passkeys on a separate admin host.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
             <span slot="summary" class="point"><span class="num">7</span><span class="title">XML-RPC left on</span></span>
             <div slot="details" class="body">
               <p class="lead">XML-RPC is still on by default.</p>
-              <p>It's a legacy remote API that most sites never use, and it lets attackers try many passwords in a single request. Turning it off is one more thing every owner has to know to do.</p>
+              <p>XML-RPC is a legacy remote API that most sites never use, and it lets attackers try several passwords at a time in a single request. Turning XML-RPC off is one more thing every owner has to know to do before the site is secure.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Expose only the endpoints you built, and turn everything else off by default.</p>
             </div>
           </ds-accordion>
@@ -647,7 +648,7 @@
             <span slot="summary" class="point"><span class="num">8</span><span class="title">Leaked usernames</span></span>
             <div slot="details" class="body">
               <p class="lead">Usernames leak by default.</p>
-              <p>Author archives and the REST users endpoint can reveal login names to anyone. That hands attackers half of every credential pair for free.</p>
+              <p>Author archives and REST endpoints for users can potentially reveal login names to anyone. That hands attackers half of every login for free. Good for phishing.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Never expose account names publicly, and sign in with email, SSO or passkeys instead of usernames.</p>
             </div>
           </ds-accordion>
@@ -655,17 +656,17 @@
             <span slot="summary" class="point"><span class="num">9</span><span class="title">Security by plugin<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>Half exploited within 24 hours</span></span></span>
             <div slot="details" class="body">
               <p class="lead">Security depends on stacking more plugins.</p>
-              <p>Firewalls, login limiters and malware scanners are third-party add-ons that hook deep into the same platform they protect. Every security plugin you add also adds attack surface.</p>
+              <p>Firewalls, login limiters and malware scanners are in many cases third-party add-ons that hook deep into the platform they are meant to protect. Every security plugin you have to patch with adds more attack surface.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> About half of high-impact WordPress vulnerabilities are exploited within 24 hours, faster than most owners update. <span class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></span></p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Shrink the attack surface instead of adding defenders: no server code where you don't need it, and a host-level firewall.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">10</span><span class="title">Everyone's target<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>38.2% of all websites</span></span></span>
+            <span slot="summary" class="point"><span class="num">10</span><span class="title">WP is the hackers' favourite target<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>38.2% of all websites</span></span></span>
             <div slot="details" class="body">
               <p class="lead">Its huge market share makes it the default target.</p>
               <p>Because WordPress runs such a large share of the web, one plugin exploit can be scanned for and abused at massive scale. Attackers aim their automated tools at WordPress first.</p>
-              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> WordPress runs 38.2% of all websites, so one plugin exploit reaches millions of them. <span class="src"><a href="https://w3techs.com/technologies/details/cm-wordpress">W3Techs WordPress</a></span></p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> WordPress runs 38.2% of all websites, and that is not a positive share. So one plugin exploit reaches millions of them. <span class="src"><a href="https://w3techs.com/technologies/details/cm-wordpress">W3Techs WordPress</a></span></p>
               <div class="mini"><figure class="bars">
               <figcaption class="label">Share of all websites, Dec 2026</figcaption>
               <div class="br hl" title="WordPress: 38.2%"><span class="bl">WordPress</span><span class="bt"><span class="bf" style="--w:100.0%"></span></span><span class="bv">38.2%</span></div>
@@ -674,7 +675,7 @@
               <div class="br" title="Drupal: 0.6%"><span class="bl">Drupal</span><span class="bt"><span class="bf" style="--w:1.6%"></span></span><span class="bv">0.6%</span></div>
               <p class="src"><a href="https://w3techs.com/technologies/history_overview/content_management/all">W3Techs monthly CMS usage</a></p>
             </figure></div>
-              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Use a smaller, less uniform stack with no server code to scan for, which takes you off the mass-exploit list.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Use a smaller, less uniform stack with no server code, so you are not on the list for mass attacks.</p>
             </div>
           </ds-accordion>
           </div>
@@ -724,9 +725,9 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">13</span><span class="title">Moving can break the site</span></span>
+            <span slot="summary" class="point"><span class="num">13</span><span class="title">Almost impossible to move</span></span>
             <div slot="details" class="body">
-              <p class="lead">Moving your site to a new address can quietly corrupt its settings.</p>
+              <p class="lead">Moving your site to a new address can potentially corrupt its settings.</p>
               <p>WordPress stores settings in a format that breaks when they are changed with normal tools. A move to a new domain or host needs special care, and when it goes wrong you find out later, piece by piece.</p>
               <p class="tech"><span class="label">Technical details</span> Serialized PHP sits right inside the database. Options and meta are often saved as serialized PHP strings, so a plain search-and-replace on a domain can corrupt them. Moving a site to a new URL needs special tools just to avoid breaking it.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Store structured data as JSON or real columns, never serialized language objects.</p>
@@ -820,16 +821,16 @@
           <ds-accordion icon="plus">
             <span slot="summary" class="point"><span class="num">21</span><span class="title">Doesn't scale</span></span>
             <div slot="details" class="body">
-              <p class="lead">Its monolithic PHP-and-MySQL design doesn't scale, so growing means migrating off it entirely.</p>
-              <p>Every page view boots the whole application and queries one database, so scaling means piling on caching layers and bigger servers. Once you need real APIs, background jobs or edge delivery, you end up rebuilding on another stack anyway.</p>
+              <p class="lead">The PHP + MySQL setup doesn't scale, so if your business grows, you will have to move away from WP anyway.</p>
+              <p>Every page view boots the whole application and queries one database, so scaling means more layers of caching and bigger servers. Once you need real APIs, background jobs or edge delivery, you end up building around WP anyway.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Start on a stack with APIs, queues and edge delivery built in, so growing means adding capacity, not rewriting.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">22</span><span class="title">Future developer supply<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>PHP: 26.2% → 18.9% of developers</span></span></span>
+            <span slot="summary" class="point"><span class="num">22</span><span class="title">A shortage of developers<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>PHP: 26.2% → 18.9% of developers</span></span></span>
             <div slot="details" class="body">
               <p class="lead">Stack Overflow's annual developer survey shows PHP is no longer a language most developers choose.</p>
-              <p>PHP has been sliding down that survey's rankings of the languages developers use and want to use. That shrinks the hiring pool and pushes the best tooling and libraries toward other ecosystems.</p>
+              <p>PHP has dropped down the ranking of the languages developers use, teach and would like to use themselves. That can make it hard to recruit in the future.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> PHP use fell from 26.2% of developers in 2020 to 18.9% in 2025. TypeScript is at 43.6%. <span class="src"><a href="https://survey.stackoverflow.co/2020">Stack Overflow Developer Survey 2020</a>, <a href="https://survey.stackoverflow.co/2025/technology/">Stack Overflow Developer Survey 2025</a></span></p>
               <div class="mini"><figure class="bars">
               <figcaption class="label">Developers using PHP</figcaption>
@@ -837,24 +838,25 @@
               <div class="br hl" title="2025: 18.9%"><span class="bl">2025</span><span class="bt"><span class="bf" style="--w:72.1%"></span></span><span class="bv">18.9%</span></div>
               <p class="src"><a href="https://survey.stackoverflow.co/2020">Stack Overflow Developer Survey 2020</a>, <a href="https://survey.stackoverflow.co/2025/technology/">Stack Overflow Developer Survey 2025</a></p>
             </figure></div>
-              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Build in a language with a growing ecosystem and hiring pool, such as TypeScript.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Build your tech in a language with a growing ecosystem and hiring pool, such as TypeScript.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
             <span slot="summary" class="point"><span class="num">23</span><span class="title">Slow pages</span></span>
             <div slot="details" class="body">
-              <p class="lead">Every page is built from scratch each time someone asks for it, and slow pages lose customers.</p>
-              <p>A slow page costs you sales and search ranking. On WordPress you pay to hide the slowness with caching and bigger servers, and the pages that earn the money, like carts and logged-in customers, still take the slow road.</p>
-              <p class="tech"><span class="label">Technical details</span> PHP is slow next to modern stacks like Go, Rust and Node.js. WordPress rebuilds each page on every request, so it leans on page caching to stay fast. Compiled Go or Rust services, or edge-rendered sites, deliver dynamic pages faster with far less infrastructure.</p>
+              <p class="lead">Every page is built from scratch each time someone asks for it, and slow pages lose customers. That is a fact.</p>
+              <p>A slow page costs you sales and search ranking. On WordPress you pay to hide the slowness with caching and bigger servers, and the pages that earn the money, like the cart and logged-in customers, of course always have to load without caching.</p>
+              <p class="tech"><span class="label">Technical details</span> PHP is slow compared with Go, Rust and Node.js. WordPress builds each page again and again on every request, so it leans on page caching to stay fast. Compiled Go or Rust services, or edge-rendered sites, deliver dynamic pages faster with far less infrastructure.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Render static or at the edge, and run dynamic parts in fast runtimes close to the visitor.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
             <span slot="summary" class="point"><span class="num">24</span><span class="title">Mistakes your customers find<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>TypeScript 43.6% vs PHP 18.9%</span></span></span>
             <div slot="details" class="body">
-              <p class="lead">Mistakes in the code are found by your customers, not by the developer.</p>
-              <p>Nothing checks the code before it goes live, so an error shows up as a broken page or checkout on your live site. Every change takes longer, because the developer has to test by hand what a modern tool checks in seconds.</p>
-              <p class="tech"><span class="label">Technical details</span> WordPress's PHP is largely untyped, with nothing like the safety net TypeScript gives you. Core and most plugins pass loose arrays and mixed values around, so errors show up at runtime in production instead of in your editor. Refactoring is risky because nothing tells you what you just broke.</p>
+              <p class="lead">Mistakes in the code are most often found by your customers, not by the developer.</p>
+              <p>As it stands, nothing automatically checks the code before it is live, so a mistake can show itself by taking the whole site down.</p>
+              <p>Every change takes a long time to test, because it has to be put on the server.</p>
+              <p class="tech"><span class="label">Technical details</span> WordPress's PHP is largely untyped, with nothing like the safety net TypeScript gives you. Core and most plugins pass loose arrays and mixed values around, so errors show up at runtime in production instead of in your editor. Refactoring is risky because nothing logs for you what you just broke.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> 43.6% of developers now use TypeScript, more than twice the 18.9% who use PHP. <span class="src"><a href="https://survey.stackoverflow.co/2025/technology/">Stack Overflow Developer Survey 2025</a></span></p>
               <div class="mini"><figure class="bars">
               <figcaption class="label">Developers using each language, 2025</figcaption>
@@ -862,15 +864,15 @@
               <div class="br hl" title="PHP: 18.9%"><span class="bl">PHP</span><span class="bt"><span class="bf" style="--w:43.3%"></span></span><span class="bv">18.9%</span></div>
               <p class="src"><a href="https://survey.stackoverflow.co/2025/technology/">Stack Overflow Developer Survey 2025</a></p>
             </figure></div>
-              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Write in TypeScript with strict types, so mistakes show up in the editor and refactors are safe.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Write in TypeScript with static types, so mistakes show up in the editor and refactors are safe.</p>
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">25</span><span class="title">One change breaks another</span></span>
+            <span slot="summary" class="point"><span class="num">25</span><span class="title">One change overwrites something else</span></span>
             <div slot="details" class="body">
               <p class="lead">A change in one corner of the site can break something in another.</p>
               <p>The parts of a WordPress site all share the same loose data, so a small job has side effects nobody planned. You pay for the job, and then for finding out what it broke.</p>
-              <p class="tech"><span class="label">Technical details</span> Global state is everywhere. $post, $wpdb, $wp_query and other globals are read and changed all over core and plugins. That makes code hard to test and easy to break by accident.</p>
+              <p class="tech"><span class="label">Technical details</span> WordPress has global state that is found everywhere. $post, $wpdb, $wp_query and other globals are read and changed all over core and plugins. That makes code hard to test and easy to break by accident.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Pass data in as arguments and keep state local, so each piece can be tested on its own.</p>
             </div>
           </ds-accordion>
@@ -879,7 +881,7 @@
             <div slot="details" class="body">
               <p class="lead">Every update is tested by clicking around on your live site.</p>
               <p>Most themes and plugins come with no automatic checks. So an update is either skipped, which leaves holes open, or tried on the live site, where your customers find the faults first.</p>
-              <p class="tech"><span class="label">Technical details</span> Testing is an afterthought. Most themes and plugins ship with no automated tests, and setting up WordPress's own test suite is painful. Every update gets checked by clicking around in production.</p>
+              <p class="tech"><span class="label">Technical details</span> Tests are something people may or may not do. Most themes and plugins ship with no automated tests, and setting up WordPress's own test software is painful. Every update gets checked by clicking around in production.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Make tests part of the project from day one, run on every commit in CI.</p>
             </div>
           </ds-accordion>
@@ -888,7 +890,7 @@
             <div slot="details" class="body">
               <p class="lead">Before a developer can change one line, they spend hours setting up a copy of your site.</p>
               <p>You pay for that time on every job and with every new developer. Small fixes become expensive, so they wait, and the site falls behind.</p>
-              <p class="tech"><span class="label">Technical details</span> Local development is clunky. You need PHP, MySQL, a web server and a copy of the production database before you can change a line. Modern stacks start with one command and seed their own data.</p>
+              <p class="tech"><span class="label">Technical details</span> Local WP development is clunky, close to impossible, and not normal for a WP developer. You need PHP, MySQL, a web server and a copy of the production database before you can change anything. Modern stacks start with one command and create their own test data.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Choose a stack that starts locally with one command and seeds its own test data.</p>
             </div>
           </ds-accordion>
@@ -896,7 +898,7 @@
             <span slot="summary" class="point"><span class="num">28</span><span class="title">Plugins crash each other</span></span>
             <div slot="details" class="body">
               <p class="lead">Two plugins can each bring their own copy of the same building block, and the site crashes.</p>
-              <p>Nothing keeps track of which parts your site is built from, or in which version. The result is a white screen after an update, and a bill for working out which plugin did it.</p>
+              <p>Nothing keeps track of which parts your site is built from, and which version your site has. The result is a white screen after an update, and a bill for working out which plugin did it.</p>
               <p class="tech"><span class="label">Technical details</span> Dependency management isn't built in. Core and most plugins don't use Composer, and plugins bundle their own copies of libraries. Two plugins loading different versions of the same library is a classic source of fatal errors.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Use a package manager with a lockfile, so every library has exactly one version.</p>
             </div>
@@ -905,7 +907,7 @@
             <span slot="summary" class="point"><span class="num">29</span><span class="title">Built on twenty-year-old code<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>29% of PHP sites on end-of-life PHP</span></span></span>
             <div slot="details" class="body">
               <p class="lead">Your site runs on code written the way websites were built twenty years ago.</p>
-              <p>WordPress keeps old code alive so nothing breaks, which also keeps old weaknesses in place. Fewer developers want to work in it, so good ones are harder to find.</p>
+              <p>WordPress keeps old code running live so that nothing already running today breaks, and so old weaknesses stay in place too. Fewer developers want to work in it, so good ones are harder to find.</p>
               <p class="tech"><span class="label">Technical details</span> Backwards compatibility drags along decades of legacy. WordPress avoids breaking old code, so deprecated functions and old patterns stay around for years. New developers learn from a codebase that shows how PHP was written in the 2000s.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> 29% of PHP websites still run PHP 7 or older, all past end of life. Drupal shows where this ends: 27.7% of Drupal sites are still on Drupal 7, unsupported since 5 January 2025. <span class="src"><a href="https://w3techs.com/technologies/details/pl-php">W3Techs PHP</a>, <a href="https://w3techs.com/technologies/details/cm-drupal">W3Techs Drupal</a>, <a href="https://www.drupal.org/about/announcements/blog/drupal-7-has-reached-end-of-life-psa-2025-01-06">Drupal 7 end of life</a></span></p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> On 21 October 2026 PHP fixed two critical flaws, known as PHP2Shell, that let an attacker run code on a server without logging in. Five days later, 93.6% of the roughly two million servers that could be measured were still unpatched. <span class="src"><a href="https://www.php.net/archive/2026.php">PHP</a>, <a href="https://www.ox.security/blog/php2shell-day-5-the-panic-hasnt-turned-into-patching/">Ox Security</a></span></p>
@@ -923,9 +925,9 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">30</span><span class="title">Caching as a crutch<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>46% pass Core Web Vitals vs Drupal 63%</span></span></span>
+            <span slot="summary" class="point"><span class="num">30</span><span class="title">Caching as an afterthought<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>46% pass Core Web Vitals vs Drupal 63%</span></span></span>
             <div slot="details" class="body">
-              <p class="lead">Caching is a hack layered on top.</p>
+              <p class="lead">Caching is a patch layered on top of WP.</p>
               <p>Speed comes from page-cache plugins, object caches and CDNs patched around a slow core. Logged-in users, carts and personalised pages fall straight through to the slow path.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Only 46% of WordPress sites passed Core Web Vitals in November 2025; Drupal passed at 63%. <span class="src"><a href="https://www.searchenginejournal.com/wordpress-versus-everyone-the-top-cms-for-core-web-vitals/555746/">HTTP Archive Core Web Vitals report</a></span></p>
               <div class="mini"><figure class="bars">
