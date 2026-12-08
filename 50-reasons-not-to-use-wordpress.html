@@ -493,6 +493,8 @@
       .stat { font-size: calc(15px * var(--ds-sf, 1)); line-height: var(--u); margin-top: 0; }
       .body { padding: 0 calc(var(--u) / 2) var(--u); }
       .body p { font-size: calc(14px * var(--ds-sf, 1)); line-height: var(--u); hyphens: auto; hyphenate-limit-chars: 10 5 5; -webkit-hyphenate-limit-before: 5; -webkit-hyphenate-limit-after: 5; }
+    .body .label { display: block; margin: 0 0 calc(var(--u) / 4); font-size: calc(13px * var(--ds-sf, 1)); line-height: var(--u); }
+    .body .cure, .body .tech { margin-top: calc(var(--u) / 2); }
       .body .lead { font-size: calc(17px * var(--ds-sf, 1)); line-height: calc(25px * var(--ds-sf, 1)); margin-bottom: calc(var(--u) / 2); }
       .body .mini { max-width: none; padding: calc(var(--u) / 2); }
       .br { grid-template-columns: minmax(0, 1fr) auto !important; grid-template-rows: var(--u) var(--u); height: auto; }
@@ -753,7 +755,7 @@
             <div slot="details" class="body">
               <p class="lead">Moving your site to a new address can potentially corrupt its settings.</p>
               <p>WordPress stores settings in a format that breaks when they are changed with normal tools. A move to a new domain or host needs special care, and when it goes wrong you find out later, piece by piece.</p>
-              <p class="tech"><span class="label">Technical details</span> Serialized PHP sits right inside the database. Options and meta are often saved as serialized PHP strings, so a plain search-and-replace on a domain can corrupt them. Moving a site to a new URL needs special tools just to avoid breaking it.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> Serialized PHP sits right inside the database. Options and meta are often saved as serialized PHP strings, so a plain search-and-replace on a domain can corrupt them. Moving a site to a new URL needs special tools just to avoid breaking it.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Store structured data as JSON or real columns, never serialized language objects.</p>
             </div>
           </ds-accordion>
@@ -762,7 +764,7 @@
             <div slot="details" class="body">
               <p class="lead">Your site's address is written into its content thousands of times.</p>
               <p>That makes a test copy of the site hard to keep, so changes get tried on the live site. A new domain means rewriting the whole database, with the risk of dead links and images.</p>
-              <p class="tech"><span class="label">Technical details</span> Absolute URLs are hard-coded into your content. WordPress saves full URLs into post content and settings, so staging, local copies and domain changes all need a rewrite pass. A setup with separate environments ends up fighting the CMS instead of being supported by it.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> Absolute URLs are hard-coded into your content. WordPress saves full URLs into post content and settings, so staging, local copies and domain changes all need a rewrite pass. A setup with separate environments ends up fighting the CMS instead of being supported by it.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Store relative links and build full URLs from one config value per environment.</p>
             </div>
           </ds-accordion>
@@ -771,7 +773,7 @@
             <div slot="details" class="body">
               <p class="lead">Nobody can see who changed a setting, or put it back.</p>
               <p>How your site is set up lives in the same database as your posts, with no history. A change tested on a copy has to be clicked through again by hand on the live site, and a wrong click has no undo.</p>
-              <p class="tech"><span class="label">Technical details</span> There's no real separation between code, config and content. Plugins write settings into the same database as your posts, so you can't version-control how the site is configured. Pushing a change from staging to production means clicking through it again by hand or syncing whole databases.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> There's no real separation between code, config and content. Plugins write settings into the same database as your posts, so you can't version-control how the site is configured. Pushing a change from staging to production means clicking through it again by hand or syncing whole databases.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Keep code and config in Git, content in the CMS, and promote config through deploys, not clicks.</p>
             </div>
           </ds-accordion>
@@ -780,7 +782,7 @@
             <div slot="details" class="body">
               <p class="lead">Connecting your site to an app, a booking system or your accounts is harder than it should be.</p>
               <p>WordPress learned late to talk to other systems, and security plugins often switch that off. Each connection becomes a custom job you pay for, and it can break at the next update.</p>
-              <p class="tech"><span class="label">Technical details</span> The REST API is bolted on. It came years after the core data model, exposes WordPress's quirks directly and is often switched off by security plugins. Building a serious headless front end on it means fighting both the schema and the plugins.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> The REST API is bolted on. It came years after the core data model, exposes WordPress's quirks directly and is often switched off by security plugins. Building a serious headless front end on it means fighting both the schema and the plugins.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Design the API first and generate typed clients from its schema.</p>
             </div>
           </ds-accordion>
@@ -870,7 +872,7 @@
             <div slot="details" class="body">
               <p class="lead">Every page is built from scratch each time someone asks for it, and slow pages lose customers. That is a fact.</p>
               <p>A slow page costs you sales and search ranking. On WordPress you pay to hide the slowness with caching and bigger servers, and the pages that earn the money, like the cart and logged-in customers, of course always have to load without caching.</p>
-              <p class="tech"><span class="label">Technical details</span> PHP is slow compared with Go, Rust and Node.js. WordPress builds each page again and again on every request, so it leans on page caching to stay fast. Compiled Go or Rust services, or edge-rendered sites, deliver dynamic pages faster with far less infrastructure.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> PHP is slow compared with Go, Rust and Node.js. WordPress builds each page again and again on every request, so it leans on page caching to stay fast. Compiled Go or Rust services, or edge-rendered sites, deliver dynamic pages faster with far less infrastructure.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Render static or at the edge, and run dynamic parts in fast runtimes close to the visitor.</p>
             </div>
           </ds-accordion>
@@ -880,7 +882,7 @@
               <p class="lead">Mistakes in the code are most often found by your customers, not by the developer.</p>
               <p>As it stands, nothing automatically checks the code before it is live, so a mistake can show itself by taking the whole site down.</p>
               <p>Every change takes a long time to test, because it has to be put on the server.</p>
-              <p class="tech"><span class="label">Technical details</span> WordPress's PHP is largely untyped, with nothing like the safety net TypeScript gives you. Core and most plugins pass loose arrays and mixed values around, so errors show up at runtime in production instead of in your editor. Refactoring is risky because nothing logs for you what you just broke.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> WordPress's PHP is largely untyped, with nothing like the safety net TypeScript gives you. Core and most plugins pass loose arrays and mixed values around, so errors show up at runtime in production instead of in your editor. Refactoring is risky because nothing logs for you what you just broke.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> 43.6% of developers now use TypeScript, more than twice the 18.9% who use PHP. <span class="src"><a href="https://survey.stackoverflow.co/2025/technology/">Stack Overflow Developer Survey 2025</a></span></p>
               <div class="mini"><figure class="bars">
               <figcaption class="label">Developers using each language, 2025</figcaption>
@@ -896,7 +898,7 @@
             <div slot="details" class="body">
               <p class="lead">A change in one corner of the site can break something in another.</p>
               <p>The parts of a WordPress site all share the same loose data, so a small job has side effects nobody planned. You pay for the job, and then for finding out what it broke.</p>
-              <p class="tech"><span class="label">Technical details</span> WordPress has global state that is found everywhere. $post, $wpdb, $wp_query and other globals are read and changed all over core and plugins. That makes code hard to test and easy to break by accident.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> WordPress has global state that is found everywhere. $post, $wpdb, $wp_query and other globals are read and changed all over core and plugins. That makes code hard to test and easy to break by accident.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Pass data in as arguments and keep state local, so each piece can be tested on its own.</p>
             </div>
           </ds-accordion>
@@ -905,7 +907,7 @@
             <div slot="details" class="body">
               <p class="lead">Every update is tested by clicking around on your live site.</p>
               <p>Most themes and plugins come with no automatic checks. So an update is either skipped, which leaves holes open, or tried on the live site, where your customers find the faults first.</p>
-              <p class="tech"><span class="label">Technical details</span> Tests are something people may or may not do. Most themes and plugins ship with no automated tests, and setting up WordPress's own test software is painful. Every update gets checked by clicking around in production.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> Tests are something people may or may not do. Most themes and plugins ship with no automated tests, and setting up WordPress's own test software is painful. Every update gets checked by clicking around in production.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Make tests part of the project from day one, run on every commit in CI.</p>
             </div>
           </ds-accordion>
@@ -914,7 +916,7 @@
             <div slot="details" class="body">
               <p class="lead">Before a developer can change one line, they spend hours setting up a copy of your site.</p>
               <p>You pay for that time on every job and with every new developer. Small fixes become expensive, so they wait, and the site falls behind.</p>
-              <p class="tech"><span class="label">Technical details</span> Local WP development is clunky, close to impossible, and not normal for a WP developer. You need PHP, MySQL, a web server and a copy of the production database before you can change anything. Modern stacks start with one command and create their own test data.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> Local WP development is clunky, close to impossible, and not normal for a WP developer. You need PHP, MySQL, a web server and a copy of the production database before you can change anything. Modern stacks start with one command and create their own test data.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Choose a stack that starts locally with one command and seeds its own test data.</p>
             </div>
           </ds-accordion>
@@ -923,7 +925,7 @@
             <div slot="details" class="body">
               <p class="lead">Two plugins can each bring their own copy of the same building block, and the site crashes.</p>
               <p>Nothing keeps track of which parts your site is built from, and which version your site has. The result is a white screen after an update, and a bill for working out which plugin did it.</p>
-              <p class="tech"><span class="label">Technical details</span> Dependency management isn't built in. Core and most plugins don't use Composer, and plugins bundle their own copies of libraries. Two plugins loading different versions of the same library is a classic source of fatal errors.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> Dependency management isn't built in. Core and most plugins don't use Composer, and plugins bundle their own copies of libraries. Two plugins loading different versions of the same library is a classic source of fatal errors.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Cure</span> Use a package manager with a lockfile, so every library has exactly one version.</p>
             </div>
           </ds-accordion>
@@ -932,7 +934,7 @@
             <div slot="details" class="body">
               <p class="lead">Your site runs on code written the way websites were built twenty years ago.</p>
               <p>WordPress keeps old code running live so that nothing already running today breaks, and so old weaknesses stay in place too. Fewer developers want to work in it, so good ones are harder to find.</p>
-              <p class="tech"><span class="label">Technical details</span> Backwards compatibility drags along decades of legacy. WordPress avoids breaking old code, so deprecated functions and old patterns stay around for years. New developers learn from a codebase that shows how PHP was written in the 2000s.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> Backwards compatibility drags along decades of legacy. WordPress avoids breaking old code, so deprecated functions and old patterns stay around for years. New developers learn from a codebase that shows how PHP was written in the 2000s.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> 29% of PHP websites still run PHP 7 or older, all past end of life. Drupal shows where this ends: 27.7% of Drupal sites are still on Drupal 7, unsupported since 5 January 2025. <span class="src"><a href="https://w3techs.com/technologies/details/pl-php">W3Techs PHP</a>, <a href="https://w3techs.com/technologies/details/cm-drupal">W3Techs Drupal</a>, <a href="https://www.drupal.org/about/announcements/blog/drupal-7-has-reached-end-of-life-psa-2025-01-06">Drupal 7 end of life</a></span></p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> On 21 October 2026 PHP fixed two critical flaws, known as PHP2Shell, that let an attacker run code on a server without logging in. Five days later, 93.6% of the roughly two million servers that could be measured were still unpatched. <span class="src"><a href="https://www.php.net/archive/2026.php">PHP</a>, <a href="https://www.ox.security/blog/php2shell-day-5-the-panic-hasnt-turned-into-patching/">Ox Security</a></span></p>
               <div class="mini"><figure class="bars">

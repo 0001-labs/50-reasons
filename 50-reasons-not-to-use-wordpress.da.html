@@ -493,6 +493,8 @@
       .stat { font-size: calc(15px * var(--ds-sf, 1)); line-height: var(--u); margin-top: 0; }
       .body { padding: 0 calc(var(--u) / 2) var(--u); }
       .body p { font-size: calc(14px * var(--ds-sf, 1)); line-height: var(--u); hyphens: auto; hyphenate-limit-chars: 10 5 5; -webkit-hyphenate-limit-before: 5; -webkit-hyphenate-limit-after: 5; }
+    .body .label { display: block; margin: 0 0 calc(var(--u) / 4); font-size: calc(13px * var(--ds-sf, 1)); line-height: var(--u); }
+    .body .cure, .body .tech { margin-top: calc(var(--u) / 2); }
       .body .lead { font-size: calc(17px * var(--ds-sf, 1)); line-height: calc(25px * var(--ds-sf, 1)); margin-bottom: calc(var(--u) / 2); }
       .body .mini { max-width: none; padding: calc(var(--u) / 2); }
       .br { grid-template-columns: minmax(0, 1fr) auto !important; grid-template-rows: var(--u) var(--u); height: auto; }
@@ -753,7 +755,7 @@
             <div slot="details" class="body">
               <p class="lead">At flytte dit site til en ny adresse kan potentielt ødelægge dets indstillinger.</p>
               <p>WordPress gemmer indstillinger i et format, der går i stykker, når de ændres med almindelige værktøjer. En flytning til et nyt domæne eller en ny host kræver særlig omhu, og når det går galt, opdager du det senere, lidt ad gangen.</p>
-              <p class="tech"><span class="label">Tekniske detaljer</span> Serialiseret PHP ligger direkte i databasen. Indstillinger og meta gemmes ofte som serialiserede PHP-strenge, så en almindelig søg-og-erstat på et domæne kan ødelægge dem. At flytte et site til en ny URL kræver særlige værktøjer bare for ikke at ødelægge det.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Detaljer</span> Serialiseret PHP ligger direkte i databasen. Indstillinger og meta gemmes ofte som serialiserede PHP-strenge, så en almindelig søg-og-erstat på et domæne kan ødelægge dem. At flytte et site til en ny URL kræver særlige værktøjer bare for ikke at ødelægge det.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Gem strukturerede data som JSON eller rigtige kolonner, aldrig som serialiserede sprogobjekter.</p>
             </div>
           </ds-accordion>
@@ -762,7 +764,7 @@
             <div slot="details" class="body">
               <p class="lead">Dit sites adresse står skrevet tusindvis af gange i dets indhold.</p>
               <p>Det gør det svært at have en testkopi af sitet, så ændringer bliver prøvet på det rigtige site. Et nyt domæne betyder, at hele databasen skal skrives om, med risiko for døde links og billeder.</p>
-              <p class="tech"><span class="label">Tekniske detaljer</span> Absolutte URL'er er hardkodet ind i dit indhold. WordPress gemmer fulde URL'er i indlæggenes indhold og i indstillinger, så staging, lokale kopier og domæneskift alle kræver en omskrivning. Et setup med separate miljøer ender med at kæmpe mod CMS'et i stedet for at blive understøttet af det.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Detaljer</span> Absolutte URL'er er hardkodet ind i dit indhold. WordPress gemmer fulde URL'er i indlæggenes indhold og i indstillinger, så staging, lokale kopier og domæneskift alle kræver en omskrivning. Et setup med separate miljøer ender med at kæmpe mod CMS'et i stedet for at blive understøttet af det.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Gem relative links, og byg fulde URL'er ud fra én konfigurationsværdi pr. miljø.</p>
             </div>
           </ds-accordion>
@@ -771,7 +773,7 @@
             <div slot="details" class="body">
               <p class="lead">Ingen kan se, hvem der ændrede en indstilling, eller sætte den tilbage.</p>
               <p>Hvordan dit site er sat op, ligger i samme database som dine indlæg, uden historik. En ændring, der er testet på en kopi, skal klikkes igennem igen i hånden på det rigtige site, og et forkert klik kan ikke fortrydes.</p>
-              <p class="tech"><span class="label">Tekniske detaljer</span> Der er ingen reel adskillelse mellem kode, konfiguration og indhold. Plugins skriver indstillinger i samme database som dine indlæg, så du kan ikke versionsstyre, hvordan sitet er sat op. At flytte en ændring fra staging til produktion betyder, at man klikker den igennem igen i hånden eller synkroniserer hele databaser.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Detaljer</span> Der er ingen reel adskillelse mellem kode, konfiguration og indhold. Plugins skriver indstillinger i samme database som dine indlæg, så du kan ikke versionsstyre, hvordan sitet er sat op. At flytte en ændring fra staging til produktion betyder, at man klikker den igennem igen i hånden eller synkroniserer hele databaser.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Hold kode og konfiguration i Git og indhold i CMS'et, og flyt konfiguration via deploys, ikke klik.</p>
             </div>
           </ds-accordion>
@@ -780,7 +782,7 @@
             <div slot="details" class="body">
               <p class="lead">At koble dit site til en app, et bookingsystem eller dit regnskab er sværere, end det burde være.</p>
               <p>WordPress lærte sent at tale med andre systemer, og sikkerhedsplugins slår det ofte fra. Hver kobling bliver en specialopgave, du betaler for, og den kan gå i stykker ved næste opdatering.</p>
-              <p class="tech"><span class="label">Tekniske detaljer</span> REST-API'et er klistret på. Det kom år efter kernens datamodel, eksponerer WordPress' særheder direkte og bliver ofte slået fra af sikkerhedsplugins. At bygge en seriøs headless frontend på det betyder, at man kæmper mod både skemaet og plugins.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Detaljer</span> REST-API'et er klistret på. Det kom år efter kernens datamodel, eksponerer WordPress' særheder direkte og bliver ofte slået fra af sikkerhedsplugins. At bygge en seriøs headless frontend på det betyder, at man kæmper mod både skemaet og plugins.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Design API'et først, og generér typede klienter ud fra dets skema.</p>
             </div>
           </ds-accordion>
@@ -870,7 +872,7 @@
             <div slot="details" class="body">
               <p class="lead">Hver side bygges fra bunden, hver gang nogen beder om den, og langsomme sider koster kunder. Det er et faktum.</p>
               <p>En langsom side koster salg og placering i søgemaskinerne. På WordPress betaler du for at skjule langsomheden med caching og større servere, og de sider, der tjener pengene, som kurven og kunder, der er logget ind, skal selvfølgelig altid loades uden caching.</p>
-              <p class="tech"><span class="label">Tekniske detaljer</span> PHP er langsomt sammenlignet med Go, Rust og Node.js. WordPress bygger hver side igen og igen ved hver request, så det læner sig op ad page caching for at være hurtigt. Kompilerede services i Go eller Rust eller edge-renderede sites leverer dynamiske sider hurtigere med langt mindre infrastruktur.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Detaljer</span> PHP er langsomt sammenlignet med Go, Rust og Node.js. WordPress bygger hver side igen og igen ved hver request, så det læner sig op ad page caching for at være hurtigt. Kompilerede services i Go eller Rust eller edge-renderede sites leverer dynamiske sider hurtigere med langt mindre infrastruktur.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Render statisk eller på edge, og kør de dynamiske dele i hurtige runtimes tæt på den besøgende.</p>
             </div>
           </ds-accordion>
@@ -880,7 +882,7 @@
               <p class="lead">Fejl i koden bliver oftest fundet af dine kunder, ikke af udvikleren.</p>
               <p>Umiddelbart er der ingen automatisk tjekker koden, før den er live, så en fejl kan vise sig ved at lægge hele siden ned..</p>
               <p>Hver ændring tager lang tid at teste, fordi den skal lægges på serveren.</p>
-              <p class="tech"><span class="label">Tekniske detaljer</span> WordPress' PHP er stort set utypet, uden noget i nærheden af det sikkerhedsnet, TypeScript giver dig. Core og de fleste plugins sender løse arrays og blandede værdier rundt, så fejl dukker op i runtime i produktionen i stedet for i din editor. Refactoring er risikabelt, fordi intet logger til dig, hvad du lige har ødelagt.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Detaljer</span> WordPress' PHP er stort set utypet, uden noget i nærheden af det sikkerhedsnet, TypeScript giver dig. Core og de fleste plugins sender løse arrays og blandede værdier rundt, så fejl dukker op i runtime i produktionen i stedet for i din editor. Refactoring er risikabelt, fordi intet logger til dig, hvad du lige har ødelagt.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> 43,6 % af udviklerne bruger nu TypeScript, mere end dobbelt så mange som de 18,9 %, der bruger PHP. <span class="src"><a href="https://survey.stackoverflow.co/2025/technology/">Stack Overflow Developer Survey 2025</a></span></p>
               <div class="mini"><figure class="bars">
               <figcaption class="label">Udviklere, der bruger hvert sprog, 2025</figcaption>
@@ -896,7 +898,7 @@
             <div slot="details" class="body">
               <p class="lead">En ændring ét sted på sitet kan ødelægge noget et helt andet sted.</p>
               <p>Delene i et WordPress-site deler de samme løse data, så en lille opgave får bivirkninger, ingen havde planlagt. Du betaler for opgaven og bagefter for at finde ud af, hvad den ødelagde.</p>
-              <p class="tech"><span class="label">Tekniske detaljer</span> Wordpress har et global state der findes overalt. $post, $wpdb, $wp_query og andre globale variabler bliver læst og ændret overalt i core og plugins. Det gør koden svær at teste og nem at ødelægge ved et uheld.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Detaljer</span> Wordpress har et global state der findes overalt. $post, $wpdb, $wp_query og andre globale variabler bliver læst og ændret overalt i core og plugins. Det gør koden svær at teste og nem at ødelægge ved et uheld.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Send data ind som argumenter, og hold state lokalt, så hver del kan testes for sig.</p>
             </div>
           </ds-accordion>
@@ -905,7 +907,7 @@
             <div slot="details" class="body">
               <p class="lead">Hver opdatering testes ved at klikke rundt på dit rigtige website.</p>
               <p>De fleste temaer og plugins har ingen automatiske tjek. Så en opdatering bliver enten sprunget over, og hullerne står åbne, eller prøvet på det rigtige site, hvor dine kunder finder fejlene først.</p>
-              <p class="tech"><span class="label">Tekniske detaljer</span> Tests er noget, man måske foretager sig. De fleste temaer og plugins kommer uden automatiske tests, og det er besværligt at sætte WordPress' egen testsoftware op. Hver opdatering bliver tjekket ved at klikke rundt i produktionen.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Detaljer</span> Tests er noget, man måske foretager sig. De fleste temaer og plugins kommer uden automatiske tests, og det er besværligt at sætte WordPress' egen testsoftware op. Hver opdatering bliver tjekket ved at klikke rundt i produktionen.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Gør tests til en del af projektet fra dag ét, og kør dem ved hvert commit i CI.</p>
             </div>
           </ds-accordion>
@@ -914,7 +916,7 @@
             <div slot="details" class="body">
               <p class="lead">Før en udvikler kan ændre én linje, går der timer med at sætte en kopi af dit site op.</p>
               <p>Den tid betaler du for ved hver opgave og hver ny udvikler. Små rettelser bliver dyre, så de venter, og sitet sakker bagud.</p>
-              <p class="tech"><span class="label">Tekniske detaljer</span> Lokal WP-udvikling er besværlig, nærmest umulig, og ikke normalt som WP-udvikler. Du skal have PHP, MySQL, en webserver og en kopi af produktionsdatabasen, før du kan ændre noget. Moderne stacks starter med én kommando og opretter selv testdata.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Detaljer</span> Lokal WP-udvikling er besværlig, nærmest umulig, og ikke normalt som WP-udvikler. Du skal have PHP, MySQL, en webserver og en kopi af produktionsdatabasen, før du kan ændre noget. Moderne stacks starter med én kommando og opretter selv testdata.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Vælg en stack, der starter lokalt med én kommando og selv laver sine testdata.</p>
             </div>
           </ds-accordion>
@@ -923,7 +925,7 @@
             <div slot="details" class="body">
               <p class="lead">To plugins kan have hver sin kopi af den samme byggeklods med, og så går sitet ned.</p>
               <p>Intet holder styr på, hvilke dele dit site er bygget af, og version dit site har. Resultatet er en hvid skærm efter opdatering og en regning for at finde ud af, hvilket plugin der gjorde det.</p>
-              <p class="tech"><span class="label">Tekniske detaljer</span> Håndtering af afhængigheder er ikke indbygget. Core og de fleste plugins bruger ikke Composer, og plugins pakker deres egne kopier af biblioteker med. To plugins, der indlæser forskellige versioner af samme bibliotek, er en klassisk kilde til fatale fejl.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Detaljer</span> Håndtering af afhængigheder er ikke indbygget. Core og de fleste plugins bruger ikke Composer, og plugins pakker deres egne kopier af biblioteker med. To plugins, der indlæser forskellige versioner af samme bibliotek, er en klassisk kilde til fatale fejl.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Brug en package manager med en lockfile, så hvert bibliotek findes i præcis én version.</p>
             </div>
           </ds-accordion>
@@ -932,7 +934,7 @@
             <div slot="details" class="body">
               <p class="lead">Dit site kører på kode, der er skrevet, som man byggede websites for tyve år siden.</p>
               <p>WordPress kører gammel kode i live, så intet går i stykker der allerede kører i dag, og derfor bliver gamle svagheder også stående. Færre udviklere vil arbejde i den, så de gode er sværere at finde.</p>
-              <p class="tech"><span class="label">Tekniske detaljer</span> Bagudkompatibilitet slæber årtiers legacy med sig. WordPress undgår at ødelægge gammel kode, så forældede funktioner og gamle mønstre bliver hængende i årevis. Nye udviklere lærer af en kodebase, der viser, hvordan PHP blev skrevet i 00'erne.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Detaljer</span> Bagudkompatibilitet slæber årtiers legacy med sig. WordPress undgår at ødelægge gammel kode, så forældede funktioner og gamle mønstre bliver hængende i årevis. Nye udviklere lærer af en kodebase, der viser, hvordan PHP blev skrevet i 00'erne.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> 29 % af PHP-websites kører stadig PHP 7 eller ældre, alle uden support. Drupal viser, hvor det ender: 27,7 % af Drupal-sites kører stadig Drupal 7, der har været uden support siden 5. januar 2025. <span class="src"><a href="https://w3techs.com/technologies/details/pl-php">W3Techs PHP</a>, <a href="https://w3techs.com/technologies/details/cm-drupal">W3Techs Drupal</a>, <a href="https://www.drupal.org/about/announcements/blog/drupal-7-has-reached-end-of-life-psa-2025-01-06">Drupal 7 end of life</a></span></p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Den 21. oktober 2026 rettede PHP to kritiske fejl, kendt som PHP2Shell, der lader en angriber køre kode på en server uden at logge ind. Fem dage senere var 93,6 % af de omkring to millioner servere, der kunne måles, stadig ikke opdateret. <span class="src"><a href="https://www.php.net/archive/2026.php">PHP</a>, <a href="https://www.ox.security/blog/php2shell-day-5-the-panic-hasnt-turned-into-patching/">Ox Security</a></span></p>
               <div class="mini"><figure class="bars">

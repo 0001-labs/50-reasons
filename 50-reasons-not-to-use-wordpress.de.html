@@ -493,6 +493,8 @@
       .stat { font-size: calc(15px * var(--ds-sf, 1)); line-height: var(--u); margin-top: 0; }
       .body { padding: 0 calc(var(--u) / 2) var(--u); }
       .body p { font-size: calc(14px * var(--ds-sf, 1)); line-height: var(--u); hyphens: auto; hyphenate-limit-chars: 10 5 5; -webkit-hyphenate-limit-before: 5; -webkit-hyphenate-limit-after: 5; }
+    .body .label { display: block; margin: 0 0 calc(var(--u) / 4); font-size: calc(13px * var(--ds-sf, 1)); line-height: var(--u); }
+    .body .cure, .body .tech { margin-top: calc(var(--u) / 2); }
       .body .lead { font-size: calc(17px * var(--ds-sf, 1)); line-height: calc(25px * var(--ds-sf, 1)); margin-bottom: calc(var(--u) / 2); }
       .body .mini { max-width: none; padding: calc(var(--u) / 2); }
       .br { grid-template-columns: minmax(0, 1fr) auto !important; grid-template-rows: var(--u) var(--u); height: auto; }
@@ -752,7 +754,7 @@
             <div slot="details" class="body">
               <p class="lead">Der Umzug Ihrer Website auf eine neue Adresse kann ihre Einstellungen unbemerkt beschädigen.</p>
               <p>WordPress speichert Einstellungen in einem Format, das kaputtgeht, wenn man sie mit normalen Werkzeugen ändert. Ein Umzug auf eine neue Domain oder einen neuen Host braucht besondere Sorgfalt, und wenn er schiefgeht, merken Sie es später, Stück für Stück.</p>
-              <p class="tech"><span class="label">Technische Details</span> Serialisiertes PHP steckt direkt in der Datenbank. Optionen und Meta-Daten werden oft als serialisierte PHP-Strings gespeichert, sodass ein simples Suchen-und-Ersetzen einer Domain sie beschädigen kann. Eine Website auf eine neue URL umzuziehen braucht Spezialwerkzeuge, nur damit nichts kaputtgeht.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> Serialisiertes PHP steckt direkt in der Datenbank. Optionen und Meta-Daten werden oft als serialisierte PHP-Strings gespeichert, sodass ein simples Suchen-und-Ersetzen einer Domain sie beschädigen kann. Eine Website auf eine neue URL umzuziehen braucht Spezialwerkzeuge, nur damit nichts kaputtgeht.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Lösung</span> Speichern Sie strukturierte Daten als JSON oder in echten Spalten, nie als serialisierte Sprachobjekte.</p>
             </div>
           </ds-accordion>
@@ -761,7 +763,7 @@
             <div slot="details" class="body">
               <p class="lead">Die Adresse Ihrer Website steht tausendfach in ihren Inhalten.</p>
               <p>Das macht eine Testkopie der Website schwer zu pflegen, also werden Änderungen auf der echten Website ausprobiert. Eine neue Domain heißt, die ganze Datenbank umzuschreiben, mit dem Risiko toter Links und Bilder.</p>
-              <p class="tech"><span class="label">Technische Details</span> Absolute URLs sind fest in Ihre Inhalte geschrieben. WordPress speichert vollständige URLs in Inhalten und Einstellungen, sodass Staging, lokale Kopien und Domainwechsel alle einen Umschreibdurchgang brauchen. Ein Setup mit getrennten Umgebungen kämpft am Ende gegen das CMS, statt von ihm unterstützt zu werden.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> Absolute URLs sind fest in Ihre Inhalte geschrieben. WordPress speichert vollständige URLs in Inhalten und Einstellungen, sodass Staging, lokale Kopien und Domainwechsel alle einen Umschreibdurchgang brauchen. Ein Setup mit getrennten Umgebungen kämpft am Ende gegen das CMS, statt von ihm unterstützt zu werden.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Lösung</span> Speichern Sie relative Links und bauen Sie vollständige URLs aus einem Konfigurationswert pro Umgebung.</p>
             </div>
           </ds-accordion>
@@ -770,7 +772,7 @@
             <div slot="details" class="body">
               <p class="lead">Niemand kann sehen, wer eine Einstellung geändert hat, oder sie zurücksetzen.</p>
               <p>Wie Ihre Website eingerichtet ist, liegt in derselben Datenbank wie Ihre Beiträge, ohne Verlauf. Eine Änderung, die auf einer Kopie getestet wurde, muss auf der echten Website von Hand noch einmal durchgeklickt werden, und ein falscher Klick lässt sich nicht rückgängig machen.</p>
-              <p class="tech"><span class="label">Technische Details</span> Es gibt keine echte Trennung zwischen Code, Konfiguration und Inhalt. Plugins schreiben Einstellungen in dieselbe Datenbank wie Ihre Beiträge, also können Sie die Konfiguration der Website nicht versionieren. Eine Änderung von Staging in Produktion zu bringen heißt, sie von Hand erneut durchzuklicken oder ganze Datenbanken zu synchronisieren.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> Es gibt keine echte Trennung zwischen Code, Konfiguration und Inhalt. Plugins schreiben Einstellungen in dieselbe Datenbank wie Ihre Beiträge, also können Sie die Konfiguration der Website nicht versionieren. Eine Änderung von Staging in Produktion zu bringen heißt, sie von Hand erneut durchzuklicken oder ganze Datenbanken zu synchronisieren.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Lösung</span> Halten Sie Code und Konfiguration in Git, Inhalte im CMS, und bringen Sie Konfiguration per Deploy weiter, nicht per Klick.</p>
             </div>
           </ds-accordion>
@@ -779,7 +781,7 @@
             <div slot="details" class="body">
               <p class="lead">Ihre Website mit einer App, einem Buchungssystem oder Ihrer Buchhaltung zu verbinden, ist schwerer, als es sein sollte.</p>
               <p>WordPress hat erst spät gelernt, mit anderen Systemen zu sprechen, und Sicherheits-Plugins schalten das oft ab. Jede Verbindung wird zu einem Sonderauftrag, den Sie bezahlen, und sie kann beim nächsten Update brechen.</p>
-              <p class="tech"><span class="label">Technische Details</span> Die REST API ist nachträglich angeflanscht. Sie kam Jahre nach dem Datenmodell des Core, legt die Eigenheiten von WordPress direkt offen und wird oft von Sicherheits-Plugins abgeschaltet. Darauf ein ernsthaftes Headless-Frontend zu bauen heißt, gegen das Schema und die Plugins zugleich zu kämpfen.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> Die REST API ist nachträglich angeflanscht. Sie kam Jahre nach dem Datenmodell des Core, legt die Eigenheiten von WordPress direkt offen und wird oft von Sicherheits-Plugins abgeschaltet. Darauf ein ernsthaftes Headless-Frontend zu bauen heißt, gegen das Schema und die Plugins zugleich zu kämpfen.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Lösung</span> Entwerfen Sie zuerst die API und generieren Sie typisierte Clients aus ihrem Schema.</p>
             </div>
           </ds-accordion>
@@ -869,7 +871,7 @@
             <div slot="details" class="body">
               <p class="lead">Jede Seite wird bei jedem Aufruf neu gebaut, und langsame Seiten kosten Kunden.</p>
               <p>Eine langsame Seite kostet Umsatz und Platz in den Suchergebnissen. Bei WordPress zahlen Sie dafür, die Langsamkeit mit Caching und größeren Servern zu verstecken, und die Seiten, die das Geld verdienen, etwa der Warenkorb und angemeldete Kunden, nehmen weiter den langsamen Weg.</p>
-              <p class="tech"><span class="label">Technische Details</span> PHP ist langsam im Vergleich zu modernen Stacks wie Go, Rust und Node.js. WordPress baut jede Seite bei jeder Anfrage neu auf und braucht deshalb Page-Caching, um schnell zu bleiben. Kompilierte Go- oder Rust-Services oder am Edge gerenderte Websites liefern dynamische Seiten schneller und mit weit weniger Infrastruktur.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> PHP ist langsam im Vergleich zu modernen Stacks wie Go, Rust und Node.js. WordPress baut jede Seite bei jeder Anfrage neu auf und braucht deshalb Page-Caching, um schnell zu bleiben. Kompilierte Go- oder Rust-Services oder am Edge gerenderte Websites liefern dynamische Seiten schneller und mit weit weniger Infrastruktur.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Lösung</span> Rendern Sie statisch oder am Edge, und lassen Sie dynamische Teile in schnellen Laufzeitumgebungen nah am Besucher laufen.</p>
             </div>
           </ds-accordion>
@@ -878,7 +880,7 @@
             <div slot="details" class="body">
               <p class="lead">Fehler im Code finden Ihre Kunden, nicht der Entwickler.</p>
               <p>Nichts prüft den Code, bevor er live geht, also zeigt sich ein Fehler als kaputte Seite oder kaputte Kasse auf Ihrer Website. Jede Änderung dauert länger, weil der Entwickler von Hand testen muss, was ein modernes Werkzeug in Sekunden prüft.</p>
-              <p class="tech"><span class="label">Technische Details</span> Das PHP von WordPress ist weitgehend untypisiert, ohne etwas wie das Sicherheitsnetz, das TypeScript bietet. Core und die meisten Plugins reichen lose Arrays und gemischte Werte herum, sodass Fehler erst zur Laufzeit in Produktion auftauchen statt in Ihrem Editor. Refactoring ist riskant, weil nichts Ihnen sagt, was Sie gerade kaputt gemacht haben.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> Das PHP von WordPress ist weitgehend untypisiert, ohne etwas wie das Sicherheitsnetz, das TypeScript bietet. Core und die meisten Plugins reichen lose Arrays und gemischte Werte herum, sodass Fehler erst zur Laufzeit in Produktion auftauchen statt in Ihrem Editor. Refactoring ist riskant, weil nichts Ihnen sagt, was Sie gerade kaputt gemacht haben.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Daten</span> 43,6 % der Entwickler nutzen inzwischen TypeScript, mehr als doppelt so viele wie die 18,9 %, die PHP nutzen. <span class="src"><a href="https://survey.stackoverflow.co/2025/technology/">Stack Overflow Developer Survey 2025</a></span></p>
               <div class="mini"><figure class="bars">
               <figcaption class="label">Entwickler je Sprache, 2025</figcaption>
@@ -894,7 +896,7 @@
             <div slot="details" class="body">
               <p class="lead">Eine Änderung an einer Stelle der Website kann an ganz anderer Stelle etwas zerstören.</p>
               <p>Die Teile einer WordPress-Website teilen sich dieselben losen Daten, also hat ein kleiner Auftrag Nebenwirkungen, die niemand geplant hat. Sie zahlen für den Auftrag und danach dafür, herauszufinden, was er zerstört hat.</p>
-              <p class="tech"><span class="label">Technische Details</span> Globaler Zustand ist überall. $post, $wpdb, $wp_query und andere Globals werden quer durch Core und Plugins gelesen und verändert. Das macht Code schwer testbar und leicht versehentlich kaputtzumachen.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> Globaler Zustand ist überall. $post, $wpdb, $wp_query und andere Globals werden quer durch Core und Plugins gelesen und verändert. Das macht Code schwer testbar und leicht versehentlich kaputtzumachen.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Lösung</span> Übergeben Sie Daten als Argumente und halten Sie den Zustand lokal, damit sich jedes Teil für sich testen lässt.</p>
             </div>
           </ds-accordion>
@@ -903,7 +905,7 @@
             <div slot="details" class="body">
               <p class="lead">Jedes Update wird getestet, indem jemand auf Ihrer echten Website herumklickt.</p>
               <p>Die meisten Themes und Plugins bringen keine automatischen Prüfungen mit. Ein Update wird also entweder ausgelassen, und die Lücken bleiben offen, oder auf der echten Website ausprobiert, wo Ihre Kunden die Fehler zuerst finden.</p>
-              <p class="tech"><span class="label">Technische Details</span> Tests sind ein Nachgedanke. Die meisten Themes und Plugins kommen ohne automatisierte Tests, und die Testsuite von WordPress selbst einzurichten ist mühsam. Jedes Update wird geprüft, indem man in Produktion herumklickt.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> Tests sind ein Nachgedanke. Die meisten Themes und Plugins kommen ohne automatisierte Tests, und die Testsuite von WordPress selbst einzurichten ist mühsam. Jedes Update wird geprüft, indem man in Produktion herumklickt.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Lösung</span> Machen Sie Tests vom ersten Tag an zum Teil des Projekts, ausgeführt bei jedem Commit in der CI.</p>
             </div>
           </ds-accordion>
@@ -912,7 +914,7 @@
             <div slot="details" class="body">
               <p class="lead">Bevor ein Entwickler eine Zeile ändern kann, vergehen Stunden mit dem Einrichten einer Kopie Ihrer Website.</p>
               <p>Diese Zeit zahlen Sie bei jedem Auftrag und bei jedem neuen Entwickler. Kleine Korrekturen werden teuer, also warten sie, und die Website fällt zurück.</p>
-              <p class="tech"><span class="label">Technische Details</span> Lokale Entwicklung ist umständlich. Sie brauchen PHP, MySQL, einen Webserver und eine Kopie der Produktionsdatenbank, bevor Sie eine Zeile ändern können. Moderne Stacks starten mit einem Befehl und erzeugen ihre eigenen Daten.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> Lokale Entwicklung ist umständlich. Sie brauchen PHP, MySQL, einen Webserver und eine Kopie der Produktionsdatenbank, bevor Sie eine Zeile ändern können. Moderne Stacks starten mit einem Befehl und erzeugen ihre eigenen Daten.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Lösung</span> Wählen Sie einen Stack, der lokal mit einem Befehl startet und seine eigenen Testdaten erzeugt.</p>
             </div>
           </ds-accordion>
@@ -921,7 +923,7 @@
             <div slot="details" class="body">
               <p class="lead">Zwei Plugins können je eine eigene Kopie desselben Bausteins mitbringen, und die Website stürzt ab.</p>
               <p>Nichts hält fest, aus welchen Teilen Ihre Website besteht und in welcher Version. Das Ergebnis ist ein weißer Bildschirm nach einem Update und eine Rechnung dafür, herauszufinden, welches Plugin es war.</p>
-              <p class="tech"><span class="label">Technische Details</span> Abhängigkeitsverwaltung ist nicht eingebaut. Core und die meisten Plugins nutzen kein Composer, und Plugins bringen ihre eigenen Kopien von Bibliotheken mit. Zwei Plugins, die verschiedene Versionen derselben Bibliothek laden, sind eine klassische Ursache für fatale Fehler.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> Abhängigkeitsverwaltung ist nicht eingebaut. Core und die meisten Plugins nutzen kein Composer, und Plugins bringen ihre eigenen Kopien von Bibliotheken mit. Zwei Plugins, die verschiedene Versionen derselben Bibliothek laden, sind eine klassische Ursache für fatale Fehler.</p>
               <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Lösung</span> Nutzen Sie einen Paketmanager mit Lockfile, damit jede Bibliothek genau eine Version hat.</p>
             </div>
           </ds-accordion>
@@ -930,7 +932,7 @@
             <div slot="details" class="body">
               <p class="lead">Ihre Website läuft auf Code, der so geschrieben ist, wie man Websites vor zwanzig Jahren gebaut hat.</p>
               <p>WordPress hält alten Code am Leben, damit nichts kaputtgeht, und damit bleiben auch alte Schwächen. Weniger Entwickler wollen darin arbeiten, also sind gute schwerer zu finden.</p>
-              <p class="tech"><span class="label">Technische Details</span> Die Abwärtskompatibilität schleppt Jahrzehnte an Altlasten mit. WordPress vermeidet es, alten Code zu brechen, also bleiben veraltete Funktionen und alte Muster jahrelang erhalten. Neue Entwickler lernen an einer Codebasis, die zeigt, wie PHP in den 2000ern geschrieben wurde.</p>
+              <p class="tech"><span class="label"><ds-icon type="code" aria-hidden="true"></ds-icon>Details</span> Die Abwärtskompatibilität schleppt Jahrzehnte an Altlasten mit. WordPress vermeidet es, alten Code zu brechen, also bleiben veraltete Funktionen und alte Muster jahrelang erhalten. Neue Entwickler lernen an einer Codebasis, die zeigt, wie PHP in den 2000ern geschrieben wurde.</p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Daten</span> 29 % der PHP-Websites laufen noch mit PHP 7 oder älter, alle ohne Support. Drupal zeigt, wohin das führt: 27,7 % der Drupal-Websites laufen noch auf Drupal 7, das seit dem 5. Januar 2025 nicht mehr unterstützt wird. <span class="src"><a href="https://w3techs.com/technologies/details/pl-php">W3Techs PHP</a>, <a href="https://w3techs.com/technologies/details/cm-drupal">W3Techs Drupal</a>, <a href="https://www.drupal.org/about/announcements/blog/drupal-7-has-reached-end-of-life-psa-2025-01-06">Supportende von Drupal 7</a></span></p>
               <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Daten</span> Am 21. Oktober 2026 behob PHP zwei kritische Lücken, bekannt als PHP2Shell, über die ein Angreifer ohne Anmeldung Code auf einem Server ausführen kann. Fünf Tage später waren 93,6 % der rund zwei Millionen messbaren Server noch immer ungepatcht. <span class="src"><a href="https://www.php.net/archive/2026.php">PHP</a>, <a href="https://www.ox.security/blog/php2shell-day-5-the-panic-hasnt-turned-into-patching/">Ox Security</a></span></p>
               <div class="mini"><figure class="bars">
