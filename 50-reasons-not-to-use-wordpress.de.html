@@ -486,13 +486,13 @@
     .front-head h1 { margin: calc(2 * var(--u)) 0 0; }
       .area .head h2 { font-size: calc(var(--u) / 0.705) !important; line-height: calc(1.5 * var(--u)) !important; margin: 0 0 calc(var(--u) / 2) !important; }
       .reasons ds-accordion::part(row) { min-height: calc(3 * var(--u)) !important; }
-      .point { grid-template-columns: calc(1.5 * var(--u)) minmax(0, 1fr) !important; column-gap: 0; }
-      .reasons .point { padding: 0 var(--u) 0 calc(var(--u) / 2) !important; }
+      .point { grid-template-columns: calc(1.25 * var(--u)) minmax(0, 1fr) !important; column-gap: calc(var(--u) / 4); }
+      .reasons .point { padding: 0 var(--u) 0 0 !important; }
     .reasons ds-accordion { width: auto !important; margin-left: calc(-1 * max(var(--u), env(safe-area-inset-left, 0px))) !important; margin-right: calc(-1 * max(var(--u), env(safe-area-inset-right, 0px))) !important; padding-left: max(var(--u), env(safe-area-inset-left, 0px)); padding-right: max(var(--u), env(safe-area-inset-right, 0px)); }
-      .point .num { text-align: left; }
+      .point .num { text-align: right; }
       .num, .title { font-size: calc(20px * var(--ds-sf, 1)); line-height: calc(25px * var(--ds-sf, 1)); }
       .stat { font-size: calc(15px * var(--ds-sf, 1)); line-height: var(--u); margin-top: 0; }
-      .body { padding: 0 calc(var(--u) / 2) var(--u); }
+      .body { padding: 0 calc(var(--u) / 2) var(--u) calc(1.5 * var(--u)); }
       .body p { font-size: calc(14px * var(--ds-sf, 1)); line-height: var(--u); hyphens: auto; hyphenate-limit-chars: 10 5 5; -webkit-hyphenate-limit-before: 5; -webkit-hyphenate-limit-after: 5; }
     .body .label { display: block; margin: 0 0 calc(var(--u) / 4); font-size: calc(13px * var(--ds-sf, 1)); line-height: var(--u); }
     .body .cure, .body .tech { margin-top: calc(var(--u) / 2); }
