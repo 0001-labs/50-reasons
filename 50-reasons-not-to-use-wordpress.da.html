@@ -72,7 +72,7 @@
     .num { font-family: "Inter Arrows", var(--comp); font-size: calc(26px * var(--ds-sf, 1)); line-height: calc(40px * var(--ds-sf, 1)); color: var(--muted); font-variant-numeric: tabular-nums; }
     .title { font-family: "Inter Arrows", var(--serif); font-size: calc(32px * var(--ds-sf, 1)); line-height: calc(40px * var(--ds-sf, 1)); letter-spacing: -0.01em; }
     ds-accordion[open] .num { color: var(--red); }
-    .body { padding: 0 0 calc(1.5 * var(--u)) calc(3 * var(--u)); columns: 2 calc(12 * var(--u)); column-gap: calc(1.5 * var(--u)); }
+    .body { padding: 0 0 calc(1.5 * var(--u)) calc(2.5 * var(--u)); columns: 2 calc(12 * var(--u)); column-gap: calc(1.5 * var(--u)); }
     .body p { font-size: calc(16px * var(--ds-sf, 1)); line-height: calc(25px * var(--ds-sf, 1)); margin: 0 0 calc(var(--u) / 2); break-inside: avoid; }
     .body .lead { font-family: "Inter Arrows", var(--serif); font-size: calc(21px * var(--ds-sf, 1)); line-height: calc(30px * var(--ds-sf, 1)); column-span: all; margin-bottom: var(--u); }
     .body .label { margin-right: 0.4em; font-size: calc(14px * var(--ds-sf, 1)); }
@@ -360,7 +360,7 @@
     .bv { text-align: right; white-space: nowrap; }
     .bars .src, .small-chart .src { line-height: var(--u) !important; margin: 0 !important; }
     .bars + .bars, .side > * + figure { margin-top: var(--u) !important; }
-    .point { grid-template-columns: calc(2 * var(--u)) minmax(0, 1fr) !important; column-gap: var(--u); }
+    .point { grid-template-columns: calc(2 * var(--u)) minmax(0, 1fr) !important; column-gap: calc(var(--u) / 2); }
     .point .num { text-align: right; }
     .stats { display: grid; row-gap: var(--u); margin: 0; }
     .stats dt { line-height: calc(3 * var(--u)) !important; }
