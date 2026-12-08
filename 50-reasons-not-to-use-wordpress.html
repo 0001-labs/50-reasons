@@ -199,6 +199,7 @@
     .side .next { display: none; }
     .label ds-icon, .stat ds-icon { display: inline-block; vertical-align: -0.15em; width: 1.05em; height: 1.05em; margin-right: 0.35em; --ds-icon-size: 1.05em; color: inherit; }
     .body .label { color: var(--red); }
+    .body .tech .label { color: color-mix(in srgb, var(--c, var(--red)) 70%, var(--ink)); }
     .area .head { background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c) 18%, transparent), transparent 65%); padding: var(--u) var(--u) 0; margin: 0 calc(-1 * var(--u)); }
     .area .side { background: linear-gradient(in oklab 170deg, color-mix(in srgb, var(--c) 11%, transparent), transparent 60%); padding: var(--u); }
     .area:not(#security) .side:has(figure) { background: linear-gradient(in oklab 180deg, color-mix(in srgb, var(--red) 11%, transparent), color-mix(in srgb, var(--c) 14%, transparent)); }

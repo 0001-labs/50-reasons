@@ -199,6 +199,7 @@
     .side .next { display: none; }
     .label ds-icon, .stat ds-icon { display: inline-block; vertical-align: -0.15em; width: 1.05em; height: 1.05em; margin-right: 0.35em; --ds-icon-size: 1.05em; color: inherit; }
     .body .label { color: var(--red); }
+    .body .tech .label { color: color-mix(in srgb, var(--c, var(--red)) 70%, var(--ink)); }
     .area .head { background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c) 18%, transparent), transparent 65%); padding: var(--u) var(--u) 0; margin: 0 calc(-1 * var(--u)); }
     .area .side { background: linear-gradient(in oklab 170deg, color-mix(in srgb, var(--c) 11%, transparent), transparent 60%); padding: var(--u); }
     .area:not(#security) .side:has(figure) { background: linear-gradient(in oklab 180deg, color-mix(in srgb, var(--red) 11%, transparent), color-mix(in srgb, var(--c) 14%, transparent)); }
@@ -693,7 +694,7 @@
             </div>
           </ds-accordion>
           <ds-accordion icon="plus">
-            <span slot="summary" class="point"><span class="num">19</span><span class="title">Gebaut auf zwanzig Jahre altem Code<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>29 % der PHP-Websites auf PHP ohne Support</span></span></span>
+            <span slot="summary" class="point"><span class="num">19</span><span class="title">Zwanzig Jahre alter Code<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>29 % der PHP-Websites auf PHP ohne Support</span></span></span>
             <div slot="details" class="body">
               <p class="lead">Ihre Website läuft auf Code, der so geschrieben ist, wie man Websites vor zwanzig Jahren gebaut hat.</p>
               <p>WordPress hält alten Code am Leben, damit nichts kaputtgeht, und damit bleiben auch alte Schwächen. Weniger Entwickler wollen darin arbeiten, also sind gute schwerer zu finden.</p>
