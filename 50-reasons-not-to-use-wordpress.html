@@ -188,8 +188,9 @@
     .lang a:hover { color: var(--ink); }
     .text p { text-align: left !important; }
     .strip .brand + span { margin-left: calc(-1 * var(--u) + calc(6px * var(--ds-sf, 1))); }
-    .nextfab { position: fixed; right: var(--u); bottom: var(--u); z-index: 3; font-family: "Inter Arrows", var(--comp); text-transform: uppercase; letter-spacing: 0.05em; font-size: calc(20px * var(--ds-sf, 1)); line-height: calc(2 * var(--u)); padding: 0 var(--u); background: var(--paper); color: var(--ink); border: 1px solid var(--ink); border-radius: 4px; text-decoration: none; }
-    .nextfab:hover { background: var(--red); border-color: var(--red); color: #fff; }
+    .nextfab { position: fixed; right: var(--u); bottom: var(--u); z-index: 3; font-family: "Inter Arrows", var(--serif); font-size: calc(19px * var(--ds-sf, 1)); line-height: calc(2 * var(--u)); padding: 0 var(--u); background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c, var(--red)) 30%, transparent), color-mix(in srgb, var(--c, var(--red)) 6%, transparent) 80%), var(--paper); color: var(--ink); text-decoration: none; }
+    .nextfab:hover { background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c, var(--red)) 45%, transparent), color-mix(in srgb, var(--c, var(--red)) 12%, transparent) 80%), var(--paper); }
+    .nextfab .tn { color: var(--red); margin-right: 0.35em; font-variant-numeric: tabular-nums; }
     .nextfab { transition: opacity 160ms ease-out, translate 160ms ease-out, visibility 0s; }
     .nextfab:not(.up) { opacity: 0; translate: 0 var(--u); visibility: hidden; transition: opacity 160ms ease-out, translate 160ms ease-out, visibility 0s 160ms; }
     @media (prefers-reduced-motion: reduce) { .nextfab, .nextfab:not(.up) { transition: none; } }
@@ -421,10 +422,10 @@
             <p class="byline">By <strong class="me">Joachim Aaløkke Sørensen</strong></p>
             <p class="standfirst">WordPress and PHP platforms like Drupal are legacy for business. In a year WordPress fell from 43.2% to 38.2% of all websites; Drupal is down to 0.6%. Here is why, the cure for each problem, and the numbers behind it.</p>
             <div class="text">
-              <p class="dropcap"><span class="dc">I</span>'m Joachim Aaløkke Sørensen. I build websites and software for businesses, and I still work with WordPress. This page is general information for anyone who runs a business with a website. It isn't advice for any single site, and you don't need to be technical to read it.</p>
-              <p>My case comes down to two things: security and speed. A WordPress site is an easy target and slow to load, and every change to it is slow and risky. Both cost a business money, and both get worse as the site grows.</p>
-              <p>I'm not writing this to dunk on WordPress. It put millions of people online, and it has served many of my clients well. But it was built for the last era of the web: a blog engine with plugins. I want business owners to see what holds them back on it, and what the way forward looks like.</p>
-              <p>The pages that follow sort fifty problems into five areas of ten: security, PHP, the data model, separation of concerns and plugins. Each area ends in one cure. Every number links to its source, and the PHP chapter sets it next to the languages and frameworks developers choose today. The last page, Future-proof, looks at what AI changes next.</p>
+              <p class="dropcap"><span class="dc">A</span> WordPress site is an easy target, and it is slow. Slow to load, and slow and risky to change. Both cost a business money, and both get worse as the site grows. That is the whole case: security and speed.</p>
+              <p>I build websites and software for businesses, and I still work with WordPress. It put millions of people online, and it has served many of my clients well. I'm not writing this to dunk on it. But it is a blog engine with plugins, built for the last era of the web.</p>
+              <p>This is for people who run a business with a website. It shows what holds you back on WordPress and what the way forward looks like. You don't need to be technical to read it, and it is general information, not advice about your own site.</p>
+              <p>There are fifty problems here, in five areas of ten: security, PHP, the data model, separation of concerns and plugins. Each area ends in one cure. Every number links to its source. The last page, Future-proof, is about what AI changes next.</p>
             </div>
             <div class="front-chart">
               <p class="label">WordPress, the last 12 months</p>
@@ -1221,7 +1222,7 @@
     if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t) book.scrollLeft = pagesEl.indexOf(t) * book.clientWidth; }
     mark();
     const fab = document.querySelector(".nextfab");
-    const setFab = () => { const i = current(); const n = pagesEl[i + 1]; fab.hidden = !n; if (n) { fab.textContent = fab.dataset.next + ": " + n.getAttribute("aria-label") + " →"; fab.setAttribute("href", "#" + n.id); } else { fab.textContent = fab.dataset.back + " ←"; fab.setAttribute("href", "#" + pagesEl[0].id); } const p = pagesEl[i]; fab.classList.toggle("up", p.scrollHeight - p.scrollTop - p.clientHeight < 160); };
+    const setFab = () => { const i = current(); const n = pagesEl[i + 1]; fab.hidden = !n; if (n && fab.dataset.at !== n.id) { const tn = document.querySelector('.tabs a[data-for="' + n.id + '"] .tn'); fab.replaceChildren(...(tn ? [tn.cloneNode(true)] : []), n.getAttribute("aria-label") + " →"); fab.setAttribute("aria-label", fab.dataset.next + ": " + n.getAttribute("aria-label")); fab.setAttribute("href", "#" + n.id); fab.style.setProperty("--c", getComputedStyle(n).getPropertyValue("--c")); fab.dataset.at = n.id; } else if (n) {} else { fab.textContent = fab.dataset.back + " ←"; fab.setAttribute("href", "#" + pagesEl[0].id); } const p = pagesEl[i]; fab.classList.toggle("up", p.scrollHeight - p.scrollTop - p.clientHeight < 160); };
     book.addEventListener("scroll", () => requestAnimationFrame(setFab), { passive: true });
     pagesEl.forEach(p => p.addEventListener("scroll", () => requestAnimationFrame(setFab), { passive: true }));
     addEventListener("resize", setFab); addEventListener("click", () => setTimeout(setFab, 300));

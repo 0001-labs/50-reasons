@@ -188,8 +188,9 @@
     .lang a:hover { color: var(--ink); }
     .text p { text-align: left !important; }
     .strip .brand + span { margin-left: calc(-1 * var(--u) + calc(6px * var(--ds-sf, 1))); }
-    .nextfab { position: fixed; right: var(--u); bottom: var(--u); z-index: 3; font-family: "Inter Arrows", var(--comp); text-transform: uppercase; letter-spacing: 0.05em; font-size: calc(20px * var(--ds-sf, 1)); line-height: calc(2 * var(--u)); padding: 0 var(--u); background: var(--paper); color: var(--ink); border: 1px solid var(--ink); border-radius: 4px; text-decoration: none; }
-    .nextfab:hover { background: var(--red); border-color: var(--red); color: #fff; }
+    .nextfab { position: fixed; right: var(--u); bottom: var(--u); z-index: 3; font-family: "Inter Arrows", var(--serif); font-size: calc(19px * var(--ds-sf, 1)); line-height: calc(2 * var(--u)); padding: 0 var(--u); background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c, var(--red)) 30%, transparent), color-mix(in srgb, var(--c, var(--red)) 6%, transparent) 80%), var(--paper); color: var(--ink); text-decoration: none; }
+    .nextfab:hover { background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c, var(--red)) 45%, transparent), color-mix(in srgb, var(--c, var(--red)) 12%, transparent) 80%), var(--paper); }
+    .nextfab .tn { color: var(--red); margin-right: 0.35em; font-variant-numeric: tabular-nums; }
     .nextfab { transition: opacity 160ms ease-out, translate 160ms ease-out, visibility 0s; }
     .nextfab:not(.up) { opacity: 0; translate: 0 var(--u); visibility: hidden; transition: opacity 160ms ease-out, translate 160ms ease-out, visibility 0s 160ms; }
     @media (prefers-reduced-motion: reduce) { .nextfab, .nextfab:not(.up) { transition: none; } }
@@ -421,10 +422,10 @@
             <p class="byline">Af <strong class="me">Joachim Aaløkke Sørensen</strong></p>
             <p class="standfirst">WordPress og PHP-platforme som Drupal er legacy for virksomheder. På et år er WordPress faldet fra 43,2 % til 38,2 % af alle websites, og Drupal er nede på 0,6 %. Her er hvorfor, kuren mod hvert problem og tallene bag.</p>
             <div class="text">
-              <p class="dropcap"><span class="dc">J</span>eg hedder Joachim Aaløkke Sørensen. Jeg bygger websites og software til virksomheder, og jeg arbejder stadig med WordPress. Siden her er generel information til alle, der driver en virksomhed med et website. Det er ikke rådgivning om et bestemt site, og du behøver ikke være teknisk for at læse den.</p>
-              <p>Min sag handler om to ting: sikkerhed og hastighed. Et WordPress-site er et let mål og langsomt at indlæse, og hver ændring af det er langsom og risikabel. Begge dele koster en virksomhed penge, og begge dele bliver værre, når sitet vokser.</p>
-              <p>Jeg skriver ikke det her for at tæske løs på WordPress. Det har bragt millioner af mennesker online, og det har tjent mange af mine kunder godt. Men det blev bygget til nettets forrige æra: en blogmotor med plugins. Jeg vil gerne have, at virksomhedsejere ser, hvad der holder dem tilbage, og hvordan vejen frem ser ud.</p>
-              <p>Siderne herefter samler halvtreds problemer i fem områder med ti i hver: sikkerhed, PHP, datamodellen, adskillelse af ansvar og plugins. Hvert område slutter med én kur. Hvert tal linker til sin kilde, og PHP-kapitlet stiller sproget op ved siden af de sprog og frameworks, udviklere vælger i dag. Den sidste side, Fremtidssikret, ser på, hvad AI ændrer herefter.</p>
+              <p class="dropcap"><span class="dc">E</span>t WordPress-site er et let mål, og det er langsomt. Langsomt at indlæse, og langsomt og risikabelt at ændre. Begge dele koster en virksomhed penge, og begge dele bliver værre, når sitet vokser. Det er hele sagen: sikkerhed og hastighed.</p>
+              <p>Jeg bygger websites og software til virksomheder, og jeg arbejder stadig med WordPress. Det har bragt millioner af mennesker online, og det har tjent mange af mine kunder godt. Jeg skriver ikke det her for at tæske løs på det. Men det er en blogmotor med plugins, bygget til nettets forrige æra.</p>
+              <p>Siden er til dig, der driver en virksomhed med et website. Den viser, hvad der holder dig tilbage på WordPress, og hvordan vejen frem ser ud. Du behøver ikke være teknisk for at læse den, og den er generel information, ikke rådgivning om dit eget site.</p>
+              <p>Her er halvtreds problemer i fem områder med ti i hver: sikkerhed, PHP, datamodellen, adskillelse af ansvar og plugins. Hvert område slutter med én kur. Hvert tal linker til sin kilde. Den sidste side, Fremtidssikret, handler om, hvad AI ændrer herefter.</p>
             </div>
             <div class="front-chart">
               <p class="label">WordPress de seneste 12 måneder</p>
@@ -1221,7 +1222,7 @@
     if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t) book.scrollLeft = pagesEl.indexOf(t) * book.clientWidth; }
     mark();
     const fab = document.querySelector(".nextfab");
-    const setFab = () => { const i = current(); const n = pagesEl[i + 1]; fab.hidden = !n; if (n) { fab.textContent = fab.dataset.next + ": " + n.getAttribute("aria-label") + " →"; fab.setAttribute("href", "#" + n.id); } else { fab.textContent = fab.dataset.back + " ←"; fab.setAttribute("href", "#" + pagesEl[0].id); } const p = pagesEl[i]; fab.classList.toggle("up", p.scrollHeight - p.scrollTop - p.clientHeight < 160); };
+    const setFab = () => { const i = current(); const n = pagesEl[i + 1]; fab.hidden = !n; if (n && fab.dataset.at !== n.id) { const tn = document.querySelector('.tabs a[data-for="' + n.id + '"] .tn'); fab.replaceChildren(...(tn ? [tn.cloneNode(true)] : []), n.getAttribute("aria-label") + " →"); fab.setAttribute("aria-label", fab.dataset.next + ": " + n.getAttribute("aria-label")); fab.setAttribute("href", "#" + n.id); fab.style.setProperty("--c", getComputedStyle(n).getPropertyValue("--c")); fab.dataset.at = n.id; } else if (n) {} else { fab.textContent = fab.dataset.back + " ←"; fab.setAttribute("href", "#" + pagesEl[0].id); } const p = pagesEl[i]; fab.classList.toggle("up", p.scrollHeight - p.scrollTop - p.clientHeight < 160); };
     book.addEventListener("scroll", () => requestAnimationFrame(setFab), { passive: true });
     pagesEl.forEach(p => p.addEventListener("scroll", () => requestAnimationFrame(setFab), { passive: true }));
     addEventListener("resize", setFab); addEventListener("click", () => setTimeout(setFab, 300));

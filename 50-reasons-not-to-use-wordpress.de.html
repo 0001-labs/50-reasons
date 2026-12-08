@@ -188,8 +188,9 @@
     .lang a:hover { color: var(--ink); }
     .text p { text-align: left !important; }
     .strip .brand + span { margin-left: calc(-1 * var(--u) + calc(6px * var(--ds-sf, 1))); }
-    .nextfab { position: fixed; right: var(--u); bottom: var(--u); z-index: 3; font-family: "Inter Arrows", var(--comp); text-transform: uppercase; letter-spacing: 0.05em; font-size: calc(20px * var(--ds-sf, 1)); line-height: calc(2 * var(--u)); padding: 0 var(--u); background: var(--paper); color: var(--ink); border: 1px solid var(--ink); border-radius: 4px; text-decoration: none; }
-    .nextfab:hover { background: var(--red); border-color: var(--red); color: #fff; }
+    .nextfab { position: fixed; right: var(--u); bottom: var(--u); z-index: 3; font-family: "Inter Arrows", var(--serif); font-size: calc(19px * var(--ds-sf, 1)); line-height: calc(2 * var(--u)); padding: 0 var(--u); background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c, var(--red)) 30%, transparent), color-mix(in srgb, var(--c, var(--red)) 6%, transparent) 80%), var(--paper); color: var(--ink); text-decoration: none; }
+    .nextfab:hover { background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c, var(--red)) 45%, transparent), color-mix(in srgb, var(--c, var(--red)) 12%, transparent) 80%), var(--paper); }
+    .nextfab .tn { color: var(--red); margin-right: 0.35em; font-variant-numeric: tabular-nums; }
     .nextfab { transition: opacity 160ms ease-out, translate 160ms ease-out, visibility 0s; }
     .nextfab:not(.up) { opacity: 0; translate: 0 var(--u); visibility: hidden; transition: opacity 160ms ease-out, translate 160ms ease-out, visibility 0s 160ms; }
     @media (prefers-reduced-motion: reduce) { .nextfab, .nextfab:not(.up) { transition: none; } }
@@ -421,10 +422,10 @@
             <p class="byline">Von <strong class="me">Joachim Aaløkke Sørensen</strong></p>
             <p class="standfirst">WordPress und PHP-Plattformen wie Drupal sind für Unternehmen ein Auslaufmodell. In einem Jahr fiel WordPress von 43,2 % auf 38,2 % aller Websites, Drupal liegt nur noch bei 0,6 %. Hier lesen Sie, warum, welche Lösung es für jedes Problem gibt und welche Zahlen dahinterstehen.</p>
             <div class="text">
-              <p class="dropcap"><span class="dc">I</span>ch bin Joachim Aaløkke Sørensen. Ich entwickle Websites und Software für Unternehmen und arbeite selbst noch mit WordPress. Diese Seite ist eine allgemeine Information für alle, die ein Unternehmen mit einer Website führen. Sie ist keine Beratung zu einer einzelnen Website, und Sie müssen nicht technisch versiert sein, um sie zu lesen.</p>
-              <p>Mein Argument läuft auf zwei Dinge hinaus: Sicherheit und Tempo. Eine WordPress-Website ist ein leichtes Ziel und lädt langsam, und jede Änderung daran ist langsam und riskant. Beides kostet ein Unternehmen Geld, und beides wird schlimmer, je größer die Website wird.</p>
-              <p>Ich schreibe das nicht, um auf WordPress herumzuhacken. Es hat Millionen Menschen ins Netz gebracht und vielen meiner Kunden gute Dienste geleistet. Aber es wurde für die letzte Ära des Webs gebaut: eine Blog-Engine mit Plugins. Ich möchte, dass Unternehmer sehen, was sie darauf ausbremst, und wie der Weg nach vorn aussieht.</p>
-              <p>Die folgenden Seiten ordnen fünfzig Probleme in fünf Bereiche zu je zehn: Sicherheit, PHP, das Datenmodell, Trennung der Zuständigkeiten und Plugins. Jeder Bereich endet mit einer Lösung. Jede Zahl ist mit ihrer Quelle verlinkt, und das PHP-Kapitel stellt PHP neben die Sprachen und Frameworks, die Entwickler heute wählen. Die letzte Seite, Zukunftssicher, zeigt, was KI als Nächstes verändert.</p>
+              <p class="dropcap"><span class="dc">E</span>ine WordPress-Website ist ein leichtes Ziel, und sie ist langsam. Langsam beim Laden, langsam und riskant bei jeder Änderung. Beides kostet ein Unternehmen Geld, und beides wird schlimmer, je größer die Website wird. Das ist das ganze Argument: Sicherheit und Tempo.</p>
+              <p>Ich entwickle Websites und Software für Unternehmen und arbeite selbst noch mit WordPress. Es hat Millionen Menschen ins Netz gebracht und vielen meiner Kunden gute Dienste geleistet. Ich schreibe das nicht, um darauf herumzuhacken. Aber es ist eine Blog-Engine mit Plugins, gebaut für die letzte Ära des Webs.</p>
+              <p>Diese Seite ist für alle, die ein Unternehmen mit einer Website führen. Sie zeigt, was Sie auf WordPress ausbremst und wie der Weg nach vorn aussieht. Sie müssen nicht technisch versiert sein, um sie zu lesen, und sie ist eine allgemeine Information, keine Beratung zu Ihrer eigenen Website.</p>
+              <p>Hier stehen fünfzig Probleme in fünf Bereichen zu je zehn: Sicherheit, PHP, das Datenmodell, Trennung der Zuständigkeiten und Plugins. Jeder Bereich endet mit einer Lösung. Jede Zahl ist mit ihrer Quelle verlinkt. Die letzte Seite, Zukunftssicher, handelt davon, was KI als Nächstes verändert.</p>
             </div>
             <div class="front-chart">
               <p class="label">WordPress in den letzten 12 Monaten</p>
@@ -1221,7 +1222,7 @@
     if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t) book.scrollLeft = pagesEl.indexOf(t) * book.clientWidth; }
     mark();
     const fab = document.querySelector(".nextfab");
-    const setFab = () => { const i = current(); const n = pagesEl[i + 1]; fab.hidden = !n; if (n) { fab.textContent = fab.dataset.next + ": " + n.getAttribute("aria-label") + " →"; fab.setAttribute("href", "#" + n.id); } else { fab.textContent = fab.dataset.back + " ←"; fab.setAttribute("href", "#" + pagesEl[0].id); } const p = pagesEl[i]; fab.classList.toggle("up", p.scrollHeight - p.scrollTop - p.clientHeight < 160); };
+    const setFab = () => { const i = current(); const n = pagesEl[i + 1]; fab.hidden = !n; if (n && fab.dataset.at !== n.id) { const tn = document.querySelector('.tabs a[data-for="' + n.id + '"] .tn'); fab.replaceChildren(...(tn ? [tn.cloneNode(true)] : []), n.getAttribute("aria-label") + " →"); fab.setAttribute("aria-label", fab.dataset.next + ": " + n.getAttribute("aria-label")); fab.setAttribute("href", "#" + n.id); fab.style.setProperty("--c", getComputedStyle(n).getPropertyValue("--c")); fab.dataset.at = n.id; } else if (n) {} else { fab.textContent = fab.dataset.back + " ←"; fab.setAttribute("href", "#" + pagesEl[0].id); } const p = pagesEl[i]; fab.classList.toggle("up", p.scrollHeight - p.scrollTop - p.clientHeight < 160); };
     book.addEventListener("scroll", () => requestAnimationFrame(setFab), { passive: true });
     pagesEl.forEach(p => p.addEventListener("scroll", () => requestAnimationFrame(setFab), { passive: true }));
     addEventListener("resize", setFab); addEventListener("click", () => setTimeout(setFab, 300));
