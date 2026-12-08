@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/README.md
+!/50-reasons-not-to-use-wordpress.html
+!/50-reasons-not-to-use-wordpress.da.html
+!/50-reasons-not-to-use-wordpress.de.html
+!/discussion/
+/discussion/*
+!/discussion/discussion.js

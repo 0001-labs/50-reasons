@@ -1,0 +1,1274 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>50 grunde til ikke at bruge WordPress til din virksomhed</title>
+  <meta name="author" content="Joachim Aaløkke Sørensen">
+  <meta name="description" content="WordPress og Drupal er legacy: halvtreds grunde i fem områder, kuren mod hver og tallene bag.">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://designsystem1.com/ds1/licensed/v1/fonts/GT-America-Standard-Medium.woff2">
+  <link rel="stylesheet" href="https://designsystem1.com/ds1.css">
+  <link rel="stylesheet" href="https://designsystem1.com/ds1/base/latest.css">
+  <script type="module">import { startScaling } from "https://designsystem1.com/ds1.js"; startScaling({ desktop: "aligned", columns: "even" });</script>
+  <style>
+    @font-face {
+  font-family: "Inter Arrows";
+  src: url("data:font/woff2;base64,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") format("woff2");
+  unicode-range: U+2190-21FF, U+27F0-27FF, U+2900-297F, U+2B00-2BFF;
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+    @font-face { font-family: "GT America"; src: url("https://designsystem1.com/ds1/licensed/v1/fonts/GT-America-Standard-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+    @font-face { font-family: "GT America"; src: url("https://designsystem1.com/ds1/licensed/v1/fonts/GT-America-Standard-Medium.woff2") format("woff2"); font-weight: 500 700; font-display: swap; }
+    @font-face { font-family: GT-America-Compressed-Regular; src: url("https://designsystem1.com/ds1/licensed/v1/fonts/GT-America-Compressed-Regular.woff2") format("woff2"); font-display: swap; }
+    :root { color-scheme: light dark; --ink: var(--ds-text-color); --paper: var(--ds-paper); --muted: var(--ds-title-color); --rule: color-mix(in srgb, var(--ink) 16%, transparent); --red: var(--ds-palette-dark-red-variant); --serif: "Inter Arrows", "GT America", system-ui, sans-serif; --sans: "Inter Arrows", var(--ds-typeface-regular), system-ui, sans-serif; --comp: "Inter Arrows", "GT-America-Compressed-Regular", var(--sans); --u: var(--ds-unit); }
+    html, body { height: 100%; margin: 0; overflow: hidden; background: var(--paper); color: var(--ink); font-family: "Inter Arrows", var(--sans); }
+    a { color: inherit; }
+    .label, .kicker { font-family: "Inter Arrows", var(--comp); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-size: calc(15px * var(--ds-sf, 1)); line-height: var(--u); margin: 0; }
+    .tabs { position: fixed; inset: 0 0 auto 0; z-index: 2; display: flex; gap: 0 var(--u); overflow-x: auto; padding: 0 var(--u); height: calc(2 * var(--u)); align-items: center; background: var(--paper); border-bottom: 1px solid var(--rule); font-family: "Inter Arrows", var(--comp); font-size: calc(17px * var(--ds-sf, 1)); text-transform: uppercase; letter-spacing: 0.05em; scrollbar-width: none; }
+    .tabs a { color: var(--muted); text-decoration: none; white-space: nowrap; }
+    .tabs a[aria-current="true"] { color: var(--ink); }
+    .book { display: flex; height: 100dvh; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scroll-behavior: smooth; overscroll-behavior-x: contain; scrollbar-width: none; }
+    .book::-webkit-scrollbar { display: none; }
+    .page { flex: 0 0 100%; height: 100%; overflow-y: auto; scroll-snap-align: start; scroll-snap-stop: always; }
+    .sheet { max-width: calc(60 * var(--u)); margin: 0 auto; padding: calc(4 * var(--u)) calc(2 * var(--u)) calc(5 * var(--u)); }
+    .strip { display: flex; justify-content: space-between; flex-wrap: wrap; gap: var(--u); border-top: 4px double var(--ink); border-bottom: 1px solid var(--ink); font-family: "Inter Arrows", var(--comp); text-transform: uppercase; letter-spacing: 0.06em; font-size: calc(15px * var(--ds-sf, 1)); line-height: calc(30px * var(--ds-sf, 1)); color: var(--muted); margin: 0; }
+    h1 { font-family: "Inter Arrows", var(--serif); font-weight: 500; font-size: calc(112px * var(--ds-sf, 1)); line-height: calc(100px * var(--ds-sf, 1)); letter-spacing: -0.035em; margin: calc(2 * var(--u)) 0 calc(2 * var(--u)); max-width: 14ch; }
+    .not { color: var(--red); }
+    .wm { display: inline-block; white-space: nowrap; }
+    .wordmark { height: 0.8em; width: auto; vertical-align: -0.09em; }
+    .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .spread { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); column-gap: calc(3 * var(--u)); border-top: 1px solid var(--ink); padding-top: var(--u); }
+    .side { border-left: 1px solid var(--rule); padding-left: calc(1.5 * var(--u)); display: flex; flex-direction: column; gap: var(--u); align-self: start; }
+    .standfirst { font-family: "Inter Arrows", var(--serif); font-size: calc(30px * var(--ds-sf, 1)) !important; line-height: calc(40px * var(--ds-sf, 1)) !important; margin: 0 0 calc(1.5 * var(--u)) !important; }
+    .text { columns: 2 calc(13 * var(--u)); column-gap: calc(1.5 * var(--u)); column-rule: 1px solid var(--rule); }
+    .text p { font-size: calc(17px * var(--ds-sf, 1)) !important; line-height: calc(25px * var(--ds-sf, 1)) !important; margin: 0 0 var(--u) !important; text-align: justify; hyphens: auto; }
+    .dropcap::first-letter { font-family: "Inter Arrows", var(--serif); float: left; font-size: calc(84px * var(--ds-sf, 1)); line-height: calc(70px * var(--ds-sf, 1)); padding: calc(4px * var(--ds-sf, 1)) calc(8px * var(--ds-sf, 1)) 0 0; color: var(--red); }
+    .pull { font-family: "Inter Arrows", var(--serif); font-size: calc(26px * var(--ds-sf, 1)); line-height: calc(35px * var(--ds-sf, 1)); margin: 0; padding-bottom: var(--u); border-bottom: 1px solid var(--rule); }
+    .stats { margin: 0; display: grid; gap: var(--u); }
+    .stats dt { font-family: "Inter Arrows", var(--serif); font-size: calc(48px * var(--ds-sf, 1)); line-height: calc(50px * var(--ds-sf, 1)); letter-spacing: -0.02em; }
+    .stats dd { margin: 0; font-size: calc(15px * var(--ds-sf, 1)); line-height: var(--u); color: var(--muted); }
+    .src, .src a { color: var(--muted); font-size: 0.9em; }
+    .teasers { display: grid; grid-template-columns: minmax(0, 5fr) repeat(2, minmax(0, 3.5fr)); border-top: 4px double var(--ink); margin-top: calc(3 * var(--u)); }
+    .teasers a { display: flex; flex-direction: column; gap: calc(var(--u) / 4); text-decoration: none; padding: var(--u) var(--u) calc(1.5 * var(--u)); border-bottom: 1px solid var(--rule); border-left: 1px solid var(--rule); }
+    .teasers a:nth-child(3n+1) { border-left: 0; padding-left: 0; }
+    .teasers a:first-child .t-name { font-size: calc(44px * var(--ds-sf, 1)); line-height: calc(45px * var(--ds-sf, 1)); }
+    .t-name { font-family: "Inter Arrows", var(--serif); font-size: calc(28px * var(--ds-sf, 1)); line-height: calc(35px * var(--ds-sf, 1)); letter-spacing: -0.01em; }
+    .t-text { font-size: calc(15px * var(--ds-sf, 1)); line-height: var(--u); color: var(--muted); }
+    .teasers a:hover .t-name { color: var(--red); }
+    .head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--u); border-top: 4px double var(--ink); padding-top: var(--u); }
+    .head h2 { order: -1; font-family: "Inter Arrows", var(--serif); font-weight: 500; font-size: calc(88px * var(--ds-sf, 1)); line-height: calc(90px * var(--ds-sf, 1)); letter-spacing: -0.03em; margin: 0 0 var(--u); }
+    .side-cure { font-family: "Inter Arrows", var(--serif); font-size: calc(24px * var(--ds-sf, 1)); line-height: calc(30px * var(--ds-sf, 1)); margin: 0; }
+    .side-facts { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--u); font-size: calc(15px * var(--ds-sf, 1)); line-height: var(--u); }
+    .fn { font-family: "Inter Arrows", var(--comp); color: var(--red); font-size: calc(17px * var(--ds-sf, 1)); margin-right: 0.3em; }
+    ds-accordion { --ds-accordion-width: 100%; border-bottom: 1px solid var(--rule); }
+    ds-accordion::part(row) { min-height: calc(3 * var(--u)); align-items: center; }
+    .point { display: grid; grid-template-columns: calc(3 * var(--u)) 1fr; align-items: baseline; padding: calc(var(--u) / 2) 0; }
+    .num { font-family: "Inter Arrows", var(--comp); font-size: calc(26px * var(--ds-sf, 1)); line-height: calc(40px * var(--ds-sf, 1)); color: var(--muted); font-variant-numeric: tabular-nums; }
+    .title { font-family: "Inter Arrows", var(--serif); font-size: calc(32px * var(--ds-sf, 1)); line-height: calc(40px * var(--ds-sf, 1)); letter-spacing: -0.01em; }
+    ds-accordion[open] .num { color: var(--red); }
+    .body { padding: 0 0 calc(1.5 * var(--u)) calc(3 * var(--u)); columns: 2 calc(12 * var(--u)); column-gap: calc(1.5 * var(--u)); }
+    .body p { font-size: calc(16px * var(--ds-sf, 1)); line-height: calc(25px * var(--ds-sf, 1)); margin: 0 0 calc(var(--u) / 2); break-inside: avoid; }
+    .body .lead { font-family: "Inter Arrows", var(--serif); font-size: calc(21px * var(--ds-sf, 1)); line-height: calc(30px * var(--ds-sf, 1)); column-span: all; margin-bottom: var(--u); }
+    .body .label { margin-right: 0.4em; font-size: calc(14px * var(--ds-sf, 1)); }
+    .next { font-family: "Inter Arrows", var(--comp); text-transform: uppercase; letter-spacing: 0.05em; font-size: calc(18px * var(--ds-sf, 1)); line-height: calc(40px * var(--ds-sf, 1)); text-decoration: none; border-top: 1px solid var(--rule); }
+    .next:hover { color: var(--red); }
+    .chart { margin: 0; }
+    .chart svg { width: 100%; height: auto; display: block; overflow: visible; }
+    .chart .g { stroke: var(--rule); }
+    .chart .ax { fill: var(--muted); font-family: "Inter Arrows", var(--sans); font-size: 12px; }
+    .chart .lab { fill: var(--ink); font-family: "Inter Arrows", var(--sans); font-size: 14px; }
+    .chart .lab.m { fill: var(--muted); }
+    .chart .l1 { fill: none; stroke: var(--red); stroke-width: 2; }
+    .chart .l2 { fill: none; stroke: var(--muted); stroke-width: 2; stroke-dasharray: 4 3; }
+    .chart .d1 { fill: var(--red); stroke: var(--paper); stroke-width: 2; }
+    .chart .d2 { fill: var(--muted); stroke: var(--paper); stroke-width: 2; }
+    .chart .t { fill: transparent; }
+    .chart .hit:hover circle:not(.t) { r: 6; }
+    .chart figcaption { font-size: calc(14px * var(--ds-sf, 1)); line-height: var(--u); color: var(--muted); margin-top: calc(var(--u) / 2); }
+    .table-view { margin-top: var(--u); }
+    .point.small .title { font-family: "Inter Arrows", var(--sans); font-size: calc(17px * var(--ds-sf, 1)); line-height: calc(30px * var(--ds-sf, 1)); }
+    .nums { border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: calc(14px * var(--ds-sf, 1)); }
+    .nums th, .nums td { text-align: left; padding: 0 var(--u) 0 0; line-height: var(--u); }
+    .cmp { margin: 0 0 calc(2 * var(--u)); }
+    .cmp table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+    .cmp caption { caption-side: bottom; text-align: left; font-size: calc(14px * var(--ds-sf, 1)); line-height: var(--u); color: var(--muted); padding-top: calc(var(--u) / 2); }
+    .cmp th { font-family: "Inter Arrows", var(--comp); font-weight: 400; text-transform: uppercase; letter-spacing: 0.05em; font-size: calc(14px * var(--ds-sf, 1)); color: var(--muted); text-align: left; border-bottom: 1px solid var(--ink); height: var(--u); vertical-align: bottom; }
+    .cmp td { font-size: calc(16px * var(--ds-sf, 1)); height: calc(1.5 * var(--u)); border-bottom: 1px solid var(--rule); }
+    .cmp .n { text-align: right; padding-left: var(--u); white-space: nowrap; }
+    .cmp .n.l { text-align: left; color: var(--muted); }
+    .cmp td.b { width: 28%; padding-left: var(--u); }
+    .cmp .bar { display: block; height: 8px; width: var(--w); background: var(--muted); border-radius: 0 4px 4px 0; }
+    .cmp tr.hl td { font-family: "Inter Arrows", var(--serif); color: var(--red); }
+    .cmp tr.hl .bar { background: var(--red); }
+    .side .cmp td.b { display: none; }
+    .note { font-family: "Inter Arrows", var(--serif); font-size: calc(19px * var(--ds-sf, 1)); line-height: calc(25px * var(--ds-sf, 1)); margin: 0; }
+    .sources { font-size: calc(18px * var(--ds-sf, 1)); line-height: calc(30px * var(--ds-sf, 1)); padding-left: 1.2em; margin: 0; }
+    @media (max-width: 900px) {
+      .spread { grid-template-columns: 1fr; }
+      .side { border-left: 0; padding-left: 0; border-top: 1px solid var(--rule); padding-top: var(--u); margin-top: calc(2 * var(--u)); }
+      h1 { font-size: calc(56px * var(--ds-sf, 1)); line-height: calc(55px * var(--ds-sf, 1)); }
+      .head h2 { font-size: calc(52px * var(--ds-sf, 1)); line-height: calc(55px * var(--ds-sf, 1)); }
+      .teasers { grid-template-columns: 1fr; }
+      .teasers a { border-left: 0; padding-left: 0; }
+      .body { columns: 1; padding-left: 0; }
+      .title { font-size: calc(24px * var(--ds-sf, 1)); line-height: calc(30px * var(--ds-sf, 1)); }
+    }
+    @media (prefers-reduced-motion: reduce) { .book { scroll-behavior: auto; } }
+    .pull { border: 0 !important; padding: 0 !important; margin: 0 !important; quotes: none; }
+    .side { border-left: 0; padding-left: 0; }
+    .strip .brand { display: inline-flex; align-items: center; }
+    .strip .logo { width: var(--u); height: var(--u); color: var(--ink); }
+  
+    .chart .ai { stroke: var(--red); stroke-width: 1; stroke-dasharray: 2 3; }
+    .chart .ai-l { fill: var(--red); font-family: "Inter Arrows", var(--sans); font-size: 12px; }
+  
+    :root { --paper: light-dark(var(--ds-paper), #0d0d0d); --rule: color-mix(in srgb, var(--ink) 14%, transparent); }
+    .stat { display: block; font-family: "Inter Arrows", var(--comp); font-size: calc(18px * var(--ds-sf, 1)); line-height: calc(20px * var(--ds-sf, 1)); letter-spacing: 0.02em; color: var(--red); margin-top: calc(4px * var(--ds-sf, 1)); }
+    .side .cmp td { font-size: calc(14px * var(--ds-sf, 1)); height: var(--u); }
+  
+    .sheet { max-width: calc(46 * var(--u)); }
+    h1 { font-size: calc(96px * var(--ds-sf, 1)); line-height: calc(90px * var(--ds-sf, 1)); }
+    .head h2 { font-size: calc(72px * var(--ds-sf, 1)); line-height: calc(70px * var(--ds-sf, 1)); }
+    .title { font-size: calc(28px * var(--ds-sf, 1)); line-height: calc(35px * var(--ds-sf, 1)); }
+    .spread { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); column-gap: calc(2 * var(--u)); }
+  
+    .strip { border: 0; justify-content: flex-start; gap: calc(var(--u) / 2) var(--u); font-size: calc(14px * var(--ds-sf, 1)); line-height: var(--u); }
+    .strip .brand { color: var(--muted); }
+    .strip .logo { color: var(--muted); width: calc(16px * var(--ds-sf, 1)); height: calc(16px * var(--ds-sf, 1)); }
+    .strip span:last-child { margin-left: auto; }
+    .head, .teasers { border-top: 1px solid var(--ink); }
+  
+    h1 { max-width: 16ch; }
+  
+    .byline { font-family: "Inter Arrows", var(--comp); text-transform: uppercase; letter-spacing: 0.06em; font-size: calc(15px * var(--ds-sf, 1)) !important; line-height: var(--u) !important; margin: 0 0 var(--u) !important; }
+    .pull cite { display: block; font-family: "Inter Arrows", var(--comp); font-style: normal; text-transform: uppercase; letter-spacing: 0.06em; font-size: calc(14px * var(--ds-sf, 1)); line-height: var(--u); color: var(--muted); margin-top: calc(var(--u) / 2); }
+  
+    .teasers { grid-template-columns: repeat(6, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
+    .teasers a { grid-column: span 2; border-left: 1px solid var(--rule); padding: var(--u) var(--u) calc(1.5 * var(--u)); background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c, transparent) 16%, transparent), transparent 65%); }
+    .teasers a:nth-child(n+4) { grid-column: span 3; }
+    .teasers a:nth-child(3n+1) { border-left: 1px solid var(--rule); padding-left: var(--u); }
+    .teasers a:first-child, .teasers a:nth-child(4) { border-left: 0; }
+    .teasers a:first-child .t-name { font-size: calc(28px * var(--ds-sf, 1)); line-height: calc(35px * var(--ds-sf, 1)); }
+    .teasers a:hover { background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c, transparent) 28%, transparent), transparent 75%); }
+    .teasers a:hover .t-name { color: inherit; }
+    .page.area { background: radial-gradient(120% 60% at 0% 0% in oklab, color-mix(in srgb, var(--c) 13%, transparent), transparent 60%), radial-gradient(80% 50% at 100% 100% in oklab, color-mix(in srgb, var(--c) 7%, transparent), transparent 60%); }
+    .area .kicker, .area .side > .label, .area .stat { color: color-mix(in srgb, var(--c) 70%, var(--ink)); }
+    .front-chart { margin-top: calc(2 * var(--u)); border-top: 1px solid var(--rule); padding-top: calc(var(--u) / 2); }
+    .bars { margin: 0; display: grid; gap: calc(var(--u) / 4); }
+    .bars .label { margin-bottom: calc(var(--u) / 4); }
+    .br { display: grid; grid-template-columns: minmax(0, 7em) 1fr auto; align-items: center; gap: calc(var(--u) / 2); font-size: calc(14px * var(--ds-sf, 1)); line-height: var(--u); }
+    .bl { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .bt { height: 8px; }
+    .bf { --bar: color-mix(in srgb, var(--c, var(--muted)) 75%, transparent); display: block; height: 8px; width: max(2px, var(--w)); background: linear-gradient(in oklab 90deg, transparent, var(--bar) min(100%, calc(3 * var(--u)))); border-radius: 2px; }
+    .br.hl .bf { --bar: var(--red); }
+    .br.hl .bl, .br.hl .bv { color: var(--red); }
+    .bv { font-variant-numeric: tabular-nums; color: var(--muted); }
+    .bars .src, .small-chart .src { font-size: calc(13px * var(--ds-sf, 1)); line-height: calc(18px * var(--ds-sf, 1)); color: var(--muted); margin: calc(var(--u) / 4) 0 0; }
+    .small-chart svg { width: 100%; height: auto; display: block; overflow: visible; }
+    .chart .la { fill: none; stroke: var(--c, var(--muted)); stroke-width: 2; }
+    .chart .da { fill: var(--c, var(--muted)); stroke: var(--paper); stroke-width: 1.5; }
+    @media (max-width: 900px) { .teasers a, .teasers a:nth-child(n+4) { grid-column: 1 / -1; border-left: 0; } }
+  
+    .src-h { font-family: "Inter Arrows", var(--sans); font-weight: 400; font-size: calc(14px * var(--ds-sf, 1)); line-height: var(--u); color: var(--muted); border-top: 1px solid var(--rule); padding-top: calc(var(--u) / 2); margin: 0 0 calc(var(--u) / 2); }
+    .sources-page .sources { font-family: "Inter Arrows", var(--sans); font-size: calc(13px * var(--ds-sf, 1)); line-height: var(--u); color: var(--muted); padding-left: 1.6em; margin: 0; max-width: calc(32 * var(--u)); }
+    .sources-page .sources a { color: var(--muted); text-decoration-color: var(--rule); }
+    .src-note { font-size: calc(13px * var(--ds-sf, 1)); line-height: var(--u); color: var(--muted); margin: var(--u) 0; }
+    .sources-page .next { font-size: calc(14px * var(--ds-sf, 1)); color: var(--muted); }
+  
+    .tabs .tab-small { font-size: 0.78em; }
+    .tabs .tab-right { margin-left: auto; }
+    .tabs .tn { color: var(--red); margin-right: 0.35em; font-variant-numeric: tabular-nums; }
+    .lang { display: inline-flex; gap: calc(var(--u) / 2); padding-left: var(--u); margin-left: calc(var(--u) / 2); border-left: 1px solid var(--rule); }
+    .lang a { color: var(--muted); text-decoration: none; }
+    .lang a[aria-current="page"] { color: var(--red); }
+    .lang a:hover { color: var(--ink); }
+    .text p { text-align: left !important; }
+    .strip .brand + span { margin-left: calc(-1 * var(--u) + calc(6px * var(--ds-sf, 1))); }
+    .nextfab { position: fixed; right: var(--u); bottom: var(--u); z-index: 3; font-family: "Inter Arrows", var(--comp); text-transform: uppercase; letter-spacing: 0.05em; font-size: calc(20px * var(--ds-sf, 1)); line-height: calc(2 * var(--u)); padding: 0 var(--u); background: var(--paper); color: var(--ink); border: 1px solid var(--ink); border-radius: 4px; text-decoration: none; }
+    .nextfab:hover { background: var(--red); border-color: var(--red); color: #fff; }
+    .nextfab { transition: opacity 160ms ease-out, translate 160ms ease-out, visibility 0s; }
+    .nextfab:not(.up) { opacity: 0; translate: 0 var(--u); visibility: hidden; transition: opacity 160ms ease-out, translate 160ms ease-out, visibility 0s 160ms; }
+    @media (prefers-reduced-motion: reduce) { .nextfab, .nextfab:not(.up) { transition: none; } }
+    .side .next { display: none; }
+    .label ds-icon, .stat ds-icon { display: inline-block; vertical-align: -0.15em; width: 1.05em; height: 1.05em; margin-right: 0.35em; --ds-icon-size: 1.05em; color: inherit; }
+    .body .label { color: var(--red); }
+    .area .head { background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c) 18%, transparent), transparent 65%); padding: var(--u) var(--u) 0; margin: 0 calc(-1 * var(--u)); }
+    .area .side { background: linear-gradient(in oklab 170deg, color-mix(in srgb, var(--c) 11%, transparent), transparent 60%); padding: var(--u); }
+    .area:not(#security) .side:has(figure) { background: linear-gradient(in oklab 180deg, color-mix(in srgb, var(--red) 11%, transparent), color-mix(in srgb, var(--c) 14%, transparent)); }
+    .area ds-accordion[open] { background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c) 9%, transparent), transparent 70%); }
+    #start { --c: var(--ds-palette-dark-red-variant); background: radial-gradient(110% 55% at 0% 0% in oklab, color-mix(in srgb, var(--c) 12%, transparent), transparent 60%), radial-gradient(70% 45% at 100% 100% in oklab, color-mix(in srgb, var(--ds-palette-winning) 8%, transparent), transparent 60%); }
+    #start .side { background: linear-gradient(in oklab 170deg, color-mix(in srgb, var(--c) 9%, transparent), transparent 60%); padding: var(--u); }
+    #sources { background: radial-gradient(90% 50% at 0% 0% in oklab, color-mix(in srgb, var(--ds-palette-winning) 8%, transparent), transparent 60%); }
+    .body .mini { column-span: all; break-inside: avoid; margin: calc(var(--u) / 2) 0 var(--u); max-width: calc(24 * var(--u)); padding: calc(var(--u) / 2) var(--u); background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c, var(--red)) 10%, transparent), transparent 75%); border-left: 2px solid color-mix(in srgb, var(--c, var(--red)) 60%, transparent); }
+    .body .mini .br { font-size: calc(14px * var(--ds-sf, 1)); }
+    .body .mini .src { font-size: calc(12px * var(--ds-sf, 1)); }
+    .area .head { border-top: 0 !important; }
+    .area .head .kicker { white-space: nowrap; }
+    :root { --ds-grid-color: light-dark(color-mix(in srgb, #000 5%, transparent), color-mix(in srgb, #fff 5%, transparent)); --green: var(--ds-palette-viridian); }
+    .label:has(ds-icon[type="pill"]), .body .cure .label { color: var(--green) !important; }
+    .tabs { padding-inline: max(var(--u), calc((100% - 42 * var(--u)) / 2)); }
+    .standfirst { font-size: calc(24px * var(--ds-sf, 1)) !important; line-height: calc(30px * var(--ds-sf, 1)) !important; }
+    .side { position: relative; isolation: isolate; }
+    .side::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; --gl: light-dark(color-mix(in srgb, #000 6%, transparent), color-mix(in srgb, #fff 6%, transparent)); background-image: linear-gradient(to right, var(--gl) 1px, transparent 1px), linear-gradient(to bottom, var(--gl) 1px, transparent 1px); background-size: calc(var(--u) / 2) calc(var(--u) / 2); -webkit-mask-image: linear-gradient(in oklab 170deg, rgb(0 0 0 / 0.3), #000 85%); mask-image: linear-gradient(in oklab 170deg, rgb(0 0 0 / 0.3), #000 85%); }
+    .tabs .tab-right { font-family: "Inter Arrows", var(--sans); text-transform: none; letter-spacing: 0; font-size: calc(14px * var(--ds-sf, 1)); }
+    .lang { border-left: 0; padding-left: 0; margin-left: calc(var(--u) / 2); align-items: center; gap: calc(var(--u) / 4); color: var(--muted); font-family: "Inter Arrows", var(--sans); text-transform: none; letter-spacing: 0; font-size: calc(14px * var(--ds-sf, 1)); }
+    .lang ds-icon { width: calc(16px * var(--ds-sf, 1)); height: calc(16px * var(--ds-sf, 1)); }
+    .tabs a[data-for] { font-size: calc((19px - var(--d, 0) * 1.6px) * var(--ds-sf, 1)) !important; padding: 0 calc(var(--u) / 2); line-height: calc(1.5 * var(--u)); border-radius: 4px; }
+    .tabs a[data-for][aria-current="true"] { color: var(--ink); background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c, var(--red)) 18%, transparent), color-mix(in srgb, var(--c, var(--red)) 3%, transparent) 80%); }
+    .tabs .tab-right { font-size: calc((15px - var(--d, 0) * 0.5px) * var(--ds-sf, 1)) !important; }
+    .side { border-radius: 4px; box-shadow: inset 0 1px 0 light-dark(rgb(255 255 255 / 0.6), rgb(255 255 255 / 0.05)), 0 1px 2px light-dark(rgb(0 0 0 / 0.06), rgb(0 0 0 / 0.35)), 0 calc(var(--u) / 2) calc(1.5 * var(--u)) calc(var(--u) / -2) light-dark(rgb(0 0 0 / 0.08), rgb(0 0 0 / 0.45)); }
+    .side::before { border-radius: inherit; }
+    .tabs a[data-for="start"], .tabs a[data-for="sources"] { background: none !important; }
+    .tabs a[data-for="start"] { font-size: calc(14px * var(--ds-sf, 1)) !important; }
+    .tabs a[data-for="sources"], .tabs a[data-for="sources"][aria-current="true"] { background: none !important; color: var(--muted) !important; }
+    .help-tr { display: inline-flex; align-items: center; gap: calc(var(--u) / 4); margin-left: calc(var(--u) / 2); color: var(--muted); text-decoration: none; white-space: nowrap; }
+    .help-tr:hover { color: var(--ink); }
+    .help-tr ds-icon { width: calc(16px * var(--ds-sf, 1)); height: calc(16px * var(--ds-sf, 1)); }
+    .tabs { display: grid !important; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+    .tg { display: flex; align-items: center; gap: 0 calc(var(--u) / 2); }
+    .tg-m { justify-content: center; }
+    .tg-r { justify-content: flex-end; }
+    .tabs .tab-right { margin-left: 0; }
+    .area .head { margin: 0 !important; padding: var(--u) var(--u) 0 !important; }
+    .area .head + .spread { border-top-width: 1px; }
+    .tabs { grid-template-columns: 1fr auto 1fr !important; column-gap: var(--u); }
+    .tabs a[data-for="sources"] { font-size: calc(12px * var(--ds-sf, 1)) !important; }
+    .sources-page .src-h, .sources-page .next, .sources-page .credits { border: 0 !important; }
+    .sources-page .sources { list-style-position: inside; padding-left: 0 !important; }
+    .credits { margin: 0 0 calc(3 * var(--u)); }
+    .cr-title { font-family: "Inter Arrows", var(--serif); font-size: clamp(calc(48px * var(--ds-sf, 1)), 7vw, calc(100px * var(--ds-sf, 1))); line-height: 0.95; color: var(--red); text-align: right; margin: 0 0 calc(2 * var(--u)); text-wrap: balance; }
+    .cr-title .not { color: var(--ink); }
+    .cr-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--u); margin: 0; }
+    .cr-list dt { font-family: "Inter Arrows", var(--comp); text-transform: uppercase; letter-spacing: 0.05em; font-size: calc(14px * var(--ds-sf, 1)); color: var(--red); }
+    .cr-list dd { margin: 0; font-size: calc(15px * var(--ds-sf, 1)); line-height: var(--u); color: var(--ink); }
+    .cr-list a { color: inherit; text-decoration: none; }
+    .cr-logo { display: inline-flex; align-items: center; gap: calc(var(--u) / 4); }
+    .cr-logo .mark { width: var(--u); height: var(--u); }
+    @media (max-width: 700px) { .cr-list { grid-template-columns: 1fr 1fr; } }
+    .cr-title { text-align: left !important; transform: scaleX(-1); }
+    .cr-by p { margin: 0 0 calc(var(--u) / 2); font-family: "Inter Arrows", var(--comp); text-transform: uppercase; letter-spacing: 0.05em; font-size: calc(16px * var(--ds-sf, 1)); color: var(--red); }
+    .cr-by .cr-logo { color: var(--ink); text-decoration: none; gap: calc(var(--u) / 2); font-family: "Inter Arrows", var(--sans); font-size: calc(28px * var(--ds-sf, 1)); line-height: calc(2 * var(--u)); }
+    .cr-by .cr-logo .mark { width: calc(2 * var(--u)); height: calc(2 * var(--u)); }
+    .credits { margin: calc(2 * var(--u)) 0 calc(4 * var(--u)) !important; }
+    .cr-title { font-size: calc(60px * var(--ds-sf, 1)) !important; line-height: calc(3 * var(--u)) !important; max-width: calc(26 * var(--u)); margin: 0 0 calc(2 * var(--u)) !important; color: color-mix(in srgb, var(--red) 85%, transparent) !important; transform-origin: center; }
+    .cr-title .not { color: var(--ink); }
+    .cr-by { display: flex; align-items: center; gap: var(--u); }
+    .cr-by p { margin: 0 !important; color: var(--muted) !important; font-size: calc(14px * var(--ds-sf, 1)) !important; }
+    .cr-by .cr-logo { font-size: calc(20px * var(--ds-sf, 1)) !important; line-height: calc(1.5 * var(--u)) !important; gap: calc(var(--u) / 3) !important; padding-left: var(--u); border-left: 1px solid var(--rule); }
+    .cr-by .cr-logo .mark { width: calc(1.5 * var(--u)) !important; height: calc(1.5 * var(--u)) !important; }
+    .cr-title, .cr-title .not { color: var(--red) !important; }
+    .cr-title { font-size: calc(40px * var(--ds-sf, 1)) !important; line-height: calc(2 * var(--u)) !important; max-width: calc(18 * var(--u)); margin: 0 0 var(--u) !important; transform: scaleX(-1); text-align: left !important; width: fit-content; }
+    .credits { position: relative; isolation: isolate; padding: calc(1.5 * var(--u)) var(--u); border-radius: 4px; background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--red) 12%, transparent), transparent 70%); box-shadow: inset 0 1px 0 light-dark(rgb(255 255 255 / 0.6), rgb(255 255 255 / 0.05)), 0 1px 2px light-dark(rgb(0 0 0 / 0.06), rgb(0 0 0 / 0.35)), 0 calc(var(--u) / 2) calc(1.5 * var(--u)) calc(var(--u) / -2) light-dark(rgb(0 0 0 / 0.08), rgb(0 0 0 / 0.45)); max-width: calc(24 * var(--u)); }
+    .credits::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none; --gl: light-dark(color-mix(in srgb, #000 6%, transparent), color-mix(in srgb, #fff 6%, transparent)); background-image: linear-gradient(to right, var(--gl) 1px, transparent 1px), linear-gradient(to bottom, var(--gl) 1px, transparent 1px); background-size: calc(var(--u) / 2) calc(var(--u) / 2); -webkit-mask-image: linear-gradient(in oklab 170deg, rgb(0 0 0 / 0.3), #000 85%); mask-image: linear-gradient(in oklab 170deg, rgb(0 0 0 / 0.3), #000 85%); }
+    .reasons ds-accordion { --ds-row-fill-hover: color-mix(in srgb, var(--c, var(--red)) 9%, transparent); }
+    .reasons ds-accordion[open] { --ds-row-fill-hover: transparent; }
+    .reasons ds-accordion[open]:hover { background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c, var(--red)) 14%, transparent), color-mix(in srgb, var(--c, var(--red)) 5%, transparent)); }
+    .side, .credits { outline: 1px solid light-dark(rgb(0 0 0 / 0.07), rgb(255 255 255 / 0.07)); outline-offset: -1px; }
+    .credits { background: none !important; box-shadow: none !important; outline: 0 !important; padding: 0 !important; border-radius: 0 !important; max-width: none !important; }
+    .credits::before { content: none !important; }
+    .cr-title { text-align: right !important; transform: scaleX(-1); transform-origin: center; translate: none; width: fit-content; margin-inline: 0 auto !important; max-width: calc(18 * var(--u)); }
+    .cr-by p { font-family: "Inter Arrows", var(--sans) !important; text-transform: none !important; letter-spacing: 0 !important; font-size: calc(15px * var(--ds-sf, 1)) !important; color: var(--ink) !important; }
+    .cr-by .cr-logo { font-family: "Inter Arrows", var(--sans); font-weight: 700; letter-spacing: -0.01em; }
+    .nextfab[hidden] { display: none; }
+    .lang { appearance: none; border: 0; padding: 0; background: none; font: inherit; position: relative; display: inline-grid; place-items: center; width: calc(1.5 * var(--u)); height: calc(1.5 * var(--u)); border-radius: 4px; color: var(--muted); cursor: pointer; }
+    .lang:hover, .lang:focus-within { color: var(--ink); background: color-mix(in srgb, var(--ink) 8%, transparent); }
+    .lang .tr-icon { width: var(--u); height: var(--u); }
+    .lang-menu { position: fixed; inset: calc(2 * var(--u) + var(--u) / 4) var(--u) auto auto; margin: 0; padding: calc(var(--u) / 4) 0; min-width: calc(10 * var(--u)); box-sizing: border-box; background: var(--paper); color: var(--ink); border: 1px solid var(--ink); border-radius: 4px; font-family: "Inter Arrows", var(--comp); font-size: calc(16px * var(--ds-sf, 1)); text-transform: uppercase; letter-spacing: 0.05em; opacity: 0; translate: 0 calc(var(--u) / -4); transition: opacity 120ms ease-out, translate 120ms ease-out, display 120ms allow-discrete, overlay 120ms allow-discrete; }
+    .lang-menu:popover-open { opacity: 1; translate: 0 0; }
+    @starting-style { .lang-menu:popover-open { opacity: 0; translate: 0 calc(var(--u) / -4); } }
+    @media (prefers-reduced-motion: reduce) { .lang-menu { transition: none; } }
+    .lang-menu a { display: flex; align-items: center; gap: calc(var(--u) / 2); padding: 0 var(--u) 0 calc(var(--u) / 2); line-height: calc(1.5 * var(--u)); color: var(--muted); text-decoration: none; white-space: nowrap; outline: 0; }
+    .lang-menu a::before { content: ""; flex: none; width: calc(var(--u) / 4); height: calc(var(--u) / 4); }
+    .lang-menu a[aria-current="page"] { color: var(--ink); }
+    .lang-menu a[aria-current="page"]::before { background: var(--red); }
+    .lang-menu a:hover, .lang-menu a:focus-visible { color: var(--ink); background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--red) 18%, transparent), color-mix(in srgb, var(--red) 3%, transparent) 80%); }
+    .lang-menu hr { margin: calc(var(--u) / 4) 0; border: 0; border-top: 1px solid var(--rule); }
+    .lang-menu .gh { flex: none; width: calc(16px * var(--ds-sf, 1)); height: calc(16px * var(--ds-sf, 1)); }
+    span.src { display: block; }
+    .tg-m a[data-for] { border-radius: 0 !important; background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c, var(--red)) 18%, transparent), transparent 65%) !important; }
+    .tg-m a[data-for][aria-current="true"] { background: linear-gradient(in oklab 160deg, color-mix(in srgb, var(--c, var(--red)) 30%, transparent), color-mix(in srgb, var(--c, var(--red)) 6%, transparent) 80%) !important; }
+    .area .head { flex-direction: row !important; justify-content: flex-start !important; align-items: baseline; gap: var(--u); }
+    .area .head h2 { order: 1; }
+    .area .head .kicker { order: 2; margin: 0; }
+    .area .sheet { padding-top: calc(2 * var(--u)) !important; }
+    .area .head { padding: calc(3 * var(--u)) var(--u) var(--u) !important; }
+    .reasons ds-accordion { --ds-radius: 0px; border-radius: 0; }
+    .reasons ds-accordion::part(summary), .reasons ds-accordion::part(row), .reasons ds-accordion::part(details) { border-radius: 0; }
+    .body .mini { border-radius: 0; }
+    h1 { font-size: clamp(calc(32px * var(--ds-sf, 1)), min(8.8vw, calc((100vw - 4 * var(--u)) / 11.8)), calc(112px * var(--ds-sf, 1))) !important; line-height: 0.94 !important; max-width: none; text-wrap: balance; }
+    .cr-by { display: block !important; }
+    .cr-by p { margin: 0 0 calc(var(--u) / 4) !important; }
+    .cr-by .cr-logo { border-left: 0 !important; padding-left: 0 !important; display: block !important; }
+    .tg-m a[data-for]:not([aria-current="true"]) { background: none !important; }
+    .tabs { align-items: stretch !important; padding-block: 0 !important; }
+    .tg { align-self: stretch; }
+    .tg-m { align-items: stretch !important; }
+    .tg-m a[data-for] { display: flex; align-items: center; height: auto; line-height: normal !important; }
+    .tabs a[data-for="start"], .tg-m a[data-for] { font-family: "Inter Arrows", var(--serif) !important; text-transform: none !important; letter-spacing: 0 !important; }
+    .tabs .tn { color: var(--ink) !important; }
+    .tg-m a[data-for][aria-current="true"] { background: color-mix(in srgb, var(--ink) 10%, transparent) !important; color: var(--ink); }
+    .tabs { display: flex !important; gap: 0 var(--u); }
+    .tg-m { justify-content: flex-start !important; }
+    .tg-r { margin-left: auto; }
+    .tabs a[data-for="start"] { padding-left: 0 !important; }
+    .tg-m a[data-for][aria-current="true"] { --cg: light-dark(rgb(0 0 0 / 0.035), rgb(255 255 255 / 0.035)); background: linear-gradient(to right, var(--cg) 1px, transparent 1px) 0 0 / calc(var(--u) / 5) calc(var(--u) / 5), linear-gradient(to bottom, var(--cg) 1px, transparent 1px) 0 0 / calc(var(--u) / 5) calc(var(--u) / 5), linear-gradient(in oklab 160deg, color-mix(in srgb, var(--ink) 14%, transparent), color-mix(in srgb, var(--ink) 3%, transparent) 85%) !important; }
+    .area .head { padding: calc(5 * var(--u)) var(--u) calc(3 * var(--u)) !important; }
+    .side::before { background-image: linear-gradient(to right, var(--gl) var(--hl, 1px), transparent var(--hl, 1px)), linear-gradient(to bottom, var(--gl) var(--hl, 1px), transparent var(--hl, 1px)), linear-gradient(to left, var(--gl) var(--hl, 1px), transparent var(--hl, 1px)), linear-gradient(to top, var(--gl) var(--hl, 1px), transparent var(--hl, 1px)) !important; background-size: var(--gx, 10px) var(--gy, 10px), var(--gx, 10px) var(--gy, 10px), 100% 100%, 100% 100% !important; background-repeat: repeat, repeat, no-repeat, no-repeat !important; background-position: 0 0 !important; background-origin: border-box !important; background-clip: border-box !important; }
+    .tg-m a[data-for][aria-current="true"] { background: linear-gradient(to right, var(--cg) var(--hl, 1px), transparent var(--hl, 1px)) 0 0 / var(--gx, 4px) var(--gy, 4px) border-box, linear-gradient(to bottom, var(--cg) var(--hl, 1px), transparent var(--hl, 1px)) 0 0 / var(--gx, 4px) var(--gy, 4px) border-box, linear-gradient(in oklab 160deg, color-mix(in srgb, var(--ink) 14%, transparent), color-mix(in srgb, var(--ink) 3%, transparent) 85%) border-box !important; }
+    .tg-m a[data-for][aria-current="true"] { --cg: light-dark(rgb(0 0 0 / 0.012), rgb(255 255 255 / 0.012)); background: linear-gradient(to right, var(--cg) var(--hl, 1px), transparent var(--hl, 1px)) 0 0 / var(--gx, 4px) var(--gy, 4px) border-box, linear-gradient(to bottom, var(--cg) var(--hl, 1px), transparent var(--hl, 1px)) 0 0 / var(--gx, 4px) var(--gy, 4px) border-box, linear-gradient(in oklab 160deg, color-mix(in srgb, var(--ink) 6%, transparent), color-mix(in srgb, var(--ink) 1%, transparent) 85%) border-box !important; }
+    .tabs { flex-wrap: nowrap !important; overflow: hidden !important; }
+    .tabs a, .tabs .tg { white-space: nowrap; flex: none; }
+    .tg-m { flex: 0 1 auto; min-width: 0; }
+    .tabs .tl { display: none; }
+    .tabs[data-fit="0"] .tl-0, .tabs[data-fit="1"] .tl-1, .tabs[data-fit="2"] .tl-2 { display: inline; }
+    .tabs[data-fit="1"] .tn, .tabs[data-fit="2"] .tn { display: none; }
+    .tabs:not([data-fit="0"]) .tg-m a[data-for] { padding: 0 calc(var(--u) / 4); }
+    .tabs[data-fit="3"] .tg { gap: 0 calc(var(--u) / 4); }
+    .tabs[data-fit="3"] { gap: 0 calc(var(--u) / 2); }
+    .tabs[data-fit="3"] .tl, .tabs[data-fit="4"] .tl { display: none !important; }
+    .tabs[data-fit="4"] .tn { display: inline !important; }
+    .tabs[data-fit="4"] { gap: 0 calc(var(--u) / 4); }
+    .tabs[data-fit="4"] .tg { gap: 0; }
+    .tabs[data-fit="4"] a[data-for] { font-size: calc(12px * var(--ds-sf, 1)) !important; padding: 0 calc(var(--u) / 5) !important; }
+    .tabs[data-fit="4"] .tabs a[data-for="start"] { padding-left: 0 !important; }
+    .tabs a[data-for]:not([data-for="sources"]) { color: color-mix(in srgb, var(--ink) calc(100% - var(--d, 0) * 9%), var(--paper)) !important; }
+    .tabs .tn { color: inherit !important; }
+    .tabs { display: grid !important; grid-template-columns: 1fr auto 1fr !important; column-gap: var(--u); }
+    .tg-l { justify-content: flex-start; }
+    .tg-m { justify-content: center !important; }
+    .tg-r { justify-content: flex-end; margin-left: 0; }
+    .cr-title { font-size: calc(56px * var(--ds-sf, 1)) !important; line-height: calc(3 * var(--u)) !important; max-width: calc(24 * var(--u)) !important; }
+    .cr-by .cr-logo { font-size: calc(24px * var(--ds-sf, 1)) !important; line-height: calc(1.5 * var(--u)) !important; }
+    body::after { content: none; }
+    @media print { body::after { display: none; } }
+    .reasons ds-accordion { display: block; width: 100% !important; max-width: none !important; margin-inline: 0 !important; box-sizing: border-box; }
+    .reasons ds-accordion::part(summary) { margin-inline: 0; padding-inline: 0; }
+    .reasons ds-accordion { border-bottom: 0 !important; box-shadow: inset 0 calc(-1px / var(--dpr, 1)) 0 var(--rule); }
+    .reasons ds-accordion::part(row) { min-height: calc(4 * var(--u)) !important; height: auto; align-items: center; }
+    .reasons .point { padding: 0 !important; }
+    .gridprobe { position: absolute; width: var(--u); height: 0; visibility: hidden; pointer-events: none; }
+    .num, .tn, .bv, .stats dt, .cmp td, .kicker, .stat, .t-num { font-variant-numeric: tabular-nums lining-nums; }
+    .bars { gap: 0 !important; }
+    .bars .label { margin: 0 !important; line-height: var(--u) !important; min-height: var(--u); }
+    .br { grid-template-columns: calc(6 * var(--u)) minmax(0, 1fr) calc(3 * var(--u)) !important; column-gap: calc(var(--u) / 2) !important; height: var(--u); line-height: var(--u) !important; }
+    .bv { text-align: right; white-space: nowrap; }
+    .bars .src, .small-chart .src { line-height: var(--u) !important; margin: 0 !important; }
+    .bars + .bars, .side > * + figure { margin-top: var(--u) !important; }
+    .point { grid-template-columns: calc(2 * var(--u)) minmax(0, 1fr) !important; column-gap: var(--u); }
+    .point .num { text-align: right; }
+    .stats { display: grid; row-gap: var(--u); margin: 0; }
+    .stats dt { line-height: calc(3 * var(--u)) !important; }
+    .stats dd { line-height: var(--u) !important; }
+    .side .label, .side .kicker, .cr-by p { line-height: var(--u) !important; margin-block: 0 var(--u) !important; }
+    .sources-page .sources { list-style: none !important; padding: 0 !important; counter-reset: src; }
+    .sources-page .sources li { display: grid; grid-template-columns: calc(1.5 * var(--u)) minmax(0, 1fr); column-gap: calc(var(--u) / 2); counter-increment: src; line-height: var(--u); }
+    .sources-page .sources li::before { content: counter(src) "."; text-align: right; font-variant-numeric: tabular-nums lining-nums; }
+    .cr-title { font-size: calc(3 * var(--u)) !important; line-height: calc(3 * var(--u)) !important; margin: 0 0 var(--u) !important; }
+    .cr-by .cr-logo { line-height: calc(2 * var(--u)) !important; }
+    .standfirst { font-family: "Inter Arrows", "acumin-pro", "Acumin Pro", var(--sans) !important; font-weight: 400 !important; font-stretch: 100%; font-size: calc(26px * var(--ds-sf, 1)) !important; line-height: calc(2 * var(--u)) !important; margin: 0 0 var(--u) !important; letter-spacing: -0.005em; }
+    .standfirst { font-family: "Inter Arrows", "acumin-pro", "Acumin Pro", "Helvetica Neue", var(--sans) !important; font-weight: 300 !important; font-size: calc(28px * var(--ds-sf, 1)) !important; line-height: calc(2 * var(--u)) !important; letter-spacing: 0.015em !important; color: color-mix(in srgb, var(--ink) 88%, var(--paper)); }
+    .byline, .cr-by p, .cr-by .cr-logo, .pull cite { font-family: "Inter Arrows", "acumin-pro", "Acumin Pro", system-ui, -apple-system, "Helvetica Neue", sans-serif !important; font-weight: 800 !important; text-transform: uppercase !important; letter-spacing: 0.04em !important; color: var(--ink) !important; }
+    .byline .me, .cr-by .me { font-weight: 900 !important; color: light-dark(#000, #fff); }
+    .cr-title { max-width: 100% !important; }
+    .byline, .cr-by p, .cr-by .cr-logo, .pull cite { font-family: "Inter Arrows", "acumin-pro", "Acumin Pro", "neue-haas-unica", "Neue Haas Unica", system-ui, -apple-system, "Helvetica Neue", sans-serif !important; font-stretch: 100% !important; font-weight: 700 !important; }
+    .byline .me, .cr-by .me { font-family: inherit !important; font-stretch: 100% !important; font-weight: 900 !important; }
+    .chart.zoom svg { height: calc(13 * var(--u)); width: 100%; max-width: calc(26 * var(--u)); }
+    .chart .axl { stroke: var(--rule); }
+    .chart.zoom figcaption { margin-top: 0 !important; }
+    .area .head { box-sizing: border-box; width: 100%; margin-inline: 0 !important; }
+    .area .head + .spread { margin-top: var(--u) !important; border-top: 1px solid var(--ink); }
+    .standfirst { font-size: calc(22px * var(--ds-sf, 1)) !important; line-height: calc(1.5 * var(--u)) !important; }
+    .byline .me, .cr-by .me { font-family: "Inter Arrows", "Helvetica Neue", Helvetica, Arial, sans-serif !important; font-weight: 700 !important; font-size: 1em; letter-spacing: 0.02em !important; font-stretch: 100% !important; }
+    .byline, .cr-by p { font-weight: 700 !important; }
+    .standfirst { font-family: "Inter Arrows", var(--serif) !important; font-weight: 400 !important; letter-spacing: 0 !important; }
+    .pull { line-height: calc(1.5 * var(--u)) !important; }
+    .pull.still { margin: 0 0 var(--u) !important; }
+    .text p { font-family: "Inter Arrows", var(--serif) !important; font-size: calc(18px * var(--ds-sf, 1)) !important; line-height: calc(1.5 * var(--u)) !important; }
+    .dropcap::first-letter { font-family: "Inter Arrows", var(--serif) !important; }
+    .area .head + .spread { margin-top: 0 !important; }
+    .area .head h2 { font-size: calc(2.5 * var(--u) / 0.705) !important; line-height: calc(5 * var(--u)) !important; text-box: trim-both cap alphabetic; margin: calc(-0.5 * var(--u)) 0 var(--u) !important; }
+    .dropcap::first-letter { all: unset; }
+    .dropcap .dc { font-family: "Inter Arrows", var(--serif); float: left; font-size: calc(84px * var(--ds-sf, 1)); line-height: calc(70px * var(--ds-sf, 1)); padding: calc(4px * var(--ds-sf, 1)) calc(8px * var(--ds-sf, 1)) 0 0; color: var(--red); }
+    .standfirst { font-family: "Inter Arrows", "acumin-pro", "Acumin Pro", "Helvetica Neue", var(--sans) !important; font-weight: 300 !important; font-stretch: 100% !important; letter-spacing: 0.015em !important; font-size: calc(22px * var(--ds-sf, 1)) !important; line-height: calc(1.5 * var(--u)) !important; }
+    .side, .teasers a, .body .mini, .area .head { position: relative; isolation: isolate; }
+    .side::after, .teasers a::before, .body .mini::before, .area .head::before { content: ""; position: absolute; inset: 0; z-index: -2; pointer-events: none; border-radius: inherit; background: url("data:image/png;base64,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") 0 0 / 96px 96px; opacity: 0.035; }
+    .side { box-shadow: 0 1px 2px light-dark(rgb(0 0 0 / 0.04), rgb(0 0 0 / 0.25)), 0 0 0 calc(1px / var(--dpr, 1)) light-dark(rgb(0 0 0 / 0.06), rgb(255 255 255 / 0.06)) !important; }
+    .side > *, .teasers a > *, .body .mini > *, .area .head > * { position: relative; z-index: 1; text-shadow: none; }
+    .side::after, .teasers a::before, .body .mini::before, .area .head::before { mix-blend-mode: normal; will-change: auto; transform: none; filter: none; }
+    .side { box-shadow: 0 0 0 calc(1px / var(--dpr, 1)) light-dark(rgb(0 0 0 / 0.06), rgb(255 255 255 / 0.06)), 0 1px 2px light-dark(rgb(0 0 0 / 0.04), rgb(0 0 0 / 0.25)) !important; }
+    .strip .tags { margin-left: auto; display: inline-flex; gap: 0; align-self: flex-start; }
+    .strip .tags .tag { margin: 0 !important; display: inline-flex; align-items: center; height: var(--u); padding: 0 calc(var(--u) / 2); box-sizing: border-box; border: 1px solid var(--ink); color: var(--ink); font-weight: 700; letter-spacing: 0.08em; }
+    .strip .tags .tag + .tag { border-left: 0; }
+    .strip .tags .tag-1 { background: var(--ink); color: var(--paper); }
+  </style>
+</head>
+<body>
+  <nav class="tabs" aria-label="Sider"><span class="tg tg-l"><a href="#start" data-for="start" class="tab-small">Forside</a></span><span class="tg tg-m"><a href="#security" data-for="security"><span class="tn">1</span><span class="tl tl-0">Sikkerhed</span><span class="tl tl-1">Grunde 1–10</span><span class="tl tl-2">1–10</span></a><a href="#php" data-for="php"><span class="tn">2</span><span class="tl tl-0">PHP</span><span class="tl tl-1">Grunde 11–20</span><span class="tl tl-2">11–20</span></a><a href="#data-model" data-for="data-model"><span class="tn">3</span><span class="tl tl-0">Datamodel</span><span class="tl tl-1">Grunde 21–30</span><span class="tl tl-2">21–30</span></a><a href="#separation-of-concerns" data-for="separation-of-concerns"><span class="tn">4</span><span class="tl tl-0">Adskillelse af ansvar</span><span class="tl tl-1">Grunde 31–40</span><span class="tl tl-2">31–40</span></a><a href="#plugins" data-for="plugins"><span class="tn">5</span><span class="tl tl-0">Plugins</span><span class="tl tl-1">Grunde 41–50</span><span class="tl tl-2">41–50</span></a></span><span class="tg tg-r"><a href="#sources" data-for="sources" class="tab-right">Credits</a><button class="lang" type="button" popovertarget="lang-menu" aria-label="Sprog"><svg class="tr-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<g stroke="currentColor" stroke-width="0.92" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 3.5H8.5"/><path d="M5 2V3.5"/><path d="M3 3.5C3.5 6 5.4 7.9 8 9"/><path d="M7 3.5C6.5 6 4.6 7.9 2 9"/><path d="M8.5 14.5L11.5 7L14.5 14.5"/><path d="M9.6 12H13.4"/></g>
+</svg></button></span></nav>
+  <div class="lang-menu" id="lang-menu" popover><a href="50-reasons-not-to-use-wordpress.html" lang="en">English</a><a href="50-reasons-not-to-use-wordpress.da.html" lang="da" aria-current="page">Dansk</a><a href="50-reasons-not-to-use-wordpress.de.html" lang="de">Deutsch</a><hr><a href="https://github.com/0001-labs/50-reasons" target="_blank" rel="noopener">Hjælp med at oversætte siden<svg class="gh" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg></a></div>
+  <main class="book">
+    <section class="page" id="start" aria-label="Forside">
+      <article class="sheet">
+        <p class="strip"><span class="brand"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.469 6.825c.84 1.537 1.318 3.3 1.318 5.175 0 3.979-2.156 7.456-5.363 9.325l3.295-9.527c.615-1.54.82-2.771.82-3.864 0-.405-.026-.78-.07-1.11m-7.981.105c.647-.03 1.232-.105 1.232-.105.582-.075.514-.93-.067-.899 0 0-1.755.135-2.88.135-1.064 0-2.85-.15-2.85-.15-.585-.03-.661.855-.075.885 0 0 .54.061 1.125.09l1.68 4.605-2.37 7.08L5.354 6.9c.649-.03 1.234-.1 1.234-.1.585-.075.516-.93-.065-.896 0 0-1.746.138-2.874.138-.2 0-.438-.008-.69-.015C4.911 3.15 8.235 1.215 12 1.215c2.809 0 5.365 1.072 7.286 2.833-.046-.003-.091-.009-.141-.009-1.06 0-1.812.923-1.812 1.914 0 .89.513 1.643 1.06 2.531.411.72.89 1.643.89 2.977 0 .915-.354 1.994-.821 3.479l-1.075 3.585-3.9-11.61.001.014zM12 22.784c-1.059 0-2.081-.153-3.048-.437l3.237-9.406 3.315 9.087c.024.053.05.101.078.149-1.12.393-2.325.609-3.582.609M1.211 12c0-1.564.336-3.05.935-4.39L7.29 21.709C3.694 19.96 1.212 16.271 1.211 12M12 0C5.385 0 0 5.385 0 12s5.385 12 12 12 12-5.385 12-12S18.615 0 12 0"/></svg></span><span>8. december 2026</span><span class="tags"><span class="tag tag-1">Debat</span><span class="tag">Guide</span></span></p>
+        <h1>50 grunde til <span class="not">ikke</span> at bruge WordPress</h1>
+        <div class="spread">
+          <div class="main" data-ds-prose>
+            <p class="byline">Af <strong class="me">Joachim Aaløkke Sørensen</strong></p>
+            <p class="standfirst">WordPress og PHP-platforme som Drupal er legacy for virksomheder. På et år er WordPress faldet fra 43,2 % til 38,2 % af alle websites, og Drupal er nede på 0,6 %. Her er hvorfor, kuren mod hvert problem og tallene bag.</p>
+            <div class="text">
+              <p class="dropcap"><span class="dc">J</span>eg hedder Joachim Aaløkke Sørensen. Jeg bygger websites og software til virksomheder, og jeg arbejder stadig med WordPress. Siden her er generel information til alle, der driver en virksomhed med et website. Det er ikke rådgivning om et bestemt site, og du behøver ikke være teknisk for at læse den.</p>
+              <p>Min sag handler om to ting: sikkerhed og hastighed. Et WordPress-site er et let mål og langsomt at indlæse, og hver ændring af det er langsom og risikabel. Begge dele koster en virksomhed penge, og begge dele bliver værre, når sitet vokser.</p>
+              <p>Jeg skriver ikke det her for at tæske løs på WordPress. Det har bragt millioner af mennesker online, og det har tjent mange af mine kunder godt. Men det blev bygget til nettets forrige æra: en blogmotor med plugins. Jeg vil gerne have, at virksomhedsejere ser, hvad der holder dem tilbage, og hvordan vejen frem ser ud.</p>
+              <p>Siderne herefter samler halvtreds problemer i fem områder med ti i hver: sikkerhed, PHP, datamodellen, adskillelse af ansvar og plugins. Hvert område slutter med én kur. Hvert tal linker til sin kilde, og PHP-kapitlet stiller sproget op ved siden af de sprog og frameworks, udviklere vælger i dag. Den sidste side, Fremtidssikret, ser på, hvad AI ændrer herefter.</p>
+            </div>
+            <div class="front-chart">
+              <p class="label">WordPress de seneste 12 måneder</p>
+              <figure class="chart zoom">
+            <svg viewBox="0 0 520 260" preserveAspectRatio="xMinYMin meet" role="img" aria-label="Andel af alle websites, der kører WordPress, månedligt fra december 2025 til december 2026. Den faldt fra 43,2 % til 38,2 %. Aksen starter ved 36 %. Drupal ligger på 0,6 %, under denne skala.">
+              <line x1="44" x2="400" y1="200" y2="200" class="g"/><text x="36" y="204" text-anchor="end" class="ax">36 %</text><line x1="44" x2="400" y1="180" y2="180" class="g"/><line x1="44" x2="400" y1="160" y2="160" class="g"/><text x="36" y="164" text-anchor="end" class="ax">38 %</text><line x1="44" x2="400" y1="140" y2="140" class="g"/><line x1="44" x2="400" y1="120" y2="120" class="g"/><text x="36" y="124" text-anchor="end" class="ax">40 %</text><line x1="44" x2="400" y1="100" y2="100" class="g"/><line x1="44" x2="400" y1="80" y2="80" class="g"/><text x="36" y="84" text-anchor="end" class="ax">42 %</text><line x1="44" x2="400" y1="60" y2="60" class="g"/><line x1="44" x2="400" y1="40" y2="40" class="g"/><text x="36" y="44" text-anchor="end" class="ax">44 %</text><line x1="44" x2="400" y1="20" y2="20" class="g"/><defs><linearGradient id="axis-fade" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="224"><stop offset="0" style="stop-color: var(--rule)"/><stop offset="1" style="stop-color: var(--rule); stop-opacity: 0"/></linearGradient></defs><line x1="44" x2="44" y1="20" y2="200" class="axl"/><line x1="44" x2="44" y1="200" y2="224" style="stroke: url(#axis-fade)"/><text x="44.0" y="240" text-anchor="start" class="ax">dec. 2025</text><text x="130.1" y="240" text-anchor="middle" class="ax">mar. 2026</text><text x="218.2" y="240" text-anchor="middle" class="ax">jun. 2026</text><text x="306.2" y="240" text-anchor="middle" class="ax">sep. 2026</text><text x="400.0" y="240" text-anchor="end" class="ax">dec. 2026</text>
+              <polyline class="l1" points="44.0,56.0 73.7,60.0 103.3,64.0 130.1,66.0 159.8,70.0 188.5,76.0 218.2,82.0 246.9,90.0 276.5,96.0 306.2,106.0 334.9,116.0 364.6,130.0 393.3,156.0 400.0,156.0"/><g class="hit"><circle cx="44.0" cy="56.0" r="12" class="t"/><circle cx="44.0" cy="56.0" r="4" class="d1"/><title>WordPress, 1. dec. 2025: 43,2 % af alle websites</title></g><g class="hit"><circle cx="73.7" cy="60.0" r="12" class="t"/><circle cx="73.7" cy="60.0" r="4" class="d1"/><title>WordPress, 1. jan. 2026: 43,0 % af alle websites</title></g><g class="hit"><circle cx="103.3" cy="64.0" r="12" class="t"/><circle cx="103.3" cy="64.0" r="4" class="d1"/><title>WordPress, 1. feb. 2026: 42,8 % af alle websites</title></g><g class="hit"><circle cx="130.1" cy="66.0" r="12" class="t"/><circle cx="130.1" cy="66.0" r="4" class="d1"/><title>WordPress, 1. mar. 2026: 42,7 % af alle websites</title></g><g class="hit"><circle cx="159.8" cy="70.0" r="12" class="t"/><circle cx="159.8" cy="70.0" r="4" class="d1"/><title>WordPress, 1. apr. 2026: 42,5 % af alle websites</title></g><g class="hit"><circle cx="188.5" cy="76.0" r="12" class="t"/><circle cx="188.5" cy="76.0" r="4" class="d1"/><title>WordPress, 1. maj 2026: 42,2 % af alle websites</title></g><g class="hit"><circle cx="218.2" cy="82.0" r="12" class="t"/><circle cx="218.2" cy="82.0" r="4" class="d1"/><title>WordPress, 1. jun. 2026: 41,9 % af alle websites</title></g><g class="hit"><circle cx="246.9" cy="90.0" r="12" class="t"/><circle cx="246.9" cy="90.0" r="4" class="d1"/><title>WordPress, 1. jul. 2026: 41,5 % af alle websites</title></g><g class="hit"><circle cx="276.5" cy="96.0" r="12" class="t"/><circle cx="276.5" cy="96.0" r="4" class="d1"/><title>WordPress, 1. aug. 2026: 41,2 % af alle websites</title></g><g class="hit"><circle cx="306.2" cy="106.0" r="12" class="t"/><circle cx="306.2" cy="106.0" r="4" class="d1"/><title>WordPress, 1. sep. 2026: 40,7 % af alle websites</title></g><g class="hit"><circle cx="334.9" cy="116.0" r="12" class="t"/><circle cx="334.9" cy="116.0" r="4" class="d1"/><title>WordPress, 1. okt. 2026: 40,2 % af alle websites</title></g><g class="hit"><circle cx="364.6" cy="130.0" r="12" class="t"/><circle cx="364.6" cy="130.0" r="4" class="d1"/><title>WordPress, 1. nov. 2026: 39,5 % af alle websites</title></g><g class="hit"><circle cx="393.3" cy="156.0" r="12" class="t"/><circle cx="393.3" cy="156.0" r="4" class="d1"/><title>WordPress, 1. dec. 2026: 38,2 % af alle websites</title></g><g class="hit"><circle cx="400.0" cy="156.0" r="12" class="t"/><circle cx="400.0" cy="156.0" r="4" class="d1"/><title>WordPress, 8. dec. 2026: 38,2 % af alle websites</title></g>
+              <text x="410" y="161.0" class="lab">WordPress 38,2 %</text>
+            </svg>
+            <figcaption>Andel af alle websites, månedligt, december 2025 til december 2026. Aksen starter ved 36 % for at vise ændringen; den toner ud, hvor den er skåret. Kilde: <a href="https://w3techs.com/technologies/history_overview/content_management/all">W3Techs</a>.<br>Drupal ligger på 0,6 % af alle websites, for lidt til at kunne ses på denne skala.</figcaption>
+          </figure>
+            </div>
+          </div>
+          <aside class="side">
+            <p class="label">Når WordPress stadig er det rigtige valg</p>
+            <blockquote class="pull still">»WordPress er stadig det rigtige valg, når indholdet på et website ændrer sig hurtigere end stacken bag det, og ejeren accepterer, at kurene her er opstartsomkostninger og ikke løbende afgifter. I praksis er det en enkel blog eller et brochuresite, hvor ingen vedligeholder kode.«</blockquote>
+            <dl class="stats">
+              <div><dt>38,2 %</dt><dd>af alle websites kører WordPress, ned fra 43,2 % for et år siden.</dd></div>
+              <div><dt>0,6 %</dt><dd>kører Drupal, ned fra 2,0 % i 2015.</dd></div>
+              <div><dt>18,9 %</dt><dd>af udviklerne bruger PHP, ned fra 26,2 % i 2020.</dd></div>
+            </dl>
+          </aside>
+        </div>
+        <nav class="teasers" aria-label="Indhold">
+          <a href="#security" style="--c: var(--ds-palette-dark-red-variant)"><span class="kicker">Grunde 1–10</span><span class="t-name">Sikkerhed</span><span class="t-text">Ingen serverkode, som nogen kan angribe.</span></a>
+          <a href="#php" style="--c: var(--ds-palette-winning)"><span class="kicker">Grunde 11–20</span><span class="t-name">PHP</span><span class="t-text">Typet kode på en moderne, hurtig stack.</span></a>
+          <a href="#data-model" style="--c: var(--ds-palette-sharp)"><span class="kicker">Grunde 21–30</span><span class="t-name">Datamodel</span><span class="t-text">Rigtige tabeller og typede data, med indhold holdt adskilt fra indstillinger.</span></a>
+          <a href="#separation-of-concerns" style="--c: var(--ds-palette-hysteric)"><span class="kicker">Grunde 31–40</span><span class="t-name">Adskillelse af ansvar</span><span class="t-text">Klare lag: kode i Git med deploys og rollback, indhold i et CMS, data i en database.</span></a>
+          <a href="#plugins" style="--c: var(--ds-palette-lobelia)"><span class="kicker">Grunde 41–50</span><span class="t-name">Plugins</span><span class="t-text">Få, små dele, du selv ejer, på åbne standarder.</span></a>
+        </nav>
+      </article>
+    </section>
+    <section class="page area" id="security" aria-label="Sikkerhed" style="--c: var(--ds-palette-dark-red-variant)">
+      <article class="sheet">
+        <header class="head">
+          <p class="kicker">Grunde 1–10</p>
+          <h2>Sikkerhed</h2>
+        </header>
+        <div class="spread">
+          <div class="main reasons">
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">1</span><span class="title">Alle filer ligger åbent<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>11.334 nye sårbarheder i 2025, 42 % flere</span></span></span>
+            <div slot="details" class="body">
+              <p class="lead">Alle filer ligger på serveren, så ét lækket login eller ét sårbart plugin giver en angriber hele sitet.</p>
+              <p>WordPress kører PHP-filer direkte fra webserveren, og de filer kan som regel skrive til serverens disk. Ét udnyttet plugin kan lægge en bagdør, der overlever opdateringer og stille og roligt sender spam eller malware ud.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Patchstack talte 11.334 nye sårbarheder i WordPress-økosystemet i 2025, 42 % flere end i 2024. De mest udnyttede blev angrebet i stor skala inden for en median på 5 timer. <span class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></span></p>
+              <div class="mini"><figure class="bars">
+              <figcaption class="label">Nye sårbarheder om året</figcaption>
+              <div class="br" title="2024: 7,966"><span class="bl">2024</span><span class="bt"><span class="bf" style="--w:70.3%"></span></span><span class="bv">7,966</span></div>
+              <div class="br hl" title="2025: 11,334"><span class="bl">2025</span><span class="bt"><span class="bf" style="--w:100.0%"></span></span><span class="bv">11,334</span></div>
+              <p class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></p>
+            </figure></div>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Server statiske filer fra et CDN eller en edge-platform uden PHP på den offentlige server, og læg CMS'et bag et login på en anden host.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">2</span><span class="title">Forladte plugins<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>46 % uden rettelse ved offentliggørelse</span></span></span>
+            <div slot="details" class="body">
+              <p class="lead">Plugins bliver forladt af soloudviklere, der brænder ud eller forsvinder, og sikkerhedshullerne bliver stående.</p>
+              <p>Mange populære plugins vedligeholdes af én person som et sideprojekt. Når personen stopper, kører plugin'et videre på tusindvis af sites med kendte, ulappede huller, og ejerne finder det ofte aldrig ud af.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> 46 % af de sårbarheder, der blev fundet i 2025, havde ingen rettelse fra udvikleren, da de blev offentliggjort. <span class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></span></p>
+              <div class="mini"><figure class="bars">
+              <figcaption class="label">Sårbarheder, da de blev offentliggjort, 2025</figcaption>
+              <div class="br" title="Rettet: 54 %"><span class="bl">Rettet</span><span class="bt"><span class="bf" style="--w:54.0%"></span></span><span class="bv">54%</span></div>
+              <div class="br hl" title="Ikke rettet: 46 %"><span class="bl">Ikke rettet</span><span class="bt"><span class="bf" style="--w:46.0%"></span></span><span class="bv">46%</span></div>
+              <p class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></p>
+            </figure></div>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Vælg færre, velfinansierede afhængigheder, skriv de små ting selv, og lad en bot som Dependabot gøre opmærksom på forældede eller sårbare.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">3</span><span class="title">Billigt delt hosting</span></span>
+            <div slot="details" class="body">
+              <p class="lead">De fleste installationer ligger på billigt delt hosting med larmende naboer og ingen reel isolering mellem sites.</p>
+              <p>WordPress' lave adgangsbarriere skubber det over på delte servere, hvor hundredvis af sites deler CPU, hukommelse og nogle gange filrettigheder. En andens trafikspids eller hackede site kan gøre dit langsomt eller åbne en dør ind til det.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Host på en isoleret platform som Cloudflare, Vercel eller en container pr. site, hvor hvert site får sin egen sandkasse.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">4</span><span class="title">Admin er lig med server<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>Mest udnyttede fejl: brudt adgangskontrol</span></span></span>
+            <div slot="details" class="body">
+              <p class="lead">Den, der kommer ind i admin, er én plugin-upload fra hele dit filsystem.</p>
+              <p>Som standard kan en admin-konto uploade og køre vilkårlig PHP via plugin- og temainstallationer og den indbyggede fileditor. Et phishet password er ikke bare en overmalet side, det er kode, der kører på din server.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Brudt adgangskontrol var den mest udnyttede type sårbarhed i WordPress i 2025. <span class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></span></p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Hold kode ude af admin: redaktører redigerer indhold, og kode kommer kun ind via Git og en deploy-pipeline.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">5</span><span class="title">Gammel kryptografi<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>Bcrypt først fra april 2025</span></span></span>
+            <div slot="details" class="body">
+              <p class="lead">WordPress har ingen plan for post-kvante-kryptografi, og dens kryptografi er et kludetæppe af gamle valg.</p>
+              <p>Core flyttede først password-hashing fra den gamle MD5-baserede løsning til bcrypt i 6.8, og opdateringssignaturerne bygger på klassisk Ed25519 uden en plan for post-kvante. Når NSA nu presser på for en hurtigere overgang til post-kvante-standarder, er en platform, der bruger ti år på at udfase svag kryptografi, en risiko.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Bcrypt kom først med WordPress 6.8 den 15. april 2025. <span class="src"><a href="https://wordpress.org/news/2025/04/cecil/">WordPress 6.8-udgivelsen</a></span></p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Brug en platform, hvor TLS og kryptografi kommer fra hostens vedligeholdte biblioteker, så nye standarder som post-kvante-nøgleudveksling kommer af sig selv.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">6</span><span class="title">Mål for brute force<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>55 milliarder password-angreb i 2024</span></span></span>
+            <div slot="details" class="body">
+              <p class="lead">Loginsider er et konstant mål for brute force.</p>
+              <p>/wp-login.php og xmlrpc.php ligger samme sted på hver installation, så bots hamrer løs på dem hele dagen. Du skal bruge ekstra plugins eller firewallregler bare for at dæmpe støjen.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Wordfence blokerede over 55 milliarder password-angreb på WordPress-sites i 2024. <span class="src"><a href="https://www.wordfence.com/blog/2025/04/2024-annual-wordpress-security-report-by-wordfence/">Wordfence 2024 Annual WordPress Security Report</a></span></p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Hav ingen offentlig loginside: log redaktører ind med SSO eller passkeys på en separat admin-host.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">7</span><span class="title">XML-RPC står tændt</span></span>
+            <div slot="details" class="body">
+              <p class="lead">XML-RPC er stadig slået til som standard.</p>
+              <p>Det er et gammelt remote-API, som de fleste sites aldrig bruger, og det lader angribere prøve mange passwords i én request. At slå det fra er endnu en ting, enhver ejer skal vide, at de skal gøre.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Eksponér kun de endpoints, du selv har bygget, og slå alt andet fra som standard.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">8</span><span class="title">Lækkede brugernavne</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Brugernavne lækker som standard.</p>
+              <p>Forfatterarkiver og REST-endpointet for brugere kan afsløre loginnavne for alle. Det giver angribere halvdelen af hvert login gratis.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Vis aldrig kontonavne offentligt, og log ind med e-mail, SSO eller passkeys i stedet for brugernavne.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">9</span><span class="title">Sikkerhed via plugins<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>Halvdelen udnyttet inden for 24 timer</span></span></span>
+            <div slot="details" class="body">
+              <p class="lead">Sikkerheden afhænger af, at man stabler flere plugins.</p>
+              <p>Firewalls, loginbegrænsere og malwarescannere er tredjeparts-add-ons, der hægter sig dybt ind i den platform, de skal beskytte. Hvert sikkerhedsplugin, du tilføjer, giver også mere angrebsflade.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Omkring halvdelen af de alvorlige sårbarheder i WordPress bliver udnyttet inden for 24 timer, hurtigere end de fleste ejere opdaterer. <span class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></span></p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Gør angrebsfladen mindre i stedet for at tilføje forsvarere: ingen serverkode, hvor du ikke har brug for den, og en firewall på host-niveau.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">10</span><span class="title">Alles mål<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>38,2 % af alle websites</span></span></span>
+            <div slot="details" class="body">
+              <p class="lead">Den store markedsandel gør det til standardmålet.</p>
+              <p>Fordi WordPress kører så stor en del af nettet, kan én plugin-sårbarhed scannes for og misbruges i enorm skala. Angribere retter deres automatiske værktøjer mod WordPress først.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> WordPress kører 38,2 % af alle websites, så én plugin-sårbarhed rammer millioner af dem. <span class="src"><a href="https://w3techs.com/technologies/details/cm-wordpress">W3Techs WordPress</a></span></p>
+              <div class="mini"><figure class="bars">
+              <figcaption class="label">Andel af alle websites, dec. 2026</figcaption>
+              <div class="br hl" title="WordPress: 38,2 %"><span class="bl">WordPress</span><span class="bt"><span class="bf" style="--w:100.0%"></span></span><span class="bv">38.2%</span></div>
+              <div class="br" title="Shopify: 5,5 %"><span class="bl">Shopify</span><span class="bt"><span class="bf" style="--w:14.4%"></span></span><span class="bv">5.5%</span></div>
+              <div class="br" title="Next.js: 4,2 %"><span class="bl">Next.js</span><span class="bt"><span class="bf" style="--w:11.0%"></span></span><span class="bv">4.2%</span></div>
+              <div class="br" title="Drupal: 0,6 %"><span class="bl">Drupal</span><span class="bt"><span class="bf" style="--w:1.6%"></span></span><span class="bv">0.6%</span></div>
+              <p class="src"><a href="https://w3techs.com/technologies/history_overview/content_management/all">W3Techs, månedlig CMS-brug</a></p>
+            </figure></div>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Brug en mindre, mindre ensartet stack uden serverkode at scanne efter, så du ryger af listen over masseangreb.</p>
+            </div>
+          </ds-accordion>
+          </div>
+          <aside class="side">
+            <figure class="bars">
+              <figcaption class="label">Nye sårbarheder i WordPress om året</figcaption>
+              <div class="br" title="2024: 7,966"><span class="bl">2024</span><span class="bt"><span class="bf" style="--w:70.3%"></span></span><span class="bv">7,966</span></div>
+              <div class="br hl" title="2025: 11,334"><span class="bl">2025</span><span class="bt"><span class="bf" style="--w:100.0%"></span></span><span class="bv">11,334</span></div>
+              <p class="src">Op 42 % på et år.<br><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></p>
+            </figure>
+            <figure class="bars">
+              <figcaption class="label">Hvor sårbarhederne i 2025 sad</figcaption>
+              <div class="br hl" title="Plugins: 91 %"><span class="bl">Plugins</span><span class="bt"><span class="bf" style="--w:91.0%"></span></span><span class="bv">91%</span></div>
+              <div class="br" title="Temaer: 9 %"><span class="bl">Temaer</span><span class="bt"><span class="bf" style="--w:9.0%"></span></span><span class="bv">9%</span></div>
+              <div class="br" title="Core: 6 i alt"><span class="bl">Core</span><span class="bt"><span class="bf" style="--w:0.1%"></span></span><span class="bv">6 i alt</span></div>
+              <p class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></p>
+            </figure>
+            <p class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kuren</p>
+            <p class="side-cure">Ingen serverkode, som nogen kan angribe.</p>
+            <a class="next" href="#php">Næste: PHP →</a>
+          </aside>
+        </div>
+      </article>
+    </section>
+    <section class="page area" id="php" aria-label="PHP" style="--c: var(--ds-palette-winning)">
+      <article class="sheet">
+        <header class="head">
+          <p class="kicker">Grunde 11–20</p>
+          <h2>PHP</h2>
+        </header>
+        <div class="spread">
+          <div class="main reasons">
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">11</span><span class="title">Skalerer ikke</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Det monolitiske PHP-og-MySQL-design skalerer ikke, så vækst betyder, at man skal helt væk fra det.</p>
+              <p>Hver sidevisning starter hele applikationen og spørger én database, så skalering betyder flere cachelag og større servere. Så snart du har brug for rigtige API'er, baggrundsjobs eller edge-levering, ender du alligevel med at bygge om på en anden stack.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Start på en stack med API'er, køer og edge-levering indbygget, så vækst betyder mere kapacitet, ikke en omskrivning.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">12</span><span class="title">Fremtidens udviklere<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>PHP: 26,2 % → 18,9 % af udviklerne</span></span></span>
+            <div slot="details" class="body">
+              <p class="lead">Stack Overflows årlige udviklerundersøgelse viser, at PHP ikke længere er et sprog, de fleste udviklere vælger.</p>
+              <p>PHP er gledet ned ad undersøgelsens lister over de sprog, udviklere bruger og gerne vil bruge. Det gør rekrutteringsgrundlaget mindre og skubber de bedste værktøjer og biblioteker over i andre økosystemer.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Brugen af PHP faldt fra 26,2 % af udviklerne i 2020 til 18,9 % i 2025. TypeScript ligger på 43,6 %. <span class="src"><a href="https://survey.stackoverflow.co/2020">Stack Overflow Developer Survey 2020</a>, <a href="https://survey.stackoverflow.co/2025/technology/">Stack Overflow Developer Survey 2025</a></span></p>
+              <div class="mini"><figure class="bars">
+              <figcaption class="label">Udviklere, der bruger PHP</figcaption>
+              <div class="br" title="2020: 26.2%"><span class="bl">2020</span><span class="bt"><span class="bf" style="--w:100.0%"></span></span><span class="bv">26.2%</span></div>
+              <div class="br hl" title="2025: 18.9%"><span class="bl">2025</span><span class="bt"><span class="bf" style="--w:72.1%"></span></span><span class="bv">18.9%</span></div>
+              <p class="src"><a href="https://survey.stackoverflow.co/2020">Stack Overflow Developer Survey 2020</a>, <a href="https://survey.stackoverflow.co/2025/technology/">Stack Overflow Developer Survey 2025</a></p>
+            </figure></div>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Byg i et sprog med et voksende økosystem og rekrutteringsgrundlag, fx TypeScript.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">13</span><span class="title">Langsomme sider</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Hver side bygges fra bunden, hver gang nogen beder om den, og langsomme sider koster kunder.</p>
+              <p>En langsom side koster salg og placering i søgemaskinerne. På WordPress betaler du for at skjule langsomheden med caching og større servere, og de sider, der tjener pengene, som kurven og kunder, der er logget ind, tager stadig den langsomme vej.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> PHP er langsomt ved siden af moderne stacks som Go, Rust og Node.js. WordPress bygger hver side forfra ved hver request, så det læner sig op ad page caching for at være hurtigt. Kompilerede services i Go eller Rust eller edge-renderede sites leverer dynamiske sider hurtigere med langt mindre infrastruktur.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Render statisk eller på edge, og kør de dynamiske dele i hurtige runtimes tæt på den besøgende.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">14</span><span class="title">Fejl, som dine kunder finder<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>TypeScript 43,6 % mod PHP 18,9 %</span></span></span>
+            <div slot="details" class="body">
+              <p class="lead">Fejl i koden bliver fundet af dine kunder, ikke af udvikleren.</p>
+              <p>Intet tjekker koden, før den går live, så en fejl viser sig som en ødelagt side eller betaling på dit website. Hver ændring tager længere tid, fordi udvikleren må teste i hånden, hvad et moderne værktøj tjekker på sekunder.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> WordPress' PHP er stort set utypet, uden noget i nærheden af det sikkerhedsnet, TypeScript giver dig. Core og de fleste plugins sender løse arrays og blandede værdier rundt, så fejl dukker op i runtime i produktion i stedet for i din editor. Refactoring er risikabelt, fordi intet fortæller dig, hvad du lige har ødelagt.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> 43,6 % af udviklerne bruger nu TypeScript, mere end dobbelt så mange som de 18,9 %, der bruger PHP. <span class="src"><a href="https://survey.stackoverflow.co/2025/technology/">Stack Overflow Developer Survey 2025</a></span></p>
+              <div class="mini"><figure class="bars">
+              <figcaption class="label">Udviklere, der bruger hvert sprog, 2025</figcaption>
+              <div class="br" title="TypeScript: 43,6 %"><span class="bl">TypeScript</span><span class="bt"><span class="bf" style="--w:100.0%"></span></span><span class="bv">43.6%</span></div>
+              <div class="br hl" title="PHP: 18,9 %"><span class="bl">PHP</span><span class="bt"><span class="bf" style="--w:43.3%"></span></span><span class="bv">18.9%</span></div>
+              <p class="src"><a href="https://survey.stackoverflow.co/2025/technology/">Stack Overflow Developer Survey 2025</a></p>
+            </figure></div>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Skriv i TypeScript med strikse typer, så fejl viser sig i editoren, og refactoring er sikkert.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">15</span><span class="title">Én ændring ødelægger en anden</span></span>
+            <div slot="details" class="body">
+              <p class="lead">En ændring ét sted på sitet kan ødelægge noget et helt andet sted.</p>
+              <p>Delene i et WordPress-site deler de samme løse data, så en lille opgave får bivirkninger, ingen havde planlagt. Du betaler for opgaven og bagefter for at finde ud af, hvad den ødelagde.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> Global state er overalt. $post, $wpdb, $wp_query og andre globale variabler bliver læst og ændret overalt i core og plugins. Det gør koden svær at teste og nem at ødelægge ved et uheld.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Send data ind som argumenter, og hold state lokalt, så hver del kan testes for sig.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">16</span><span class="title">Opdateringer testes på dine kunder</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Hver opdatering testes ved at klikke rundt på dit rigtige website.</p>
+              <p>De fleste temaer og plugins har ingen automatiske tjek. Så en opdatering bliver enten sprunget over, og hullerne står åbne, eller prøvet på det rigtige site, hvor dine kunder finder fejlene først.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> Test er en eftertanke. De fleste temaer og plugins kommer uden automatiske tests, og det er besværligt at sætte WordPress' egen testsuite op. Hver opdatering bliver tjekket ved at klikke rundt i produktion.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Gør tests til en del af projektet fra dag ét, og kør dem ved hvert commit i CI.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">17</span><span class="title">Langsomt at komme i gang</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Før en udvikler kan ændre én linje, går der timer med at sætte en kopi af dit site op.</p>
+              <p>Den tid betaler du for ved hver opgave og hver ny udvikler. Små rettelser bliver dyre, så de venter, og sitet sakker bagud.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> Lokal udvikling er besværlig. Du skal have PHP, MySQL, en webserver og en kopi af produktionsdatabasen, før du kan ændre en linje. Moderne stacks starter med én kommando og laver selv deres testdata.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Vælg en stack, der starter lokalt med én kommando og selv laver sine testdata.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">18</span><span class="title">Plugins, der vælter hinanden</span></span>
+            <div slot="details" class="body">
+              <p class="lead">To plugins kan have hver sin kopi af den samme byggeklods med, og så går sitet ned.</p>
+              <p>Intet holder styr på, hvilke dele dit site er bygget af, og i hvilken version. Resultatet er en hvid skærm efter en opdatering og en regning for at finde ud af, hvilket plugin der gjorde det.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> Håndtering af afhængigheder er ikke indbygget. Core og de fleste plugins bruger ikke Composer, og plugins pakker deres egne kopier af biblioteker med. To plugins, der indlæser forskellige versioner af samme bibliotek, er en klassisk kilde til fatale fejl.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Brug en package manager med en lockfile, så hvert bibliotek findes i præcis én version.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">19</span><span class="title">Bygget på tyve år gammel kode<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>29 % af PHP-sites på PHP uden support</span></span></span>
+            <div slot="details" class="body">
+              <p class="lead">Dit site kører på kode, der er skrevet, som man byggede websites for tyve år siden.</p>
+              <p>WordPress holder gammel kode i live, så intet går i stykker, og dermed bliver gamle svagheder også stående. Færre udviklere vil arbejde i den, så de gode er sværere at finde.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> Bagudkompatibilitet slæber årtiers legacy med sig. WordPress undgår at ødelægge gammel kode, så forældede funktioner og gamle mønstre bliver hængende i årevis. Nye udviklere lærer af en kodebase, der viser, hvordan PHP blev skrevet i 00'erne.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> 29 % af PHP-websites kører stadig PHP 7 eller ældre, alle uden support. Drupal viser, hvor det ender: 27,7 % af Drupal-sites kører stadig Drupal 7, der har været uden support siden 5. januar 2025. <span class="src"><a href="https://w3techs.com/technologies/details/pl-php">W3Techs PHP</a>, <a href="https://w3techs.com/technologies/details/cm-drupal">W3Techs Drupal</a>, <a href="https://www.drupal.org/about/announcements/blog/drupal-7-has-reached-end-of-life-psa-2025-01-06">Drupal 7 end of life</a></span></p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Den 21. oktober 2026 rettede PHP to kritiske fejl, kendt som PHP2Shell, der lader en angriber køre kode på en server uden at logge ind. Fem dage senere var 93,6 % af de omkring to millioner servere, der kunne måles, stadig ikke opdateret. <span class="src"><a href="https://www.php.net/archive/2026.php">PHP</a>, <a href="https://www.ox.security/blog/php2shell-day-5-the-panic-hasnt-turned-into-patching/">Ox Security</a></span></p>
+              <div class="mini"><figure class="bars">
+              <figcaption class="label">PHP-servere uden rettelsen, oktober 2026</figcaption>
+              <div class="br" title="21. okt.: 99,99 %"><span class="bl">21. okt.</span><span class="bt"><span class="bf" style="--w:100.0%"></span></span><span class="bv">99,99 %</span></div>
+              <div class="br" title="22. okt.: 99,28 %"><span class="bl">22. okt.</span><span class="bt"><span class="bf" style="--w:99.3%"></span></span><span class="bv">99,28 %</span></div>
+              <div class="br" title="23. okt.: 97,81 %"><span class="bl">23. okt.</span><span class="bt"><span class="bf" style="--w:97.8%"></span></span><span class="bv">97,81 %</span></div>
+              <div class="br" title="24. okt.: 95,78 %"><span class="bl">24. okt.</span><span class="bt"><span class="bf" style="--w:95.8%"></span></span><span class="bv">95,78 %</span></div>
+              <div class="br" title="25. okt.: 94,80 %"><span class="bl">25. okt.</span><span class="bt"><span class="bf" style="--w:94.8%"></span></span><span class="bv">94,80 %</span></div>
+              <div class="br hl" title="26. okt.: 93,6 %"><span class="bl">26. okt.</span><span class="bt"><span class="bf" style="--w:93.6%"></span></span><span class="bv">93,6 %</span></div>
+              <p class="src"><a href="https://www.ox.security/blog/php2shell-day-5-the-panic-hasnt-turned-into-patching/">Ox Security</a></p>
+            </figure></div>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Vælg en platform, der versionerer sine breaking changes og giver codemods til at komme videre.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">20</span><span class="title">Cache som krykke<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>46 % består Core Web Vitals mod Drupals 63 %</span></span></span>
+            <div slot="details" class="body">
+              <p class="lead">Caching er et hack lagt ovenpå.</p>
+              <p>Hastigheden kommer fra page cache-plugins, object caches og CDN'er, der er lappet rundt om en langsom kerne. Indloggede brugere, kurve og personlige sider falder direkte igennem til den langsomme vej.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Kun 46 % af WordPress-sites bestod Core Web Vitals i november 2025; Drupal bestod med 63 %. <span class="src"><a href="https://www.searchenginejournal.com/wordpress-versus-everyone-the-top-cms-for-core-web-vitals/555746/">HTTP Archive Core Web Vitals-rapport</a></span></p>
+              <div class="mini"><figure class="bars">
+              <figcaption class="label">Sites, der består Core Web Vitals, nov. 2025</figcaption>
+              <div class="br" title="Drupal: 63 %"><span class="bl">Drupal</span><span class="bt"><span class="bf" style="--w:63.3%"></span></span><span class="bv">63%</span></div>
+              <div class="br hl" title="WordPress: 46 %"><span class="bl">WordPress</span><span class="bt"><span class="bf" style="--w:46.3%"></span></span><span class="bv">46%</span></div>
+              <p class="src"><a href="https://www.searchenginejournal.com/wordpress-versus-everyone-the-top-cms-for-core-web-vitals/555746/">HTTP Archive Core Web Vitals-rapport</a></p>
+            </figure></div>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Byg sider på forhånd, eller cache dem på edge, og hold personlige dele som kurve som små kald på klientsiden.</p>
+            </div>
+          </ds-accordion>
+          </div>
+          <aside class="side">
+            <figure class="chart small-chart">
+              <figcaption class="label">Serversprog på websites</figcaption>
+              <svg viewBox="0 0 360 220" role="img" aria-label="PHP faldt fra 80,6 % af websites med et kendt serversprog i 2015 til 67,7 % i december 2026, mens JavaScript steg fra 0,1 % til 9,2 %.">
+                <line x1="34" x2="290" y1="194" y2="194" class="g"/><text x="28" y="198" text-anchor="end" class="ax">0%</text><line x1="34" x2="290" y1="102" y2="102" class="g"/><text x="28" y="106" text-anchor="end" class="ax">50%</text><line x1="34" x2="290" y1="10" y2="10" class="g"/><text x="28" y="14" text-anchor="end" class="ax">100%</text>
+                <text x="34" y="214" text-anchor="middle" class="ax">2015</text><text x="162.75104777870914" y="214" text-anchor="middle" class="ax">2021</text><text x="270.0435875943001" y="214" text-anchor="middle" class="ax">2026</text>
+                <polyline class="l1" points="34.0,45.7 55.5,46.8 76.9,46.8 98.4,46.4 119.8,48.8 141.3,48.8 162.8,48.5 184.2,50.3 205.7,51.0 227.1,52.9 248.6,55.6 270.0,60.8 290.0,69.4"/>
+                <polyline class="la" points="34.0,193.8 55.5,193.6 76.9,193.4 98.4,193.3 119.8,192.7 141.3,192.5 162.8,191.8 184.2,190.7 205.7,189.8 227.1,188.3 248.6,186.6 270.0,184.1 290.0,177.1"/>
+                <g class="hit"><circle cx="34.0" cy="45.7" r="10" class="t"/><circle cx="34.0" cy="45.7" r="3" class="d1"/><title>PHP, 2015: 80,6 %</title></g><g class="hit"><circle cx="55.5" cy="46.8" r="10" class="t"/><circle cx="55.5" cy="46.8" r="3" class="d1"/><title>PHP, 2016: 80 %</title></g><g class="hit"><circle cx="76.9" cy="46.8" r="10" class="t"/><circle cx="76.9" cy="46.8" r="3" class="d1"/><title>PHP, 2017: 80 %</title></g><g class="hit"><circle cx="98.4" cy="46.4" r="10" class="t"/><circle cx="98.4" cy="46.4" r="3" class="d1"/><title>PHP, 2018: 80,2 %</title></g><g class="hit"><circle cx="119.8" cy="48.8" r="10" class="t"/><circle cx="119.8" cy="48.8" r="3" class="d1"/><title>PHP, 2019: 78,9 %</title></g><g class="hit"><circle cx="141.3" cy="48.8" r="10" class="t"/><circle cx="141.3" cy="48.8" r="3" class="d1"/><title>PHP, 2020: 78,9 %</title></g><g class="hit"><circle cx="162.8" cy="48.5" r="10" class="t"/><circle cx="162.8" cy="48.5" r="3" class="d1"/><title>PHP, 2021: 79,1 %</title></g><g class="hit"><circle cx="184.2" cy="50.3" r="10" class="t"/><circle cx="184.2" cy="50.3" r="3" class="d1"/><title>PHP, 2022: 78,1 %</title></g><g class="hit"><circle cx="205.7" cy="51.0" r="10" class="t"/><circle cx="205.7" cy="51.0" r="3" class="d1"/><title>PHP, 2023: 77,7 %</title></g><g class="hit"><circle cx="227.1" cy="52.9" r="10" class="t"/><circle cx="227.1" cy="52.9" r="3" class="d1"/><title>PHP, 2024: 76,7 %</title></g><g class="hit"><circle cx="248.6" cy="55.6" r="10" class="t"/><circle cx="248.6" cy="55.6" r="3" class="d1"/><title>PHP, 2025: 75,2 %</title></g><g class="hit"><circle cx="270.0" cy="60.8" r="10" class="t"/><circle cx="270.0" cy="60.8" r="3" class="d1"/><title>PHP, 2026: 72,4 %</title></g><g class="hit"><circle cx="290.0" cy="69.4" r="10" class="t"/><circle cx="290.0" cy="69.4" r="3" class="d1"/><title>PHP, dec. 2026: 67,7 %</title></g>
+                <g class="hit"><circle cx="34.0" cy="193.8" r="10" class="t"/><circle cx="34.0" cy="193.8" r="3" class="da"/><title>JavaScript, 2015: 0,1 %</title></g><g class="hit"><circle cx="55.5" cy="193.6" r="10" class="t"/><circle cx="55.5" cy="193.6" r="3" class="da"/><title>JavaScript, 2016: 0,2 %</title></g><g class="hit"><circle cx="76.9" cy="193.4" r="10" class="t"/><circle cx="76.9" cy="193.4" r="3" class="da"/><title>JavaScript, 2017: 0,3 %</title></g><g class="hit"><circle cx="98.4" cy="193.3" r="10" class="t"/><circle cx="98.4" cy="193.3" r="3" class="da"/><title>JavaScript, 2018: 0,4 %</title></g><g class="hit"><circle cx="119.8" cy="192.7" r="10" class="t"/><circle cx="119.8" cy="192.7" r="3" class="da"/><title>JavaScript, 2019: 0,7 %</title></g><g class="hit"><circle cx="141.3" cy="192.5" r="10" class="t"/><circle cx="141.3" cy="192.5" r="3" class="da"/><title>JavaScript, 2020: 0,8 %</title></g><g class="hit"><circle cx="162.8" cy="191.8" r="10" class="t"/><circle cx="162.8" cy="191.8" r="3" class="da"/><title>JavaScript, 2021: 1,2 %</title></g><g class="hit"><circle cx="184.2" cy="190.7" r="10" class="t"/><circle cx="184.2" cy="190.7" r="3" class="da"/><title>JavaScript, 2022: 1,8 %</title></g><g class="hit"><circle cx="205.7" cy="189.8" r="10" class="t"/><circle cx="205.7" cy="189.8" r="3" class="da"/><title>JavaScript, 2023: 2,3 %</title></g><g class="hit"><circle cx="227.1" cy="188.3" r="10" class="t"/><circle cx="227.1" cy="188.3" r="3" class="da"/><title>JavaScript, 2024: 3,1 %</title></g><g class="hit"><circle cx="248.6" cy="186.6" r="10" class="t"/><circle cx="248.6" cy="186.6" r="3" class="da"/><title>JavaScript, 2025: 4 %</title></g><g class="hit"><circle cx="270.0" cy="184.1" r="10" class="t"/><circle cx="270.0" cy="184.1" r="3" class="da"/><title>JavaScript, 2026: 5,4 %</title></g><g class="hit"><circle cx="290.0" cy="177.1" r="10" class="t"/><circle cx="290.0" cy="177.1" r="3" class="da"/><title>JavaScript, dec. 2026: 9,2 %</title></g>
+                <text x="298" y="73.43199999999999" class="lab">PHP 67,7 %</text>
+                <text x="298" y="181.072" class="lab">JavaScript 9,2 %</text>
+              </svg>
+              <p class="src">Andel af websites med et kendt serversprog, 2015 til december 2026.<br><a href="https://w3techs.com/technologies/history_overview/programming_language/ms/y">W3Techs serversprog</a></p>
+            </figure>
+            <figure class="bars">
+              <figcaption class="label">Sprog, udviklere bruger, 2025</figcaption>
+              <div class="br" title="JavaScript: 66 %"><span class="bl">JavaScript</span><span class="bt"><span class="bf" style="--w:97.5%"></span></span><span class="bv">66%</span></div>
+              <div class="br" title="Python: 57,9 %"><span class="bl">Python</span><span class="bt"><span class="bf" style="--w:85.5%"></span></span><span class="bv">57.9%</span></div>
+              <div class="br" title="TypeScript: 43,6 %"><span class="bl">TypeScript</span><span class="bt"><span class="bf" style="--w:64.4%"></span></span><span class="bv">43.6%</span></div>
+              <div class="br" title="Java: 29,4 %"><span class="bl">Java</span><span class="bt"><span class="bf" style="--w:43.4%"></span></span><span class="bv">29.4%</span></div>
+              <div class="br" title="C#: 27.8%"><span class="bl">C#</span><span class="bt"><span class="bf" style="--w:41.1%"></span></span><span class="bv">27.8%</span></div>
+              <div class="br hl" title="PHP: 18,9 %"><span class="bl">PHP</span><span class="bt"><span class="bf" style="--w:27.9%"></span></span><span class="bv">18.9%</span></div>
+              <div class="br" title="Go: 16.4%"><span class="bl">Go</span><span class="bt"><span class="bf" style="--w:24.2%"></span></span><span class="bv">16.4%</span></div>
+              <div class="br" title="Rust: 14,8 %"><span class="bl">Rust</span><span class="bt"><span class="bf" style="--w:21.9%"></span></span><span class="bv">14.8%</span></div>
+              <p class="src">PHP lå på 26,2 % i 2020.<br><a href="https://survey.stackoverflow.co/2025/technology/">Stack Overflow Developer Survey 2025</a></p>
+            </figure>
+            <figure class="bars">
+              <figcaption class="label">Sites, der består Core Web Vitals, nov. 2025</figcaption>
+              <div class="br" title="Drupal: 63 %"><span class="bl">Drupal</span><span class="bt"><span class="bf" style="--w:63.3%"></span></span><span class="bv">63%</span></div>
+              <div class="br hl" title="WordPress: 46 %"><span class="bl">WordPress</span><span class="bt"><span class="bf" style="--w:46.3%"></span></span><span class="bv">46%</span></div>
+              <p class="src"><a href="https://www.searchenginejournal.com/wordpress-versus-everyone-the-top-cms-for-core-web-vitals/555746/">HTTP Archive Core Web Vitals-rapport</a></p>
+            </figure>
+            <p class="note">Laravel og Symfony viser, at PHP i sig selv kan være rart at arbejde i. Problemet er platformene bygget på gammel PHP, ikke alle PHP-projekter.</p>
+            <p class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kuren</p>
+            <p class="side-cure">Typet kode på en moderne, hurtig stack.</p>
+            <a class="next" href="#data-model">Næste: Datamodel →</a>
+          </aside>
+        </div>
+      </article>
+    </section>
+    <section class="page area" id="data-model" aria-label="Datamodel" style="--c: var(--ds-palette-sharp)">
+      <article class="sheet">
+        <header class="head">
+          <p class="kicker">Grunde 21–30</p>
+          <h2>Datamodel</h2>
+        </header>
+        <div class="spread">
+          <div class="main reasons">
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">21</span><span class="title">Ikke bygget til apps</span></span>
+            <div slot="details" class="body">
+              <p class="lead">WordPress blev aldrig bygget til komplekse apps med tung forretningslogik.</p>
+              <p>Datamodellen er indlæg plus en løs key-value-metatabel, så egne entiteter, relationer og transaktioner bliver presset ind i former, de ikke passer til. Resultatet er langsomme forespørgsler og logik spredt ud over hooks i stedet for en klar domænemodel.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Modellér forretningen i en rigtig database med ordentlige tabeller, relationer og transaktioner, i et typet applikationslag.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">22</span><span class="title">Generiske tabeller</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Databasen gemmer alt i nogle få generiske tabeller.</p>
+              <p>Indlæg, sider, menuer, produkter og revisioner ryger alle i wp_posts, med detaljerne proppet ind i wp_postmeta som key-value-rækker. Enhver rigtig forespørgsel bliver til en bunke meta-joins, der bliver langsommere, jo større sitet bliver.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Giv hver slags data sin egen tabel med rigtige kolonner og indekser.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">23</span><span class="title">En flytning kan ødelægge sitet</span></span>
+            <div slot="details" class="body">
+              <p class="lead">At flytte dit site til en ny adresse kan stille og roligt ødelægge dets indstillinger.</p>
+              <p>WordPress gemmer indstillinger i et format, der går i stykker, når de ændres med almindelige værktøjer. En flytning til et nyt domæne eller en ny host kræver særlig omhu, og når det går galt, opdager du det senere, lidt ad gangen.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> Serialiseret PHP ligger direkte i databasen. Indstillinger og meta gemmes ofte som serialiserede PHP-strenge, så en almindelig søg-og-erstat på et domæne kan ødelægge dem. At flytte et site til en ny URL kræver særlige værktøjer bare for ikke at ødelægge det.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Gem strukturerede data som JSON eller rigtige kolonner, aldrig som serialiserede sprogobjekter.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">24</span><span class="title">Intet sikkert sted at prøve ændringer</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Dit sites adresse står skrevet tusindvis af gange i dets indhold.</p>
+              <p>Det gør det svært at have en testkopi af sitet, så ændringer bliver prøvet på det rigtige site. Et nyt domæne betyder, at hele databasen skal skrives om, med risiko for døde links og billeder.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> Absolutte URL'er er hardkodet ind i dit indhold. WordPress gemmer fulde URL'er i indlæggenes indhold og i indstillinger, så staging, lokale kopier og domæneskift alle kræver en omskrivning. Et setup med separate miljøer ender med at kæmpe mod CMS'et i stedet for at blive understøttet af det.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Gem relative links, og byg fulde URL'er ud fra én konfigurationsværdi pr. miljø.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">25</span><span class="title">Indstillinger, ingen kan spore</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Ingen kan se, hvem der ændrede en indstilling, eller sætte den tilbage.</p>
+              <p>Hvordan dit site er sat op, ligger i samme database som dine indlæg, uden historik. En ændring, der er testet på en kopi, skal klikkes igennem igen i hånden på det rigtige site, og et forkert klik kan ikke fortrydes.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> Der er ingen reel adskillelse mellem kode, konfiguration og indhold. Plugins skriver indstillinger i samme database som dine indlæg, så du kan ikke versionsstyre, hvordan sitet er sat op. At flytte en ændring fra staging til produktion betyder, at man klikker den igennem igen i hånden eller synkroniserer hele databaser.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Hold kode og konfiguration i Git og indhold i CMS'et, og flyt konfiguration via deploys, ikke klik.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">26</span><span class="title">Svært at koble til noget</span></span>
+            <div slot="details" class="body">
+              <p class="lead">At koble dit site til en app, et bookingsystem eller dit regnskab er sværere, end det burde være.</p>
+              <p>WordPress lærte sent at tale med andre systemer, og sikkerhedsplugins slår det ofte fra. Hver kobling bliver en specialopgave, du betaler for, og den kan gå i stykker ved næste opdatering.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> REST-API'et er klistret på. Det kom år efter kernens datamodel, eksponerer WordPress' særheder direkte og bliver ofte slået fra af sikkerhedsplugins. At bygge en seriøs headless frontend på det betyder, at man kæmper mod både skemaet og plugins.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Design API'et først, og generér typede klienter ud fra dets skema.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">27</span><span class="title">Primitiv mediehåndtering</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Mediehåndteringen er primitiv.</p>
+              <p>Uploads lander i datobaserede mapper på den lokale disk, og alle billedstørrelser bliver genereret på forhånd. At flytte til object storage eller en moderne billedpipeline kræver, igen, flere plugins.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Læg medier i object storage bag et billed-CDN, der skalerer efter behov.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">28</span><span class="title">Multisite-labyrint</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Multisite er en labyrint.</p>
+              <p>Når flere sites kører fra én installation, deles tabeller, plugins og brugere på forvirrende måder. Ét dårligt plugin eller én langsom forespørgsel kan lægge alle sites i netværket ned.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Kør hvert site som sit eget projekt, og del kode via pakker, ikke én database.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">29</span><span class="title">Flersprogede add-ons</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Flersprogede sites kræver tunge add-ons.</p>
+              <p>Oversættelse af indhold er ikke indbygget, så sites er afhængige af store plugins, der duplikerer indlæg eller tilføjer deres egne tabeller. Alle andre plugins skal så understøtte det oversættelseslag, ellers går de stille i stykker.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Vælg en stack med sprog i indholdsmodellen og routingen, så oversættelse er et felt, ikke et plugin.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">30</span><span class="title">Webshop klistret på<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>WooCommerce på 19,6 % af WordPress-sites</span></span></span>
+            <div slot="details" class="body">
+              <p class="lead">E-handel betyder, at man klistrer WooCommerce på.</p>
+              <p>En hel webshopmotor oven på en blogplatform kommer med sine egne udvidelser, licenser og performanceproblemer. Ordrer og produkter lå tidligere i de samme generiske indlægstabeller som din blog.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> WooCommerce kører på 19,6 % af WordPress-sites. <span class="src"><a href="https://w3techs.com/technologies/details/cm-wordpress">W3Techs WordPress</a></span></p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Brug en dedikeret e-handelsplatform eller et API, fx Shopify eller Stripe, koblet til din egen frontend.</p>
+            </div>
+          </ds-accordion>
+          </div>
+          <aside class="side">
+            <figure class="bars">
+              <figcaption class="label">Udvidelser med deres egne data, andel af WordPress-sites</figcaption>
+              <div class="br hl" title="Elementor: 31,3 %"><span class="bl">Elementor</span><span class="bt"><span class="bf" style="--w:100.0%"></span></span><span class="bv">31.3%</span></div>
+              <div class="br hl" title="WooCommerce: 19,6 %"><span class="bl">WooCommerce</span><span class="bt"><span class="bf" style="--w:62.6%"></span></span><span class="bv">19.6%</span></div>
+              <div class="br" title="WPBakery: 7 %"><span class="bl">WPBakery</span><span class="bt"><span class="bf" style="--w:22.4%"></span></span><span class="bv">7%</span></div>
+              <div class="br" title="Beaver Builder: 1 %"><span class="bl">Beaver Builder</span><span class="bt"><span class="bf" style="--w:3.2%"></span></span><span class="bv">1%</span></div>
+              <p class="src">Hver gemmer sider eller ordrer i sit eget format.<br><a href="https://w3techs.com/technologies/details/cm-wordpress">W3Techs WordPress</a></p>
+            </figure>
+            <p class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kuren</p>
+            <p class="side-cure">Rigtige tabeller og typede data, med indhold holdt adskilt fra indstillinger.</p>
+            <a class="next" href="#separation-of-concerns">Næste: Adskillelse af ansvar →</a>
+          </aside>
+        </div>
+      </article>
+    </section>
+    <section class="page area" id="separation-of-concerns" aria-label="Adskillelse af ansvar" style="--c: var(--ds-palette-hysteric)">
+      <article class="sheet">
+        <header class="head">
+          <p class="kicker">Grunde 31–40</p>
+          <h2>Adskillelse af ansvar</h2>
+        </header>
+        <div class="spread">
+          <div class="main reasons">
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">31</span><span class="title">Sammenfiltrede opdateringer<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>27,2 % af sites kører stadig version 6 eller ældre</span></span></span>
+            <div slot="details" class="body">
+              <p class="lead">Core, temaer og plugins er tæt koblet, så hver opdatering bliver et mareridt.</p>
+              <p>Plugins hægter sig ind i kernens indre og i hinanden via globale actions og filters, så der er ingen stabil grænse mellem dem. At opdatere én del betyder, at alt skal testes igen, og derfor står så mange sites frosset på gamle versioner.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> 27,2 % af WordPress-sites kører stadig version 6 eller ældre. <span class="src"><a href="https://w3techs.com/technologies/details/cm-wordpress">W3Techs WordPress</a></span></p>
+              <div class="mini"><figure class="bars">
+              <figcaption class="label">WordPress-versioner i brug</figcaption>
+              <div class="br" title="Version 7: 72,8 %"><span class="bl">Version 7</span><span class="bt"><span class="bf" style="--w:100.0%"></span></span><span class="bv">72.8%</span></div>
+              <div class="br hl" title="Version 6: 21 %"><span class="bl">Version 6</span><span class="bt"><span class="bf" style="--w:28.8%"></span></span><span class="bv">21%</span></div>
+              <div class="br hl" title="Version 5: 4,2 %"><span class="bl">Version 5</span><span class="bt"><span class="bf" style="--w:5.8%"></span></span><span class="bv">4.2%</span></div>
+              <div class="br hl" title="Ældre: 2 %"><span class="bl">Ældre</span><span class="bt"><span class="bf" style="--w:2.7%"></span></span><span class="bv">2%</span></div>
+              <p class="src"><a href="https://w3techs.com/technologies/details/cm-wordpress">W3Techs WordPress</a></p>
+            </figure></div>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Byg på et framework med versionerede pakker og klare modulgrænser, så hver del opdateres for sig, og tests viser, hvad der gik i stykker.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">32</span><span class="title">Plugin-konflikter</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Konflikter mellem plugins og temaer er uforudsigelige og besværlige at debugge.</p>
+              <p>Plugins deler ét globalt namespace, én database og ét sæt hooks, så to plugins kan støde sammen om samme script, forespørgsel eller filter. Standardløsningen er at slå alt fra og tænde plugins igen ét ad gangen, og det er gætteri, ikke debugging.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Brug moduler med eget scope og eksplicitte imports, så to dele ikke stille kan slås om samme hook eller globale variabel.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">33</span><span class="title">Uventede nedbrud</span></span>
+            <div slot="details" class="body">
+              <p class="lead">En core-opdatering kan ødelægge dit site eller dine plugins uden varsel.</p>
+              <p>Automatiske opdateringer kan ændre API'er, editoren eller medfølgende biblioteker under plugins, der ikke er fulgt med. Du opdager det, når en kunde melder om en hvid skærm eller en ødelagt checkout.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Opdatér, når det passer dig, i en branch, med automatiske tests og et preview-deploy, før noget når produktion.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">34</span><span class="title">Intet sikkerhedsnet</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Softwaren har ingen indbyggede backups, rollback eller staging, så én dårlig ændring har intet sikkerhedsnet.</p>
+              <p>Fra start er der ingen versionshistorik for kode eller indstillinger, ingen rollback med ét klik og ingen staging-kopi at teste på. Indhold og konfiguration ligger i én live database, så en dårlig opdatering eller migrering er svær at rulle tilbage.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Hold kode og konfiguration i Git, deploy atomisk med øjeblikkelig rollback, og brug preview-miljøer og automatiske databasebackups.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">35</span><span class="title">Låst til page builderen<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>Elementor på 31,3 % af WordPress-sites</span></span></span>
+            <div slot="details" class="body">
+              <p class="lead">Page builders låser dig fast.</p>
+              <p>Elementor, Divi og lignende builders gemmer layouts som deres egne shortcodes eller JSON. Skift builder eller slå en fra, og dine sider bliver til et rod af ødelagt markup.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Elementor kører på 31,3 % af WordPress-sites og WPBakery på 7,0 %. <span class="src"><a href="https://w3techs.com/technologies/details/cm-wordpress">W3Techs WordPress</a></span></p>
+              <div class="mini"><figure class="bars">
+              <figcaption class="label">Page builders på WordPress-sites</figcaption>
+              <div class="br hl" title="Elementor: 31,3 %"><span class="bl">Elementor</span><span class="bt"><span class="bf" style="--w:100.0%"></span></span><span class="bv">31.3%</span></div>
+              <div class="br hl" title="WPBakery: 7 %"><span class="bl">WPBakery</span><span class="bt"><span class="bf" style="--w:22.4%"></span></span><span class="bv">7%</span></div>
+              <p class="src"><a href="https://w3techs.com/technologies/details/cm-wordpress">W3Techs WordPress</a></p>
+            </figure></div>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Gem indhold som strukturerede data eller Markdown, uafhængigt af en visuel builder, så designet kan ændres uden at røre det.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">36</span><span class="title">En delt editor</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Gutenberg delte økosystemet i to.</p>
+              <p>Blokeditoren og Classic Editor-plugin'et har levet side om side i årevis, så temaer, plugins og vejledninger går ud fra hver sin verden. Teams ender med at vedligeholde begge eller vælge én og håbe, den holder.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Vælg én indholdsmodel og én editor, og render indholdet med dine egne komponenter.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">37</span><span class="title">Fejl tager timer at finde</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Når noget går galt, kan det tage timer at finde årsagen.</p>
+              <p>Ethvert plugin kan ændre, hvad enhver anden del af sitet gør, hvor som helst fra. Så en udvikler må læse kode fra snesevis af forfattere for at finde én fejl, og du betaler for eftersøgningen før rettelsen.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> Hook-systemet gør kontrolflowet usynligt. Ethvert plugin kan ændre ethvert output via add_filter og add_action med en hvilken som helst prioritet, hvor som helst fra. At finde ud af, hvorfor en værdi ændrede sig, betyder, at man skal spore callbacks på tværs af snesevis af filer, man ikke selv har skrevet.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Gør dataflowet eksplicit: funktioner kalder funktioner, så du kan følge en værdi med din editors &quot;go to definition&quot;.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">38</span><span class="title">Ændringer går direkte på det rigtige site</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Ændringer laves direkte på dit rigtige website, uden vej tilbage.</p>
+              <p>Der findes ingen fast, sikker måde at udgive en ændring på et WordPress-site. En fejl er live med det samme, foran kunderne, og at fortryde betyder at gendanne en backup, hvis der er en.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> Der er ingen standardmåde at deploye på. Mange sites bliver stadig opdateret via FTP eller med plugin-installeren i admin, direkte på live-serveren. Atomiske deploys, previews og øjeblikkelig rollback er ikke en del af platformen.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Deploy fra Git med en pipeline: hvert push får et preview, produktion opdateres atomisk og rulles tilbage i ét trin.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">39</span><span class="title">To systemer, to regninger</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Den gængse løsning, en moderne forside oven på WordPress, giver dig to systemer at betale for.</p>
+              <p>Du skal stadig hoste, opdatere og sikre WordPress, og nu også et system mere. Udgifterne og risiciene lægges sammen i stedet for at forsvinde.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> Headless WordPress giver dig to systemer at drive. Du skal stadig hoste, patche og sikre PHP-backenden plus en separat frontend. Du får kompleksiteten fra en moderne stack uden at slippe for WordPress' problemer.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Går du headless, så brug et hostet CMS, så der kun er ét system at drive: din frontend.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">40</span><span class="title">Planlagte opgaver, der ikke kører</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Planlagte opgaver kører kun, når nogen besøger dit site.</p>
+              <p>Et nyhedsbrev, en backup eller en lageropdatering kan køre for sent eller slet ikke på en stille dag. Du opdager det, når en kunde spørger, hvor mailen bliver af.</p>
+              <p class="tech"><span class="label">Tekniske detaljer</span> wp-cron er ikke rigtig cron. Planlagte opgaver kører kun, når nogen besøger sitet, så sites med lidt trafik misser jobs, og travle sites kører dem tilfældigt. Pålidelig planlægning betyder, at du skal slå det fra og selv sætte en rigtig system-cron op.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Brug platformens rigtige scheduler, fx cron triggers eller en jobkø, der kører til tiden uden besøgende.</p>
+            </div>
+          </ds-accordion>
+          </div>
+          <aside class="side">
+            <figure class="bars">
+              <figcaption class="label">WordPress-versioner i brug</figcaption>
+              <div class="br" title="Version 7: 72,8 %"><span class="bl">Version 7</span><span class="bt"><span class="bf" style="--w:100.0%"></span></span><span class="bv">72.8%</span></div>
+              <div class="br hl" title="Version 6: 21 %"><span class="bl">Version 6</span><span class="bt"><span class="bf" style="--w:28.8%"></span></span><span class="bv">21%</span></div>
+              <div class="br hl" title="Version 5: 4,2 %"><span class="bl">Version 5</span><span class="bt"><span class="bf" style="--w:5.8%"></span></span><span class="bv">4.2%</span></div>
+              <div class="br hl" title="Version 4: 1,8 %"><span class="bl">Version 4</span><span class="bt"><span class="bf" style="--w:2.5%"></span></span><span class="bv">1.8%</span></div>
+              <div class="br hl" title="Version 3: 0,2 %"><span class="bl">Version 3</span><span class="bt"><span class="bf" style="--w:0.3%"></span></span><span class="bv">0.2%</span></div>
+              <p class="src">27,2 % kører en ældre hovedversion.<br><a href="https://w3techs.com/technologies/details/cm-wordpress">W3Techs WordPress</a></p>
+            </figure>
+            <figure class="bars">
+              <figcaption class="label">Drupal-versioner i brug</figcaption>
+              <div class="br" title="Drupal 11: 29,8 %"><span class="bl">Drupal 11</span><span class="bt"><span class="bf" style="--w:100.0%"></span></span><span class="bv">29.8%</span></div>
+              <div class="br hl" title="Drupal 7: 27,7 %"><span class="bl">Drupal 7</span><span class="bt"><span class="bf" style="--w:93.0%"></span></span><span class="bv">27.7%</span></div>
+              <div class="br" title="Drupal 10: 24,3 %"><span class="bl">Drupal 10</span><span class="bt"><span class="bf" style="--w:81.5%"></span></span><span class="bv">24.3%</span></div>
+              <div class="br hl" title="Drupal 9: 8,8 %"><span class="bl">Drupal 9</span><span class="bt"><span class="bf" style="--w:29.5%"></span></span><span class="bv">8.8%</span></div>
+              <div class="br hl" title="Drupal 8: 7,5 %"><span class="bl">Drupal 8</span><span class="bt"><span class="bf" style="--w:25.2%"></span></span><span class="bv">7.5%</span></div>
+              <p class="src">Drupal 7, 8 og 9 får ikke længere sikkerhedsrettelser fra Drupal.org.<br><a href="https://w3techs.com/technologies/details/cm-drupal">W3Techs Drupal</a></p>
+            </figure>
+            <p class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kuren</p>
+            <p class="side-cure">Klare lag: kode i Git med deploys og rollback, indhold i et CMS, data i en database.</p>
+            <a class="next" href="#plugins">Næste: Plugins →</a>
+          </aside>
+        </div>
+      </article>
+    </section>
+    <section class="page area" id="plugins" aria-label="Plugins" style="--c: var(--ds-palette-lobelia)">
+      <article class="sheet">
+        <header class="head">
+          <p class="kicker">Grunde 41–50</p>
+          <h2>Plugins</h2>
+        </header>
+        <div class="spread">
+          <div class="main reasons">
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">41</span><span class="title">Ukendte forfattere</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Du kan hverken auditere eller kontrollere, hvem der har skrevet den PHP, der kører dit site.</p>
+              <p>Et typisk site kører kode fra snesevis af forfattere uden reviewproces, signerede udgivelser eller lockfile. Ejerskabet af et plugin kan også sælges, og en ny ejer kan sende en opdatering ud, der kører med fuld adgang til dit site.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Lås hver afhængighed til en præcis version i en lockfile, review opdateringer som pull requests, og foretræk pakker med signerede udgivelser.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">42</span><span class="title">Oppustede temaer<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>46 % består Core Web Vitals</span></span></span>
+            <div slot="details" class="body">
+              <p class="lead">Temaer er oppustede og indlæser langt mere kode og flere filer, end nogen side har brug for.</p>
+              <p>Multipurpose-temaer og page builders sender slidere, ikonfonte, animationsbiblioteker og ekstra CSS ud på hver side, uanset om de bruges. Det trækker indlæsningstider og Core Web Vitals ned, især på mobil.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Kun 46 % af WordPress-sites bestod Core Web Vitals i november 2025, den laveste andel blandt de store platforme. Drupal bestod med 63 %. <span class="src"><a href="https://www.searchenginejournal.com/wordpress-versus-everyone-the-top-cms-for-core-web-vitals/555746/">HTTP Archive Core Web Vitals-rapport</a></span></p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Send kun den kode ud, hver side har brug for: et slankt komponentbibliotek, code splitting og et performancebudget, der tjekkes i CI.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">43</span><span class="title">Popularitet, ikke kvalitet<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>91 % af nye fejl er i plugins</span></span></span>
+            <div slot="details" class="body">
+              <p class="lead">Plugin-biblioteket er en popularitetskonkurrence, ikke et kvalitetskrav.</p>
+              <p>Antal installationer og stjerner siger intet om kodekvalitet, sikkerhedspraksis eller vedligeholdelse. Populære plugins har sendt kritiske sårbarheder ud til millioner af sites.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> 91 % af de nye sårbarheder i WordPress i 2025 var i plugins og 9 % i temaer. Core havde 6, alle med lav prioritet. <span class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></span></p>
+              <div class="mini"><figure class="bars">
+              <figcaption class="label">Hvor de nye sårbarheder i 2025 sad</figcaption>
+              <div class="br hl" title="Plugins: 91 %"><span class="bl">Plugins</span><span class="bt"><span class="bf" style="--w:91.0%"></span></span><span class="bv">91%</span></div>
+              <div class="br" title="Temaer: 9 %"><span class="bl">Temaer</span><span class="bt"><span class="bf" style="--w:9.0%"></span></span><span class="bv">9%</span></div>
+              <div class="br" title="Core: 6 i alt"><span class="bl">Core</span><span class="bt"><span class="bf" style="--w:0.1%"></span></span><span class="bv">6 i alt</span></div>
+              <p class="src"><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack</a></p>
+            </figure></div>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Bedøm en afhængighed på dens kode, vedligeholdelse og sikkerhedshistorik, ikke antallet af installationer, og hold listen kort.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">44</span><span class="title">Licenser hober sig op</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Premium-plugins låser vigtige funktioner bag årlige licenser.</p>
+              <p>SEO, formularer, backups, caching og page builders er ofte freemium, så et helt almindeligt virksomhedssite stille og roligt bliver til fem-seks abonnementer. Lader du ét udløbe, mister du opdateringer, og det er også sådan, du mister sikkerhedsrettelser.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Brug platformens indbyggede funktioner eller små open source-pakker, og betal for de få hostede services, du faktisk har brug for.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">45</span><span class="title">Rodet admin</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Admin er langsom og rodet.</p>
+              <p>Hvert plugin tilføjer sine egne menuer, notifikationer og salgsbannere til kontrolpanelet. Redaktører bruger dagen på at lukke beskeder i stedet for at publicere.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Giv redaktører en lille admin bygget til deres opgaver, uden mersalg fra tredjeparter.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">46</span><span class="title">Ujævn tilgængelighed</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Tilgængelighed afhænger af dit tema og dine plugins.</p>
+              <p>Core arbejder med tilgængelighed, men det meste af det, besøgende ser, kommer fra tredjeparts temaer og builders uden en fælles standard. Ét sjusket plugin kan gøre et helt site ubrugeligt med en skærmlæser.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Byg på et tilgængeligt komponentbibliotek, og tjek tilgængelighed automatisk i CI.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">47</span><span class="title">Ledelsesdrama<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>ACF overtaget 12. okt. 2024</span></span></span>
+            <div slot="details" class="body">
+              <p class="lead">Dramaet om ledelsen smitter af på dit site.</p>
+              <p>Striden i 2024 mellem WordPress' medstifter Matt Mullenweg og WP Engine førte til, at WP Engine blev blokeret fra WordPress.org, og at ACF-plugin'et blev overtaget og omdøbt. Når én person kan ændre plugin-biblioteket, er dine afhængigheder prisgivet.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Den 12. oktober 2024 erstattede WordPress.org ACF i sit bibliotek med sin egen fork, Secure Custom Fields, som blev sendt ud til sites som en opdatering. <span class="src"><a href="https://techcrunch.com/2024/10/12/in-latest-move-against-wp-engine-wordpress-takes-control-of-acf-plugin">TechCrunch</a></span></p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Byg på åbne standarder og pakker, du kan forke, hostet et sted, hvor ingen enkeltperson styrer adgangen.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">48</span><span class="title">Ét firma bestemmer</span></span>
+            <div slot="details" class="body">
+              <p class="lead">WordPress.org og Automattic er svære at skelne fra hinanden.</p>
+              <p>Open source-projektet, dets primære bibliotek og et kommercielt firma deler ledelse og branding. Beslutninger, der påvirker alle sites, kan formes af ét firmas forretningsinteresser.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Foretræk værktøjer med neutral ledelse eller en klar kommerciel aftale.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">49</span><span class="title">Magnet for billige bureauer</span></span>
+            <div slot="details" class="body">
+              <p class="lead">Det tiltrækker bureauer af lav kvalitet.</p>
+              <p>WordPress er så nemt at komme i gang med, at mange sites bliver bygget af et tema plus en halv snes plugins og derefter overladt til sig selv. Kunder arver sites uden vedligeholdelse, som er dyre at rette og risikable at opdatere.</p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Vælg folk, der leverer kode i Git med tests og en deploy-pipeline, så den, der kommer bagefter, trygt kan tage over.</p>
+            </div>
+          </ds-accordion>
+          <ds-accordion icon="plus">
+            <span slot="summary" class="point"><span class="num">50</span><span class="title">Der findes bedre alternativer<span class="stat"><ds-icon type="stats" aria-hidden="true"></ds-icon>Shopify 0,3 % → 5,5 %; Next.js 4,2 %</span></span></span>
+            <div slot="details" class="body">
+              <p class="lead">Moderne alternativer gør arbejdet bedre.</p>
+              <p>Statiske sitegeneratorer, headless CMS'er og frameworks, der kører på edge, giver hurtigere sider, typet kode, Git-baserede arbejdsgange og en langt mindre angrebsflade. For de fleste nye projekter opvejer WordPress' bekvemmelighed ikke længere, hvad det koster.</p>
+              <p class="data"><span class="label"><ds-icon type="stats" aria-hidden="true"></ds-icon>Data</span> Shopify er vokset fra 0,3 % af alle websites i 2015 til 5,5 % i dag, og Next.js kører nu 4,2 % af alle websites. <span class="src"><a href="https://w3techs.com/technologies/history_overview/content_management/all/y">W3Techs</a>, <a href="https://w3techs.com/technologies/details/js-nextjs">W3Techs Next.js</a></span></p>
+              <p class="cure"><span class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kur</span> Til et nyt projekt: start med et statisk eller edge-renderet site, et headless CMS og typet kode i Git.</p>
+            </div>
+          </ds-accordion>
+          </div>
+          <aside class="side">
+            <figure class="bars">
+              <figcaption class="label">Udviklere, der vil blive ved med at bruge det, 2025</figcaption>
+              <div class="br" title="Svelte: 62,4 %"><span class="bl">Svelte</span><span class="bt"><span class="bf" style="--w:100.0%"></span></span><span class="bv">62.4%</span></div>
+              <div class="br" title="Astro: 62,2 %"><span class="bl">Astro</span><span class="bt"><span class="bf" style="--w:99.7%"></span></span><span class="bv">62.2%</span></div>
+              <div class="br" title="FastAPI: 55,5 %"><span class="bl">FastAPI</span><span class="bt"><span class="bf" style="--w:88.9%"></span></span><span class="bv">55.5%</span></div>
+              <div class="br" title="Node.js: 52,2 %"><span class="bl">Node.js</span><span class="bt"><span class="bf" style="--w:83.7%"></span></span><span class="bv">52.2%</span></div>
+              <div class="br" title="React: 52,1 %"><span class="bl">React</span><span class="bt"><span class="bf" style="--w:83.5%"></span></span><span class="bv">52.1%</span></div>
+              <div class="br" title="Ruby on Rails: 52 %"><span class="bl">Ruby on Rails</span><span class="bt"><span class="bf" style="--w:83.3%"></span></span><span class="bv">52%</span></div>
+              <div class="br" title="Symfony: 50 %"><span class="bl">Symfony</span><span class="bt"><span class="bf" style="--w:80.1%"></span></span><span class="bv">50%</span></div>
+              <div class="br" title="Laravel: 47,8 %"><span class="bl">Laravel</span><span class="bt"><span class="bf" style="--w:76.6%"></span></span><span class="bv">47.8%</span></div>
+              <div class="br" title="Django: 46,4 %"><span class="bl">Django</span><span class="bt"><span class="bf" style="--w:74.4%"></span></span><span class="bv">46.4%</span></div>
+              <div class="br" title="Next.js: 45,5 %"><span class="bl">Next.js</span><span class="bt"><span class="bf" style="--w:72.9%"></span></span><span class="bv">45.5%</span></div>
+              <div class="br hl" title="Drupal: 33,7 %"><span class="bl">Drupal</span><span class="bt"><span class="bf" style="--w:54.0%"></span></span><span class="bv">33.7%</span></div>
+              <div class="br hl" title="WordPress: 30,4 %"><span class="bl">WordPress</span><span class="bt"><span class="bf" style="--w:48.7%"></span></span><span class="bv">30.4%</span></div>
+              <p class="src">Andel af dem, der har brugt hvert framework, og som vil fortsætte ("admired").<br><a href="https://survey.stackoverflow.co/2025/technology/">Stack Overflow Developer Survey 2025</a></p>
+            </figure>
+            <figure class="bars">
+              <figcaption class="label">Andel af alle websites, dec. 2026</figcaption>
+              <div class="br hl" title="WordPress: 38,2 %"><span class="bl">WordPress</span><span class="bt"><span class="bf" style="--w:100.0%"></span></span><span class="bv">38.2%</span></div>
+              <div class="br" title="Shopify: 5,5 %"><span class="bl">Shopify</span><span class="bt"><span class="bf" style="--w:14.4%"></span></span><span class="bv">5.5%</span></div>
+              <div class="br" title="Next.js: 4,2 %"><span class="bl">Next.js</span><span class="bt"><span class="bf" style="--w:11.0%"></span></span><span class="bv">4.2%</span></div>
+              <div class="br" title="Wix: 4,1 %"><span class="bl">Wix</span><span class="bt"><span class="bf" style="--w:10.7%"></span></span><span class="bv">4.1%</span></div>
+              <div class="br hl" title="Drupal: 0,6 %"><span class="bl">Drupal</span><span class="bt"><span class="bf" style="--w:1.6%"></span></span><span class="bv">0.6%</span></div>
+              <p class="src"><a href="https://w3techs.com/technologies/history_overview/content_management/all">W3Techs, månedlig CMS-brug</a>, <a href="https://w3techs.com/technologies/details/js-nextjs">W3Techs Next.js</a></p>
+            </figure>
+            <p class="label"><ds-icon type="pill" aria-hidden="true"></ds-icon>Kuren</p>
+            <p class="side-cure">Få, små dele, du selv ejer, på åbne standarder.</p>
+            <a class="next" href="#future-proof">Næste: Fremtidssikret →</a>
+          </aside>
+        </div>
+      </article>
+    </section>
+    <section class="page area" id="future-proof" aria-label="Fremtidssikret" style="--c: var(--ds-palette-viridian)">
+      <article class="sheet">
+        <header class="head">
+          <p class="kicker">Det, der kommer</p>
+          <h2>Fremtidssikret</h2>
+        </header>
+        <div class="spread">
+          <div class="main" data-ds-prose>
+            <div class="text">
+              <p>Teknologien står over for en stor forandring. AI kan nu skrive og køre software, der rummer virksomhedens egen logik: priser, bookinger, lager, regler og mennesker. Det, der før krævede et team og et stort budget, bliver noget, en lille virksomhed kan få. Det vil skabe nye slags virksomheder og bringe mennesker og hele brancher online, som aldrig har passet ind i et website før.</p>
+              <p>Den software skal stå på noget solidt: intet at angribe, typet kode, rigtige tabeller, klare lag og få dele, du selv ejer. Det er de fem kure i denne guide. En AI, der arbejder på et WordPress-site, løber ind i de samme halvtreds problemer som en udvikler.</p>
+              <p>Et site, der er sikkert og hurtigt i dag, er også det, der er klar til det. Det er det, fremtidssikret betyder her: løs sikkerhed og hastighed nu, så kan de næste fem år bygges ovenpå.</p>
+            </div>
+          </div>
+          <aside class="side">
+            <p class="label">De næste fem år</p>
+            <p class="side-cure">Løs sikkerhed og hastighed nu. Resten bygger ovenpå.</p>
+            <a class="next" href="#sources">Kilder →</a>
+          </aside>
+        </div>
+      </article>
+    </section>
+    <section class="page" id="sources" aria-label="Credits">
+      <article class="sheet sources-page">
+        <header class="credits">
+          <p class="cr-title" aria-hidden="true">50 grunde til <span class="not">ikke</span> at bruge WordPress</p>
+          <div class="cr-by"><p><strong class="me">Joachim Aaløkke Sørensen</strong></p><a class="cr-logo" href="https://0001.dev">
+<span>0001</span></a></div>
+        </header>
+        <h2 class="src-h">Kilder</h2>
+        <ol class="sources">
+          <li><a href="https://w3techs.com/technologies/history_overview/content_management/all/y">W3Techs, 8. dec. 2026</a></li>
+          <li><a href="https://w3techs.com/technologies/details/cm-wordpress">W3Techs WordPress</a></li>
+          <li><a href="https://w3techs.com/technologies/details/cm-drupal">W3Techs Drupal</a></li>
+          <li><a href="https://w3techs.com/technologies/details/pl-php">W3Techs PHP</a></li>
+          <li><a href="https://w3techs.com/technologies/details/js-nextjs">W3Techs Next.js</a></li>
+          <li><a href="https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/">Patchstack, State of WordPress Security in 2026</a></li>
+          <li><a href="https://survey.stackoverflow.co/2025/technology/">Stack Overflow Developer Survey 2025</a></li>
+          <li><a href="https://survey.stackoverflow.co/2020">Stack Overflow Developer Survey 2020</a></li>
+          <li><a href="https://www.searchenginejournal.com/wordpress-versus-everyone-the-top-cms-for-core-web-vitals/555746/">HTTP Archive Core Web Vitals-rapport, nov. 2025, via Search Engine Journal</a></li>
+          <li><a href="https://www.wordfence.com/blog/2025/04/2024-annual-wordpress-security-report-by-wordfence/">Wordfence 2024 Annual WordPress Security Report</a></li>
+          <li><a href="https://wordpress.org/news/2025/04/cecil/">WordPress 6.8-udgivelsen</a></li>
+          <li><a href="https://techcrunch.com/2024/10/12/in-latest-move-against-wp-engine-wordpress-takes-control-of-acf-plugin">TechCrunch, 12. okt. 2024</a></li>
+          <li><a href="https://www.drupal.org/about/announcements/blog/drupal-7-has-reached-end-of-life-psa-2025-01-06">Drupal 7 end of life</a></li>
+          <li><a href="https://w3techs.com/technologies/history_overview/programming_language/ms/y">W3Techs, sprog på serversiden, 8. dec. 2026</a></li>
+          <li><a href="https://w3techs.com/technologies/history_overview/content_management/all">W3Techs, månedlig CMS-brug, dec. 2025 til dec. 2026</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Vibe_coding">»Vibe coding« opfundet af Andrej Karpathy, 2. feb. 2025</a></li>
+          <li><a href="https://www.anthropic.com/news/claude-4">AI-kodeagenter frit tilgængelige, 22. maj 2025 (Anthropic)</a></li>
+        </ol>
+        <p class="src-note">Tallene er aflæst fra hver kilde den 8. december 2026.</p>
+      </article>
+    </section>
+  </main>
+  <a class="nextfab" href="#" data-next="Næste" data-back="Tilbage til forsiden"></a>
+  <script>
+    const book = document.querySelector(".book");
+    const pagesEl = [...book.querySelectorAll(".page")];
+    const tabLinks = [...document.querySelectorAll(".tabs a")];
+    const go = i => pagesEl[Math.max(0, Math.min(pagesEl.length - 1, i))].scrollIntoView({ inline: "start", block: "nearest" });
+    const current = () => Math.round(book.scrollLeft / book.clientWidth);
+    document.addEventListener("click", e => {
+      const a = e.target.closest('a[href^="#"]');
+      if (!a) return;
+      const target = document.getElementById(a.getAttribute("href").slice(1));
+      if (!target) return;
+      e.preventDefault();
+      go(pagesEl.indexOf(target));
+      history.replaceState(null, "", a.getAttribute("href"));
+    });
+    document.addEventListener("keydown", e => {
+      if (e.target.closest("input, textarea")) return;
+      if (e.key === "ArrowRight") { e.preventDefault(); go(current() + 1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(current() - 1); }
+    });
+    const mark = () => { const id = pagesEl[current()].id; tabLinks.forEach(t => t.setAttribute("aria-current", String(t.dataset.for === id))); };
+    book.addEventListener("scroll", () => requestAnimationFrame(mark), { passive: true });
+    if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t) book.scrollLeft = pagesEl.indexOf(t) * book.clientWidth; }
+    mark();
+    const fab = document.querySelector(".nextfab");
+    const setFab = () => { const i = current(); const n = pagesEl[i + 1]; fab.hidden = !n; if (n) { fab.textContent = fab.dataset.next + ": " + n.getAttribute("aria-label") + " →"; fab.setAttribute("href", "#" + n.id); } else { fab.textContent = fab.dataset.back + " ←"; fab.setAttribute("href", "#" + pagesEl[0].id); } const p = pagesEl[i]; fab.classList.toggle("up", p.scrollHeight - p.scrollTop - p.clientHeight < 160); };
+    book.addEventListener("scroll", () => requestAnimationFrame(setFab), { passive: true });
+    pagesEl.forEach(p => p.addEventListener("scroll", () => requestAnimationFrame(setFab), { passive: true }));
+    addEventListener("resize", setFab); addEventListener("click", () => setTimeout(setFab, 300));
+    setFab();
+    const langMenu = document.getElementById("lang-menu"); langMenu.addEventListener("click", e => { const a = e.target.closest("a[lang]"); if (a) a.href = a.getAttribute("href").split("#")[0] + location.hash; });
+    const tabsEl = document.querySelector(".tabs");
+    const alignBar = () => { const s = document.querySelector(".page .sheet"); if (!s) return; const r = s.getBoundingClientRect(), p = s.closest(".page").getBoundingClientRect(), cs = getComputedStyle(s); tabsEl.style.paddingLeft = (r.left - p.left + parseFloat(cs.paddingLeft)) + "px"; tabsEl.style.paddingRight = (p.right - r.right + parseFloat(cs.paddingRight)) + "px"; fab.style.right = langMenu.style.right = tabsEl.style.paddingRight; };
+    addEventListener("resize", alignBar); document.fonts?.ready.then(alignBar); alignBar();
+    const title = document.querySelector("h1"); const fitTitle = () => { title.style.removeProperty("font-size"); let size = parseFloat(getComputedStyle(title).fontSize); while (size > 24 && title.getBoundingClientRect().height > 2.35 * size) title.style.setProperty("font-size", (size -= 2) + "px", "important"); }; addEventListener("resize", fitTitle); document.fonts?.ready.then(fitTitle); fitTitle();
+    const navLinks = [...tabsEl.querySelectorAll("a[data-for]")];
+    navLinks.forEach(a => { const p = document.getElementById(a.dataset.for); if (p) a.style.setProperty("--c", getComputedStyle(p).getPropertyValue("--c")); });
+    const sizeTabs = () => { const i = Math.max(0, current()); navLinks.forEach((a, j) => a.style.setProperty("--d", Math.min(4, Math.abs(j - i)))); };
+    book.addEventListener("scroll", () => requestAnimationFrame(sizeTabs), { passive: true });
+    sizeTabs();
+    const divCell = (total, want) => { let best = 0; for (let c = Math.max(2, Math.round(want * 0.7)); c <= Math.round(want * 1.4); c++) if (total % c === 0 && (!best || Math.abs(c - want) < Math.abs(best - want))) best = c; return best; };
+    const snapGrid = el => { const dpr = window.devicePixelRatio || 1; const padX = +(el.dataset.padX || 0), padY = +(el.dataset.padY || 0); const r = el.getBoundingClientRect(); if (!r.width) return; const t = el.matches(".tg-m a") ? 4 : 10, want = t * dpr, base = Math.round(want); const wd = Math.round((r.width - padX) * dpr), hd = Math.round((r.height - padY) * dpr); let cx = divCell(wd, want), cy = divCell(hd, want), ex = 0, ey = 0; if (!cx) { cx = base; if (el.matches(".tg-m a")) ex = (Math.ceil(wd / cx) * cx - wd) / dpr; } if (!cy) { cy = base; if (el.matches(".side")) ey = (Math.ceil(hd / cy) * cy - hd) / dpr; } const cs = getComputedStyle(el); if (ex !== padX) { el.style.paddingRight = (parseFloat(cs.paddingRight) - padX + ex) + "px"; el.dataset.padX = ex; } if (ey !== padY) { el.style.paddingBottom = (parseFloat(cs.paddingBottom) - padY + ey) + "px"; el.dataset.padY = ey; } el.style.setProperty("--gx", cx / dpr + "px"); el.style.setProperty("--gy", cy / dpr + "px"); el.style.setProperty("--hl", 1 / dpr + "px"); };
+    const gridCards = () => document.querySelectorAll('.side, .tg-m a[data-for][aria-current="true"]');
+    const snapAll = () => gridCards().forEach(snapGrid);
+    let cardQueued = false; const gridObserver = new ResizeObserver(() => { if (cardQueued) return; cardQueued = true; requestAnimationFrame(() => { cardQueued = false; snapAll(); }); });
+    document.querySelectorAll(".side, .tg-m a[data-for]").forEach(el => gridObserver.observe(el));
+    const watchDpr = () => matchMedia("(resolution: " + devicePixelRatio + "dppx)").addEventListener("change", () => { snapAll(); watchDpr(); }, { once: true });
+    watchDpr(); book.addEventListener("scroll", () => requestAnimationFrame(snapAll), { passive: true }); document.fonts?.ready.then(snapAll); snapAll();
+    const groupWidth = g => { const kids = [...g.children]; const gap = parseFloat(getComputedStyle(g).columnGap) || 0; return kids.reduce((s, k) => s + k.getBoundingClientRect().width, 0) + Math.max(0, kids.length - 1) * gap; };
+    const fitMenu = () => { const nav = tabsEl, cs = getComputedStyle(nav), gap = parseFloat(cs.columnGap) || 0; const room = nav.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight); for (let lvl = 0; lvl <= 4; lvl++) { nav.dataset.fit = lvl; const [l, m, r] = [...nav.children].map(groupWidth); if (2 * Math.max(l, r) + m + 2 * gap <= room + 0.5) break; } snapAll(); };
+    new ResizeObserver(() => requestAnimationFrame(fitMenu)).observe(tabsEl);
+    document.fonts?.ready.then(fitMenu); fitMenu();
+    const probe = Object.assign(document.createElement("div"), { className: "gridprobe" }); document.body.append(probe);
+    const snapPx = (v, dpr) => Math.round(v * dpr) / dpr;
+    const gridSel = ".area .head, .spread, .spread > .main > *:not(.reasons), .side > *, .bars > *, .stats > div, .credits > *, .cr-by > *, .sources-page > *:not(.credits), .front-chart, .teasers, .reasons, .reasons > ds-accordion";
+    const rendered = el => el.getClientRects().length > 0;
+    const pageTopOf = (el, page) => el.getBoundingClientRect().top - page.getBoundingClientRect().top + page.scrollTop;
+    const layoutGrid = () => { const u = probe.getBoundingClientRect().width, dpr = window.devicePixelRatio || 1; if (!u) return; document.documentElement.style.setProperty("--dpr", dpr);
+      pagesEl.forEach(page => { const els = [...page.querySelectorAll(gridSel)];
+        els.forEach(el => { el.style.marginTop = ""; if (el.matches(".area .head, .reasons > ds-accordion")) el.style.paddingBottom = ""; if (el.matches(".reasons")) el.style.paddingTop = ""; });
+        els.forEach(el => { if (!rendered(el)) return; const cs = getComputedStyle(el);
+          if (el.matches(".area .head, .reasons > ds-accordion")) { const bottom = pageTopOf(el, page) + el.getBoundingClientRect().height; const extra = Math.ceil(bottom / u - 0.001) * u - bottom; if (extra > 0.01) el.style.paddingBottom = snapPx((parseFloat(cs.paddingBottom) || 0) + extra, dpr) + "px"; return; }
+          const top = pageTopOf(el, page); const delta = Math.ceil(top / u - 0.001) * u - top; if (delta <= 0.01) return;
+          if (el.matches(".reasons")) el.style.paddingTop = snapPx(delta, dpr) + "px"; else el.style.marginTop = snapPx((parseFloat(cs.marginTop) || 0) + delta, dpr) + "px"; });
+      });
+      watched.forEach(el => sizes.set(el, el.getBoundingClientRect().height)); };
+    let gridQueued = false; const sizes = new WeakMap();
+    const queueGrid = () => { if (gridQueued) return; gridQueued = true; requestAnimationFrame(() => { gridQueued = false; layoutGrid(); }); };
+    const watched = [...document.querySelectorAll(".sheet, .reasons > ds-accordion")];
+    const gridRO = new ResizeObserver(entries => { if (entries.some(e => Math.abs((sizes.get(e.target) ?? -1) - e.target.getBoundingClientRect().height) > 0.5)) queueGrid(); });
+    watched.forEach(el => gridRO.observe(el));
+    addEventListener("resize", queueGrid); document.fonts?.ready.then(queueGrid); queueGrid();
+  </script>
+  <script src="discussion/discussion.js" data-api="http://localhost:8799" defer></script>
+</body>
+</html>
